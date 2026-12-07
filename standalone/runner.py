@@ -77,7 +77,33 @@ Return ONLY valid JSON matching the schema.
     return data.get("prospects", [])
 
 
-def run_qualifier(client: genai.Client, niche_cfg: dict, prospect: dict) -> dict:
+def run_enricher(client: genai.Client, prospect: dict) -> dict:
+    prompt_doc = load_text(PROMPTS_DIR / "01b_enricher.md")
+    schema_doc = load_text(SCHEMAS_DIR / "enrichment.schema.json")
+    prompt = f"""{prompt_doc}
+
+---
+PROSPECT TO TAILOR:
+{json.dumps(prospect, indent=2)}
+
+JSON SCHEMA:
+{schema_doc}
+
+Use Google Search targeting `{prospect['website']}` to extract verified team/practitioner names, opening hours, published fees, signature differentiators, and the sharpest hyper-personalization hook.
+Return ONLY valid JSON matching the schema.
+"""
+    response = client.models.generate_content(
+        model=FAST_MODEL,
+        contents=prompt,
+        config=types.GenerateContentConfig(
+            tools=[types.Tool(google_search=types.GoogleSearch())],
+            temperature=0.2,
+        ),
+    )
+    return extract_json(response.text)
+
+
+def run_qualifier(client: genai.Client, niche_cfg: dict, prospect: dict, enrichment: dict) -> dict:
     prompt_doc = load_text(PROMPTS_DIR / "02_qualifier.md")
     schema_doc = load_text(SCHEMAS_DIR / "audit.schema.json")
     prompt = f"""{prompt_doc}
@@ -88,6 +114,9 @@ NICHE BENCHMARK:
 
 PROSPECT:
 {json.dumps(prospect, indent=2)}
+
+DEEP ENRICHMENT DOSSIER:
+{json.dumps(enrichment, indent=2)}
 
 JSON SCHEMA:
 {schema_doc}
@@ -103,7 +132,7 @@ JSON SCHEMA:
     return extract_json(response.text)
 
 
-def run_builder(client: genai.Client, prospect: dict, audit: dict, out_dir: Path) -> None:
+def run_builder(client: genai.Client, prospect: dict, enrichment: dict, audit: dict, out_dir: Path) -> None:
     prompt_doc = load_text(PROMPTS_DIR / "03_builder.md")
 
     demo_prompt = f"""{prompt_doc}
@@ -111,6 +140,9 @@ def run_builder(client: genai.Client, prospect: dict, audit: dict, out_dir: Path
 ---
 PROSPECT:
 {json.dumps(prospect, indent=2)}
+
+DEEP ENRICHMENT DOSSIER (USE THESE EXACT REAL TEAM NAMES, HOURS, FEES & DIFFERENTIATORS):
+{json.dumps(enrichment, indent=2)}
 
 ROI AUDIT:
 {json.dumps(audit, indent=2)}
@@ -130,6 +162,9 @@ Generate ONLY the complete, self-contained `demo.html` file starting with `<!DOC
 PROSPECT:
 {json.dumps(prospect, indent=2)}
 
+DEEP ENRICHMENT DOSSIER:
+{json.dumps(enrichment, indent=2)}
+
 ROI AUDIT:
 {json.dumps(audit, indent=2)}
 
@@ -144,7 +179,7 @@ Include a link to `./demo.html`.
     (out_dir / "audit.html").write_text(extract_html(audit_resp.text), encoding="utf-8")
 
 
-def run_outreach(client: genai.Client, prospect: dict, audit: dict) -> dict:
+def run_outreach(client: genai.Client, prospect: dict, enrichment: dict, audit: dict) -> dict:
     prompt_doc = load_text(PROMPTS_DIR / "04_outreach.md")
     schema_doc = load_text(SCHEMAS_DIR / "outreach.schema.json")
     prompt = f"""{prompt_doc}
@@ -152,6 +187,9 @@ def run_outreach(client: genai.Client, prospect: dict, audit: dict) -> dict:
 ---
 PROSPECT:
 {json.dumps(prospect, indent=2)}
+
+DEEP ENRICHMENT DOSSIER:
+{json.dumps(enrichment, indent=2)}
 
 ROI AUDIT:
 {json.dumps(audit, indent=2)}
@@ -206,7 +244,7 @@ def main() -> None:
     client = genai.Client(api_key=api_key)
     db = PipelineDB(DB_PATH)
 
-    print(f"[1/4] Scouting {cli_args.limit} prospects for '{cli_args.niche}'...")
+    print(f"[1/5] Scouting {cli_args.limit} prospects for '{cli_args.niche}'...")
     prospects = run_scout(client, cli_args.niche, niche_cfg, cli_args.limit)
 
     run_dir = OUTPUTS_DIR / cli_args.run_id
@@ -219,8 +257,11 @@ def main() -> None:
             print(f"  - Skipping already-processed prospect: {slug}")
             continue
 
-        print(f"[2/4] Qualifying {prospect['company_name']}...")
-        audit = run_qualifier(client, niche_cfg, prospect)
+        print(f"[2/5] Deep-enriching & tailoring {prospect['company_name']}...")
+        enrichment = run_enricher(client, prospect)
+
+        print(f"[3/5] Qualifying {prospect['company_name']}...")
+        audit = run_qualifier(client, niche_cfg, prospect, enrichment)
         print(f"  -> ICP Score: {audit['icp_score']}/100 | Qualified: {audit['qualified']}")
 
         if not audit.get("qualified"):
@@ -230,13 +271,14 @@ def main() -> None:
         out_dir = run_dir / slug
         out_dir.mkdir(parents=True, exist_ok=True)
         (out_dir / "prospect.json").write_text(json.dumps(prospect, indent=2), encoding="utf-8")
+        (out_dir / "enrichment.json").write_text(json.dumps(enrichment, indent=2), encoding="utf-8")
         (out_dir / "audit.json").write_text(json.dumps(audit, indent=2), encoding="utf-8")
 
-        print(f"[3/4] Building custom interactive demo.html & audit.html for {prospect['company_name']}...")
-        run_builder(client, prospect, audit, out_dir)
+        print(f"[4/5] Building hyper-personalized demo.html & audit.html for {prospect['company_name']}...")
+        run_builder(client, prospect, enrichment, audit, out_dir)
 
-        print(f"[4/4] Drafting 3-touch outreach & Loom script for {prospect['company_name']}...")
-        outreach = run_outreach(client, prospect, audit)
+        print(f"[5/5] Drafting 3-touch outreach & Loom script for {prospect['company_name']}...")
+        outreach = run_outreach(client, prospect, enrichment, audit)
         (out_dir / "outreach.json").write_text(json.dumps(outreach, indent=2), encoding="utf-8")
 
         db.save_prospect(cli_args.run_id, prospect, audit, outreach, status="pending")
@@ -244,6 +286,7 @@ def main() -> None:
             {
                 "slug": slug,
                 "prospect": prospect,
+                "enrichment": enrichment,
                 "audit": audit,
                 "outreach": outreach,
                 "files": {

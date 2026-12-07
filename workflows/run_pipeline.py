@@ -23,11 +23,13 @@ niche_cfg = config["niches"][niche_id]
 usd_to_inr = config.get("usd_to_inr", 84)
 
 scout_prompt_doc = (PROMPTS_DIR / "01_scout.md").read_text(encoding="utf-8")
+enricher_prompt_doc = (PROMPTS_DIR / "01b_enricher.md").read_text(encoding="utf-8")
 qualifier_prompt_doc = (PROMPTS_DIR / "02_qualifier.md").read_text(encoding="utf-8")
 builder_prompt_doc = (PROMPTS_DIR / "03_builder.md").read_text(encoding="utf-8")
 outreach_prompt_doc = (PROMPTS_DIR / "04_outreach.md").read_text(encoding="utf-8")
 
 prospect_schema = json.loads((SCHEMAS_DIR / "prospect.schema.json").read_text(encoding="utf-8"))
+enrichment_schema = json.loads((SCHEMAS_DIR / "enrichment.schema.json").read_text(encoding="utf-8"))
 audit_schema = json.loads((SCHEMAS_DIR / "audit.schema.json").read_text(encoding="utf-8"))
 outreach_schema = json.loads((SCHEMAS_DIR / "outreach.schema.json").read_text(encoding="utf-8"))
 
@@ -58,12 +60,33 @@ Return JSON conforming to the schema.
 prospects = scout_result.get("prospects", [])
 log(f"Scouted {len(prospects)} prospects.")
 
+# ---------------- PHASE 1b: DEEP SITE ENRICHMENT & TAILORING (PARALLEL) ----------------
+phase("1b. Deep Site Enrichment & Tailoring")
+
+enrichments = await parallel(
+    prospects,
+    lambda p: agent(
+        f"""{enricher_prompt_doc}
+
+---
+PROSPECT TO TAILOR:
+{json.dumps(p, indent=2)}
+
+Use targeted web search (`site:{p['website']}`) / Firecrawl to extract exact team/doctor names, real opening hours & coverage gaps, published fees/pricing, signature tech/differentiators, and the sharpest hyper-personalization hook.
+Return JSON conforming to the enrichment schema.
+""",
+        schema=enrichment_schema,
+        role=f"Tailor & Enrich {p['company_name']}",
+        type_name="self",
+    ),
+)
+
 # ---------------- PHASE 2: QUALIFY & AUDIT (PARALLEL) ----------------
 phase("2. Qualify & ROI Audit")
 
 audits = await parallel(
-    prospects,
-    lambda p: agent(
+    list(zip(prospects, enrichments)),
+    lambda pair: agent(
         f"""{qualifier_prompt_doc}
 
 ---
@@ -71,33 +94,37 @@ NICHE BENCHMARK:
 {json.dumps(niche_cfg, indent=2)}
 
 PROSPECT DATA:
-{json.dumps(p, indent=2)}
+{json.dumps(pair[0], indent=2)}
 
-Evaluate this prospect honestly and return JSON conforming to the audit schema.
+DEEP ENRICHMENT DOSSIER:
+{json.dumps(pair[1], indent=2)}
+
+Evaluate this prospect honestly using the real enriched facts and return JSON conforming to the audit schema.
 """,
         schema=audit_schema,
-        role=f"Qualify {p['company_name']}",
+        role=f"Qualify {pair[0]['company_name']}",
         model="flash",
     ),
 )
 
-qualified_pairs = []
-for p, a in zip(prospects, audits):
-    log(f"{p['company_name']}: score={a['icp_score']} qualified={a['qualified']}")
+qualified_triples = []
+for p, e, a in zip(prospects, enrichments, audits):
+    log(f"{p['company_name']}: score={a['icp_score']} qualified={a['qualified']} | hook={e['hyper_personalization_hook']}")
     if a.get("qualified"):
-        qualified_pairs.append((p, a))
+        qualified_triples.append((p, e, a))
 
 # ---------------- PHASE 3: BUILD MICRO-DEMOS (PARALLEL) ----------------
-phase("3. Build Micro-Demos & Audits")
+phase("3. Build Hyper-Personalized Micro-Demos & Audits")
 
-async def build_and_pitch(pair):
-    p, a = pair
+async def build_and_pitch(triple):
+    p, e, a = triple
     slug = p["slug"]
     target_dir = run_dir / slug
     target_dir.mkdir(parents=True, exist_ok=True)
 
-    # Save raw prospect + audit JSON
+    # Save raw prospect + enrichment + audit JSON
     (target_dir / "prospect.json").write_text(json.dumps(p, indent=2), encoding="utf-8")
+    (target_dir / "enrichment.json").write_text(json.dumps(e, indent=2), encoding="utf-8")
     (target_dir / "audit.json").write_text(json.dumps(a, indent=2), encoding="utf-8")
 
     demo_path = str(target_dir / "demo.html")
@@ -109,6 +136,9 @@ async def build_and_pitch(pair):
 ---
 PROSPECT:
 {json.dumps(p, indent=2)}
+
+DEEP ENRICHMENT DOSSIER (USE THESE EXACT REAL TEAM NAMES, HOURS, FEES & DIFFERENTIATORS):
+{json.dumps(e, indent=2)}
 
 ROI AUDIT:
 {json.dumps(a, indent=2)}
@@ -131,13 +161,16 @@ Return a brief 1-sentence confirmation once both files are written.
 PROSPECT:
 {json.dumps(p, indent=2)}
 
+DEEP ENRICHMENT DOSSIER:
+{json.dumps(e, indent=2)}
+
 ROI AUDIT:
 {json.dumps(a, indent=2)}
 
 DEMO SUMMARY:
 {build_summary}
 
-Generate the 3-touch email sequence, short DM, and 60s Loom script as JSON.
+Generate the hyper-personalized 3-touch email sequence, short DM, and 60s Loom script as JSON.
 """,
         schema=outreach_schema,
         role=f"Draft Outreach: {p['company_name']}",
@@ -149,6 +182,7 @@ Generate the 3-touch email sequence, short DM, and 60s Loom script as JSON.
     return {
         "slug": slug,
         "prospect": p,
+        "enrichment": e,
         "audit": a,
         "outreach": outreach,
         "files": {
@@ -158,7 +192,7 @@ Generate the 3-touch email sequence, short DM, and 60s Loom script as JSON.
         "status": "pending",
     }
 
-built_items = await parallel(qualified_pairs, build_and_pitch)
+built_items = await parallel(qualified_triples, build_and_pitch)
 
 # ---------------- PHASE 4: UPDATE MANIFEST ----------------
 phase("4. Register in Review Dashboard")

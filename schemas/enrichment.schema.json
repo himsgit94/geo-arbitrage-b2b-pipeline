@@ -1,0 +1,44 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ProspectEnrichment",
+  "type": "object",
+  "required": [
+    "slug",
+    "company_name",
+    "street_address",
+    "phone",
+    "email",
+    "opening_hours",
+    "coverage_gap_summary",
+    "team_roster",
+    "signature_tech_and_differentiators",
+    "published_fees_or_pricing",
+    "intake_channels",
+    "hyper_personalization_hook"
+  ],
+  "properties": {
+    "slug": { "type": "string" },
+    "company_name": { "type": "string" },
+    "street_address": { "type": ["string", "null"] },
+    "phone": { "type": ["string", "null"] },
+    "email": { "type": ["string", "null"] },
+    "opening_hours": { "type": "string", "description": "Exact verified opening hours including closed days or late-evening shifts" },
+    "coverage_gap_summary": { "type": "string", "description": "Specific after-hours, weekend, or peak-hour triage bottleneck derived from real hours" },
+    "team_roster": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["name", "role", "specialty"],
+        "properties": {
+          "name": { "type": "string" },
+          "role": { "type": "string" },
+          "specialty": { "type": "string" }
+        }
+      }
+    },
+    "signature_tech_and_differentiators": { "type": "array", "items": { "type": "string" } },
+    "published_fees_or_pricing": { "type": "array", "items": { "type": "string" } },
+    "intake_channels": { "type": "array", "items": { "type": "string" } },
+    "hyper_personalization_hook": { "type": "string", "description": "Single sharpest verifiable angle to anchor the demo, audit, and Email 1" }
+  }
+}

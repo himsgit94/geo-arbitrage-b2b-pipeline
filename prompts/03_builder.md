@@ -11,11 +11,11 @@ Write two self-contained files into `outputs/<run_id>/<slug>/`:
 
 ### 1. `demo.html` (Interactive Micro-Demo)
 - Single self-contained HTML file (inline CSS + vanilla JS, no broken external CDN dependencies).
-- Branded with the prospect's **actual company name, city, and real services** (with a subtle top banner: *"Interactive Prototype prepared for [Company Name] — Live AI Workflow Preview"*).
+- Branded with the prospect's **actual company name, street address, phone, opening hours, and real team/practitioner roster** from the Enrichment Dossier (`enrichment.json`), with a subtle top banner: *"Interactive Prototype prepared for [Company Name] — Live AI Workflow Preview"*.
 - Must include **two genuinely interactive modules**:
-  1. **Interactive AI Intake & Qualification Concierge:** Lets the business owner click realistic customer scenarios (or type a custom inquiry), watch the AI triage the lead, ask 1–2 smart qualifying questions, give a transparent ballpark range, and book a callback/slot with instant CRM summary output.
-  2. **Live Missed-Lead Revenue Recovery Calculator:** Interactive sliders (monthly inquiries, after-hours/slow-reply drop-off %, average case/job value) showing real-time monthly & annual recovered revenue vs. retainer cost.
-- Clean, modern typography, responsive layout, zero placeholder "Lorem ipsum" text.
+  1. **Interactive AI Intake & Qualification Concierge:** Lets the business owner click 3–4 hyper-specific customer scenarios grounded in their **real signature treatments, exact published fees (when available), and real opening-hours gap** (or type a custom inquiry), watch the AI triage the lead, route to the **exact right named practitioner/department**, and populate a live **CRM / Reception Triage Card**.
+  2. **Live Missed-Lead Revenue Recovery Calculator:** Interactive sliders (monthly inquiries, after-hours/slow-reply drop-off %, average case/job value) showing real-time monthly & annual recovered revenue (in local currency + USD when outside the US) vs. retainer cost.
+- Clean, modern typography, mobile-responsive layout, zero placeholder "Lorem ipsum" text.
 
 ### 2. `audit.html` (1-Page Executive ROI Audit)
 - Printable, clean 1-page visual executive brief showing:
