@@ -72,7 +72,9 @@ enrichments = await parallel(
 PROSPECT TO TAILOR:
 {json.dumps(p, indent=2)}
 
-Use targeted web search (`site:{p['website']}`) / Firecrawl to extract exact team/doctor names, real opening hours & coverage gaps, published fees/pricing, signature tech/differentiators, and the sharpest hyper-personalization hook.
+Use BOTH:
+1. `firecrawl_scrape` on `{p['website']}` (homepage/contact page) to verify live chat/booking widgets (Intercom, Podium, Tidio, Drift, Calendly, WhatsApp, etc.) so we never pitch a widget they already have.
+2. Targeted web search (`site:{p['website']}` + Google review complaints / active ads / front-desk hiring + founder LinkedIn) to extract exact team/doctor names, real opening hours & coverage gaps, published fees/pricing, signature tech/differentiators, buying-intent signals, and the sharpest hyper-personalization hook.
 Return JSON conforming to the enrichment schema.
 """,
         schema=enrichment_schema,

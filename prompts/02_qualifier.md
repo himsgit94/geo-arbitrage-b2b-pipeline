@@ -10,8 +10,10 @@ Evaluate each prospect honestly on 4 dimensions:
 3. **Reachability (`reachability`, 0–20):** Direct public email, clear decision-maker, or active contact form/phone.
 4. **Micro-Demo Wow Factor (`demo_wow_factor`, 0–20):** How compelling a custom 60-second interactive web prototype will look to this specific owner.
 
-## Qualification Threshold
+## Qualification Threshold & Smart Guardrails
 - `qualified = true` if `icp_score >= 65`.
+- **Widget Guardrail:** If `enrichment.has_modern_ai_widget == true`, DO NOT pitch a generic chat widget—either pivot `micro_demo_concept` to `missed_call_sms_recovery` or `lead_reactivation_engine`, or disqualify if no other clear leak exists.
+- **Buying-Intent Priority Boost:** Verified `review_complaint`, `active_ad_spend`, or `hiring_front_desk` signals in `enrichment.buying_intent_signals` should increase `automation_gap` and anchor the ROI audit.
 
 ## ROI Math Guidelines
 - Be conservative and credible — US/UK business owners ignore inflated numbers.

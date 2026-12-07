@@ -12,6 +12,7 @@ import datetime
 import json
 import os
 import re
+import urllib.request
 from pathlib import Path
 from dotenv import load_dotenv
 from google import genai
@@ -77,19 +78,60 @@ Return ONLY valid JSON matching the schema.
     return data.get("prospects", [])
 
 
+KNOWN_WIDGET_SIGNATURES = {
+    "Intercom": ["widget.intercom.io", "intercomSettings"],
+    "Podium": ["connect.podium.com", "podium-widget"],
+    "Tidio": ["code.tidio.co"],
+    "Drift": ["js.driftt.com"],
+    "Crisp": ["client.crisp.chat"],
+    "HubSpot Chat": ["js.hs-scripts.com", "hs-conversations"],
+    "Zendesk": ["static.zdassets.com"],
+    "Freshchat": ["wchat.freshchat.com"],
+    "Calendly": ["assets.calendly.com", "calendly.com/"],
+    "Acuity Scheduling": ["acuityscheduling.com"],
+    "WhatsApp Widget": ["wa.me/", "api.whatsapp.com", "whatsapp-widget"],
+    "Dentally": ["dentally.co"],
+    "Cliniko": ["cliniko.com/bookings"],
+    "JaneApp": ["janeapp.com"],
+}
+
+
+def scan_live_site_widgets(url: str) -> dict:
+    """Lightweight live HTML check to detect existing chat/booking widgets."""
+    try:
+        req = urllib.request.Request(
+            url,
+            headers={"User-Agent": "Mozilla/5.0 (compatible; B2BAuditBot/1.0)"},
+        )
+        with urllib.request.urlopen(req, timeout=10) as resp:
+            html = resp.read(250_000).decode("utf-8", errors="ignore").lower()
+        found = [
+            name
+            for name, markers in KNOWN_WIDGET_SIGNATURES.items()
+            if any(m.lower() in html for m in markers)
+        ]
+        return {"reachable": True, "detected_widgets": found or ["None detected"]}
+    except Exception as exc:
+        return {"reachable": False, "detected_widgets": ["Scan blocked or timed out"], "error": str(exc)}
+
+
 def run_enricher(client: genai.Client, prospect: dict) -> dict:
     prompt_doc = load_text(PROMPTS_DIR / "01b_enricher.md")
     schema_doc = load_text(SCHEMAS_DIR / "enrichment.schema.json")
+    live_scan = scan_live_site_widgets(prospect["website"])
     prompt = f"""{prompt_doc}
 
 ---
 PROSPECT TO TAILOR:
 {json.dumps(prospect, indent=2)}
 
+LIVE HOMEPAGE WIDGET SCAN RESULT:
+{json.dumps(live_scan, indent=2)}
+
 JSON SCHEMA:
 {schema_doc}
 
-Use Google Search targeting `{prospect['website']}` to extract verified team/practitioner names, opening hours, published fees, signature differentiators, and the sharpest hyper-personalization hook.
+Use Google Search targeting `{prospect['website']}`, Google reviews (looking for callback/booking complaints), active ads/hiring signals, and founder LinkedIn to extract verified team/practitioner names, opening hours, published fees, signature differentiators, buying-intent signals, and the sharpest hyper-personalization hook.
 Return ONLY valid JSON matching the schema.
 """
     response = client.models.generate_content(

@@ -14,6 +14,11 @@
     "signature_tech_and_differentiators",
     "published_fees_or_pricing",
     "intake_channels",
+    "existing_chat_or_booking_widgets",
+    "has_modern_ai_widget",
+    "buying_intent_signals",
+    "decision_maker_contact",
+    "recommended_offer_angle",
     "hyper_personalization_hook"
   ],
   "properties": {
@@ -39,6 +44,39 @@
     "signature_tech_and_differentiators": { "type": "array", "items": { "type": "string" } },
     "published_fees_or_pricing": { "type": "array", "items": { "type": "string" } },
     "intake_channels": { "type": "array", "items": { "type": "string" } },
+    "existing_chat_or_booking_widgets": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "Live widgets detected on homepage/contact page (e.g., Intercom, Podium, Tidio, Calendly, WhatsApp, or 'None detected')"
+    },
+    "has_modern_ai_widget": { "type": "boolean" },
+    "buying_intent_signals": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["signal_type", "evidence"],
+        "properties": {
+          "signal_type": {
+            "type": "string",
+            "enum": ["review_complaint", "active_ad_spend", "hiring_front_desk", "high_growth_expansion", "website_friction"]
+          },
+          "evidence": { "type": "string" }
+        }
+      }
+    },
+    "decision_maker_contact": {
+      "type": "object",
+      "properties": {
+        "name": { "type": ["string", "null"] },
+        "role": { "type": ["string", "null"] },
+        "linkedin_url": { "type": ["string", "null"] },
+        "direct_email": { "type": ["string", "null"] }
+      }
+    },
+    "recommended_offer_angle": {
+      "type": "string",
+      "enum": ["ai_intake_concierge", "missed_call_sms_recovery", "lead_reactivation_engine"]
+    },
     "hyper_personalization_hook": { "type": "string", "description": "Single sharpest verifiable angle to anchor the demo, audit, and Email 1" }
   }
 }

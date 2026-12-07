@@ -254,6 +254,10 @@
 
     const content = document.getElementById("tabContent");
     if (activeTab === "overview") {
+      const e = item.enrichment || null;
+      const intentHtml = e?.buying_intent_signals?.length
+        ? `<div class="panel"><h3>Buying-Intent Signals & Live Tech</h3><ul>${e.buying_intent_signals.map((s) => `<li><strong>${escapeHtml(s.signal_type)}:</strong> ${escapeHtml(s.evidence)}</li>`).join("")}<li><strong>Detected Widgets:</strong> ${escapeHtml((e.existing_chat_or_booking_widgets || ["None"]).join(", "))}</li></ul></div>`
+        : "";
       content.innerHTML = `
         <div class="grid-2">
           <div class="panel">
@@ -281,6 +285,7 @@
             <ul>${a.deliverable_scope_14_days.map((s) => `<li>${escapeHtml(s)}</li>`).join("")}</ul>
           </div>
         </div>
+        ${intentHtml ? `<div style="margin-top:14px;">${intentHtml}</div>` : ""}
       `;
     } else if (activeTab === "demo") {
       content.innerHTML = `<iframe class="preview-frame" src="${escapeHtml(item.files.demo_html)}" title="Interactive Micro-Demo"></iframe>`;
