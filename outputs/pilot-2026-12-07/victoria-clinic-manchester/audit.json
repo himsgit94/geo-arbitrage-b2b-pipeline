@@ -1,0 +1,27 @@
+{
+  "slug": "victoria-clinic-manchester",
+  "company_name": "Victoria Clinic Manchester",
+  "icp_score": 84,
+  "qualified": true,
+  "score_breakdown": {
+    "geo_ticket_fit": 26,
+    "automation_gap": 25,
+    "reachability": 16,
+    "demo_wow_factor": 17
+  },
+  "top_pain_points": [
+    "After-hours and peak-hour phone/email reliance (0161 832 4153 & info@victoriaclinic.uk) causes high-intent implant and Invisalign enquiries to go cold before reception can call back.",
+    "Absence of an interactive treatment & monthly-finance estimator forces reception staff to handle repetitive price-shopping calls instead of pre-qualified consultations.",
+    "Manual reception sorting across multidisciplinary departments (Implantology, Orthodontics, Cosmetic Bonding, and Emergency Care) slows response speed and increases triage errors."
+  ],
+  "estimated_monthly_leak_usd": 5800,
+  "recommended_retainer_usd": 2000,
+  "recommended_setup_fee_usd": 1500,
+  "micro_demo_concept": "24/7 AI Patient Triage Concierge & Implant/Invisalign Monthly Finance Estimator branded for Victoria Clinic Manchester, featuring instant department routing (Implantology, Orthodontics, Cosmetic, Emergency), transparent 0%/low-APR monthly payment ballparks, callback slot booking, and a live Reception Triage Summary plus an interactive Missed-Lead Revenue Recovery Calculator.",
+  "deliverable_scope_14_days": [
+    "Week 1: Deploy branded 24/7 AI Patient Triage & Finance Estimator widget on victoriaclinic.uk trained on Victoria Clinic's real treatments, pricing bands, and Manchester Victoria Station location details.",
+    "Week 1: Configure automated department routing (Implantology, Invisalign Orthodontics, Cosmetic Bonding, Same-Day Emergency) with structured lead briefs sent straight to reception and clinic PMS/CRM.",
+    "Week 2: Enable missed-call SMS/WhatsApp instant text-back for 0161 832 4153 during busy reception windows and evenings so high-ticket leads book a callback slot immediately.",
+    "Week 2: Clinical copy sign-off, GDC-compliant disclaimer review, staff handover training, and live conversion tracking dashboard."
+  ]
+}

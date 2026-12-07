@@ -1,0 +1,31 @@
+{
+  "niche_id": "cosmetic-dental-us",
+  "prospects": [
+    {
+      "slug": "austin-dental-spa",
+      "company_name": "Austin Dental Spa",
+      "website": "https://www.austindentalspa.com",
+      "location": "Austin, TX",
+      "country": "United States",
+      "services": [
+        "DURAthin Porcelain Veneers",
+        "Smile Makeovers",
+        "Invisalign Clear Aligners",
+        "Sedation Dentistry",
+        "Teeth Whitening"
+      ],
+      "contact_channels": {
+        "email": null,
+        "contact_page": "https://www.austindentalspa.com/contact/",
+        "phone": null,
+        "decision_maker": "Dr. Mark Sweeney (Founder)"
+      },
+      "observable_gaps": [
+        "High-ticket cosmetic inquiries (veneers & smile makeovers) route through a static consultation request form with no instant 24/7 AI triage or ballpark investment guide.",
+        "After-hours website visitors and missed phone calls wait until the next business day for a callback, risking drop-off to competing Austin cosmetic practices.",
+        "No interactive smile-goal qualification or automated SMS/calendar booking flow on initial inquiry."
+      ],
+      "evidence_notes": "Independent Austin cosmetic practice led by Dr. Mark Sweeney specializing in high-ticket DURAthin veneers and sedation dentistry; relies on static appointment request forms and phone calls."
+    }
+  ]
+}

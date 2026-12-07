@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "QualificationAudit",
+  "type": "object",
+  "required": [
+    "slug",
+    "company_name",
+    "icp_score",
+    "qualified",
+    "score_breakdown",
+    "top_pain_points",
+    "estimated_monthly_leak_usd",
+    "recommended_retainer_usd",
+    "recommended_setup_fee_usd",
+    "micro_demo_concept",
+    "deliverable_scope_14_days"
+  ],
+  "properties": {
+    "slug": { "type": "string" },
+    "company_name": { "type": "string" },
+    "icp_score": { "type": "integer", "minimum": 0, "maximum": 100 },
+    "qualified": { "type": "boolean" },
+    "score_breakdown": {
+      "type": "object",
+      "required": ["geo_ticket_fit", "automation_gap", "reachability", "demo_wow_factor"],
+      "properties": {
+        "geo_ticket_fit": { "type": "integer", "minimum": 0, "maximum": 30 },
+        "automation_gap": { "type": "integer", "minimum": 0, "maximum": 30 },
+        "reachability": { "type": "integer", "minimum": 0, "maximum": 20 },
+        "demo_wow_factor": { "type": "integer", "minimum": 0, "maximum": 20 }
+      }
+    },
+    "top_pain_points": { "type": "array", "items": { "type": "string" } },
+    "estimated_monthly_leak_usd": { "type": "integer" },
+    "recommended_retainer_usd": { "type": "integer" },
+    "recommended_setup_fee_usd": { "type": "integer" },
+    "micro_demo_concept": { "type": "string" },
+    "deliverable_scope_14_days": { "type": "array", "items": { "type": "string" } }
+  }
+}

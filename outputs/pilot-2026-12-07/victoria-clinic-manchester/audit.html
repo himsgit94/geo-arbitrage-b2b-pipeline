@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Executive ROI Audit — Victoria Clinic Manchester</title>
+  <style>
+    :root {
+      --navy: #0e2235;
+      --teal: #0d7a6f;
+      --teal-soft: #e6f4f2;
+      --gold: #b8925a;
+      --bg: #f4f6f9;
+      --surface: #ffffff;
+      --border: #dfe6ee;
+      --text: #182737;
+      --muted: #5a6c7d;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.48;
+      padding: 28px 18px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .page {
+      max-width: 900px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      box-shadow: 0 12px 34px rgba(14, 34, 53, 0.08);
+      overflow: hidden;
+    }
+
+    /* Header */
+    .header {
+      background: linear-gradient(135deg, var(--navy) 0%, #173654 100%);
+      color: #ffffff;
+      padding: 26px 32px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    .header .eyebrow {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: #8ce2d6;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+    .header h1 {
+      font-size: 24px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+    .header .meta {
+      font-size: 13px;
+      color: #c8daea;
+      margin-top: 4px;
+    }
+
+    .score-pill {
+      background: rgba(255,255,255,0.1);
+      border: 1px solid rgba(255,255,255,0.2);
+      border-radius: 12px;
+      padding: 12px 18px;
+      text-align: center;
+      min-width: 145px;
+    }
+    .score-pill .s-label {
+      font-size: 10.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #b7d2e8;
+      font-weight: 700;
+    }
+    .score-pill .s-num {
+      font-size: 26px;
+      font-weight: 800;
+      color: #6ee7b7;
+      line-height: 1.15;
+    }
+    .score-pill .s-sub {
+      font-size: 11px;
+      color: #d7e5f2;
+    }
+
+    /* CTA Bar */
+    .cta-bar {
+      background: var(--teal-soft);
+      border-bottom: 1px solid #cce6e2;
+      padding: 14px 32px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+    .cta-bar p {
+      font-size: 13.5px;
+      color: #0b4a43;
+      font-weight: 500;
+    }
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--teal);
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 13.5px;
+      font-weight: 700;
+      padding: 10px 18px;
+      border-radius: 9px;
+      box-shadow: 0 4px 12px rgba(13, 122, 111, 0.25);
+      transition: background 0.15s, transform 0.15s;
+    }
+    .btn-primary:hover {
+      background: #095c54;
+      transform: translateY(-1px);
+    }
+
+    /* Content */
+    .content {
+      padding: 26px 32px 30px;
+      display: flex;
+      flex-direction: column;
+      gap: 22px;
+    }
+
+    .kpi-strip {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+    }
+    @media (max-width: 720px) {
+      .kpi-strip { grid-template-columns: repeat(2, 1fr); }
+    }
+    .kpi {
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 13px 14px;
+    }
+    .kpi .k-label {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--muted);
+    }
+    .kpi .k-val {
+      font-size: 20px;
+      font-weight: 800;
+      color: var(--navy);
+      margin-top: 3px;
+    }
+    .kpi .k-val.teal { color: var(--teal); }
+    .kpi .k-sub {
+      font-size: 11.5px;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+
+    h2 {
+      font-size: 14px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      color: var(--navy);
+      margin-bottom: 10px;
+      padding-bottom: 6px;
+      border-bottom: 2px solid #edf2f7;
+    }
+
+    .gap-list {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+    }
+    @media (max-width: 760px) {
+      .gap-list { grid-template-columns: 1fr; }
+    }
+    .gap-card {
+      background: #fbfcfd;
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--teal);
+      border-radius: 10px;
+      padding: 13px 14px;
+    }
+    .gap-card h3 {
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 5px;
+    }
+    .gap-card p {
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+
+    .two-col {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 18px;
+      align-items: start;
+    }
+    @media (max-width: 760px) {
+      .two-col { grid-template-columns: 1fr; }
+    }
+
+    .roadmap {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .week-box {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 14px;
+      background: #fbfcfd;
+    }
+    .week-box .w-title {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--teal);
+      margin-bottom: 5px;
+    }
+    .week-box ul {
+      padding-left: 16px;
+      font-size: 12.5px;
+      color: var(--text);
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .pricing-box {
+      border: 1px solid #cbd5e1;
+      border-radius: 12px;
+      padding: 16px 18px;
+      background: #f8fafc;
+    }
+    .price-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      padding: 7px 0;
+      border-bottom: 1px solid #e2e8f0;
+      font-size: 13px;
+    }
+    .price-row:last-of-type { border-bottom: none; }
+    .price-row strong {
+      font-size: 16px;
+      color: var(--navy);
+    }
+    .pricing-note {
+      margin-top: 10px;
+      padding: 10px 12px;
+      background: var(--teal-soft);
+      border-radius: 8px;
+      font-size: 12px;
+      color: #0b4a43;
+      line-height: 1.45;
+    }
+
+    .footer-bar {
+      padding: 13px 32px;
+      border-top: 1px solid var(--border);
+      background: #fbfcfd;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 12px;
+      color: var(--muted);
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .footer-bar a {
+      color: var(--teal);
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    @media print {
+      body { background: #fff; padding: 0; }
+      .page { box-shadow: none; border: none; border-radius: 0; max-width: 100%; }
+      .btn-primary { box-shadow: none; }
+    }
+  </style>
+</head>
+<body>
+  <article class="page">
+    <!-- Executive Header -->
+    <header class="header">
+      <div>
+        <div class="eyebrow">1-Page Executive ROI Audit · Private Dental Automation</div>
+        <h1>Victoria Clinic Manchester</h1>
+        <div class="meta">victoriaclinic.uk · Manchester City Centre (Next to Victoria Station) · 0161 832 4153</div>
+      </div>
+      <div class="score-pill">
+        <div class="s-label">Automation Fit</div>
+        <div class="s-num">84 / 100</div>
+        <div class="s-sub">High-ROI Pilot Candidate</div>
+      </div>
+    </header>
+
+    <!-- Prominent Link to Interactive Prototype -->
+    <div class="cta-bar">
+      <p><strong>Live Prototype Ready:</strong> Test Victoria Clinic Manchester's 24/7 AI Patient Triage &amp; Implant/Invisalign Finance Estimator.</p>
+      <a class="btn-primary" href="./demo.html">Open Interactive Prototype →</a>
+    </div>
+
+    <div class="content">
+      <!-- KPI Strip -->
+      <section class="kpi-strip">
+        <div class="kpi">
+          <div class="k-label">Est. Monthly Leak</div>
+          <div class="k-val teal">$5,800 / mo</div>
+          <div class="k-sub">≈ £4,580 GBP/mo conservative</div>
+        </div>
+        <div class="kpi">
+          <div class="k-label">Annual Recovery</div>
+          <div class="k-val">$69,600 / yr</div>
+          <div class="k-sub">Based on 2 lost cases/month</div>
+        </div>
+        <div class="kpi">
+          <div class="k-label">Break-Even Point</div>
+          <div class="k-val">1 Case / mo</div>
+          <div class="k-sub">Single implant or Invisalign</div>
+        </div>
+        <div class="kpi">
+          <div class="k-label">Deployment Speed</div>
+          <div class="k-val">14 Days</div>
+          <div class="k-sub">Zero disruption to reception</div>
+        </div>
+      </section>
+
+      <!-- Observed Gaps -->
+      <section>
+        <h2>Observed Intake &amp; Conversion Gaps on victoriaclinic.uk</h2>
+        <div class="gap-list">
+          <div class="gap-card">
+            <h3>1. After-Hours &amp; Peak-Call Leakage</h3>
+            <p>High-ticket implant and Invisalign enquiries rely primarily on phone (0161 832 4153) and email (info@victoriaclinic.uk). Evening browsers and missed calls wait hours for a callback and often enquire with a competing city-centre clinic.</p>
+          </div>
+          <div class="gap-card">
+            <h3>2. No Instant Finance Estimator</h3>
+            <p>Prospective implant and Invisalign patients search for monthly payment clarity before booking. Without an interactive finance guide on-site, reception spends valuable desk time fielding unqualified price-shopping calls.</p>
+          </div>
+          <div class="gap-card">
+            <h3>3. Manual Multidisciplinary Routing</h3>
+            <p>Enquiries across Implantology, Invisalign Orthodontics, Composite Bonding, and Same-Day Emergency Care require manual reception sorting instead of instant automated triage and structured booking briefs.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Roadmap + Pricing -->
+      <section class="two-col">
+        <div>
+          <h2>14-Day Deployment Roadmap</h2>
+          <div class="roadmap">
+            <div class="week-box">
+              <div class="w-title">Week 1 — Build, Finance Logic &amp; Department Routing</div>
+              <ul>
+                <li>Deploy branded 24/7 AI Patient Triage &amp; Implant/Invisalign Finance Estimator on victoriaclinic.uk.</li>
+                <li>Configure automated routing across Implantology, Orthodontics, Cosmetic Bonding, and Urgent Emergency Care.</li>
+                <li>Connect structured Reception Triage Summaries directly to clinic email (info@victoriaclinic.uk) &amp; PMS/CRM.</li>
+              </ul>
+            </div>
+            <div class="week-box">
+              <div class="w-title">Week 2 — Missed-Call Fallback, QA &amp; Go-Live</div>
+              <ul>
+                <li>Enable instant missed-call SMS/WhatsApp text-back for 0161 832 4153 during peak desk hours and evenings.</li>
+                <li>Clinical copy &amp; GDC-compliant finance disclaimer sign-off with practice management.</li>
+                <li>15-minute reception handover and live monthly lead-recovery dashboard.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <h2>Transparent Pilot Pricing</h2>
+          <div class="pricing-box">
+            <div class="price-row">
+              <span>One-Time Setup &amp; Integration</span>
+              <strong>$1,500</strong>
+            </div>
+            <div class="price-row">
+              <span>Managed AI Concierge Retainer</span>
+              <strong>$2,000 / mo</strong>
+            </div>
+            <div class="price-row">
+              <span>Projected Net Monthly Gain</span>
+              <strong style="color: var(--teal);">+$3,800 / mo</strong>
+            </div>
+            <div class="pricing-note">
+              <strong>Conservative ROI Math:</strong> At 40 monthly high-value enquiries, a 20% missed-call/after-hours rate (8 leads) and 25% close rate equals <strong>2 lost cases/month (~$5,800)</strong>. Recovering just 1 implant or Invisalign patient per month makes the pilot self-funding.
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <footer class="footer-bar">
+      <span>Prepared for Victoria Clinic Manchester · Confidential Executive Brief</span>
+      <a href="./demo.html">Launch Live Interactive Prototype (demo.html) →</a>
+    </footer>
+  </article>
+</body>
+</html>

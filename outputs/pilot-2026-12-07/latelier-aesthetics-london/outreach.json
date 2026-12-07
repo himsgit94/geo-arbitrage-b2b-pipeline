@@ -1,0 +1,18 @@
+{
+  "slug": "latelier-aesthetics-london",
+  "company_name": "L'Atelier Aesthetics",
+  "email_1": {
+    "subject": "quick idea for L'Atelier enquiries",
+    "body": "Hi L'Atelier Aesthetics team,\n\nI noticed new patient enquiries on your site currently split between email, Instagram DMs, and the booking portal — which often creates friction for first-time patients unsure whether they need Profhilo, fillers, or laser before booking a paid consultation.\n\nI put together a quick interactive AI skin concierge prototype tailored to L'Atelier Aesthetics at 101 Harley Street, complete with a live coordinator triage card.\n\nMind if I send over the 60-second preview link?\n\nBest,\n[Your Name]"
+  },
+  "followup_1": {
+    "subject": "Re: quick idea for L'Atelier enquiries",
+    "body": "Hi team,\n\nQuick follow-up on the prototype I built for L'Atelier Aesthetics.\n\nOn conservative Harley Street numbers, recovering just 3 after-hours or undecided DM/email enquiries a month (around $2,000 average treatment plan value) works out to roughly $6,000/month in bookings that otherwise go quiet.\n\nHappy to send the private preview link if you'd like a quick look — no call needed.\n\nBest,\n[Your Name]"
+  },
+  "followup_2": {
+    "subject": "closing the loop — L'Atelier prototype",
+    "body": "Hi team,\n\nI'll leave this here so I'm not crowding your inbox. The interactive AI skin concierge preview for 101 Harley Street is ready whenever you'd like to see it — just reply 'send it' and I'll drop the link straight over.\n\nWishing you a great week ahead.\n\nBest,\n[Your Name]"
+  },
+  "dm_short": "Hi L'Atelier Aesthetics team — noticed new enquiries split between email, Instagram DMs, and the booking portal, so I built a quick interactive AI skin concierge prototype tailored to your 101 Harley Street clinic. Mind if I send over the 60-second preview link?",
+  "loom_script_60s": "[0:00–0:12] Hi L'Atelier Aesthetics team — I was looking at your 101 Harley Street site and noticed new patients currently bounce between email, Instagram DMs, and the booking portal, especially when they're unsure whether they need Profhilo, fillers, or laser.\n[0:12–0:32] So instead of sending a slide deck, I built a working 60-second preview tailored to your clinic. On the left is a 24/7 AI Skin Concierge — when a patient asks about evening laser resurfacing or event downtime, it answers in your clinic's tone, qualifies their goals, recommends the right consultation, and reserves a slot.\n[0:32–0:46] On the right, your clinic coordinator automatically receives a structured Pre-Consultation Triage Card with skin concerns, downtime window, and indicative plan value — zero manual back-and-forth.\n[0:46–1:00] Below that is a quick ROI audit: even recovering 3 stalled enquiries a month is roughly $6,000/month in treatment plans. If you'd like to explore a 14-day pilot for 101 Harley Street, just reply to this email and we can walk through it."
+}

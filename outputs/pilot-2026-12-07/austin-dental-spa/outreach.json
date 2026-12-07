@@ -1,0 +1,18 @@
+{
+  "slug": "austin-dental-spa",
+  "company_name": "Austin Dental Spa",
+  "email_1": {
+    "subject": "quick prototype for austin dental spa",
+    "body": "Dr. Sweeney,\n\nI was looking at austindentalspa.com and noticed high-ticket DURAthin veneer and smile makeover inquiries go through a static contact form, so anyone browsing after hours has to wait until the next business day for a callback.\n\nI built a quick 60-second interactive AI Smile Concierge prototype tailored to Austin Dental Spa—it answers veneer, Invisalign, and sedation questions 24/7, qualifies timeline, and books consult slots.\n\nNo pitch deck or call needed. Mind if I send over the preview link?"
+  },
+  "followup_1": {
+    "subject": "Re: quick prototype for austin dental spa",
+    "body": "Dr. Sweeney,\n\nQuick follow-up on the Austin Dental Spa concierge preview.\n\nEven conservatively, if 2 after-hours veneer or Invisalign inquiries a month cool off while waiting for a next-day callback, that's roughly $7,200/mo walking out the door to another Austin practice.\n\nThe interactive demo I put together takes under a minute to click through on your phone or desktop. Want me to drop the link here?"
+  },
+  "followup_2": {
+    "subject": "closing the loop — austin dental spa",
+    "body": "Dr. Sweeney,\n\nI know your schedule is packed, so I'll leave this here and stop filling your inbox.\n\nIf capturing after-hours veneer, smile makeover, and sedation inquiries automatically ever moves up the priority list this quarter, just reply \"preview\" and I'll send the Austin Dental Spa prototype right over.\n\nWishing you and the team a great week."
+  },
+  "dm_short": "Hi Dr. Sweeney — noticed DURAthin veneer and smile makeover inquiries on austindentalspa.com currently wait on a static form callback after hours. I built a quick interactive 24/7 Smile Concierge prototype branded for Austin Dental Spa; mind if I send the 60-second preview link?",
+  "loom_script_60s": "Hey Dr. Sweeney, I put together a quick 60-second preview specifically for Austin Dental Spa. When I looked at austindentalspa.com, I noticed that someone researching DURAthin veneers or sedation dentistry at 9 PM only sees a static request form—meaning they wait until tomorrow for a callback while possibly messaging two other Austin cosmetic practices. So I built this working prototype of a 24/7 AI Smile Concierge branded for your practice. Watch what happens when a patient clicks DURAthin Veneers Cost and Timeline: it gives a warm, accurate overview, shares transparent ballpark ranges, qualifies their timeline, and offers a real consultation slot—while instantly populating this structured CRM lead card for your front desk. Below that is a conservative ROI calculator: recovering just two missed cosmetic cases a month at a $3,500 average is over $7,200 a month in recovered revenue. If this looks useful, reply and I'll send the live link so you can test it yourself."
+}

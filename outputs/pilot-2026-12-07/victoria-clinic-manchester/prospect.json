@@ -1,0 +1,26 @@
+{
+  "slug": "victoria-clinic-manchester",
+  "company_name": "Victoria Clinic Manchester",
+  "website": "https://victoriaclinic.uk",
+  "location": "Manchester City Centre",
+  "country": "United Kingdom",
+  "services": [
+    "Dental Implants",
+    "Invisalign Orthodontics",
+    "Composite Bonding",
+    "Cosmetic Dentistry",
+    "Emergency Dental Care"
+  ],
+  "contact_channels": {
+    "email": "info@victoriaclinic.uk",
+    "contact_page": "https://victoriaclinic.uk/contact/",
+    "phone": "0161 832 4153",
+    "decision_maker": null
+  },
+  "observable_gaps": [
+    "High-value implant and Invisalign inquiries rely heavily on phone calls (0161 832 4153) and email (info@victoriaclinic.uk), creating missed-call and slow-response leakage during busy clinic hours and evenings.",
+    "No interactive treatment & finance/monthly-payment estimator on the site to pre-qualify implant and orthodontic leads before reception calls back.",
+    "Multidisciplinary clinic inquiries (dental vs. orthodontics vs. implants) require manual reception routing instead of automated instant triage."
+  ],
+  "evidence_notes": "Modern multidisciplinary private clinic next to Manchester Victoria Station offering dental implants and Invisalign; public email info@victoriaclinic.uk and phone intake."
+}

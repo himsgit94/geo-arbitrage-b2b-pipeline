@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Geo-Arbitrage B2B Pipeline — HITL Review Hub</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo-dot"></div>
+      <div>
+        <h1>Geo-Arbitrage B2B Pipeline</h1>
+        <p class="subtitle">Human-in-the-Loop Review Hub · Scout → Audit → Micro-Demo → Outreach</p>
+      </div>
+    </div>
+    <div class="topbar-actions">
+      <select id="runSelect" class="select-input" aria-label="Select pipeline run"></select>
+      <select id="statusFilter" class="select-input" aria-label="Filter by status">
+        <option value="all">All Statuses</option>
+        <option value="pending">Pending Review</option>
+        <option value="approved">Approved</option>
+        <option value="sent">Sent</option>
+        <option value="replied">Replied</option>
+      </select>
+      <button id="exportCsvBtn" class="btn btn-primary">Export Approved CSV</button>
+    </div>
+  </header>
+
+  <section class="kpi-strip" id="kpiStrip"></section>
+
+  <main class="workspace">
+    <aside class="prospect-list" id="prospectList">
+      <div class="empty-state">Loading prospects...</div>
+    </aside>
+
+    <section class="detail-pane" id="detailPane">
+      <div class="empty-state">Select a prospect on the left to inspect their audit, live micro-demo, and outreach sequence.</div>
+    </section>
+  </main>
+
+  <div id="toast" class="toast hidden"></div>
+
+  <!-- Local file:// compatible manifest loader -->
+  <script src="../outputs/manifest.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

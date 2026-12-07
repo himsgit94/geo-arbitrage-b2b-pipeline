@@ -1,0 +1,27 @@
+{
+  "slug": "austin-dental-spa",
+  "company_name": "Austin Dental Spa",
+  "icp_score": 88,
+  "qualified": true,
+  "score_breakdown": {
+    "geo_ticket_fit": 28,
+    "automation_gap": 26,
+    "reachability": 16,
+    "demo_wow_factor": 18
+  },
+  "top_pain_points": [
+    "High-ticket cosmetic inquiries (DURAthin porcelain veneers and full smile makeovers) hit a static consultation request form with no instant 24/7 triage or transparent ballpark investment guide.",
+    "After-hours website visitors and unanswered front-desk calls wait until the next business day for a callback, creating high drop-off risk in a competitive Austin cosmetic market.",
+    "Lack of automated smile-goal qualification, sedation-anxiety intake, and instant SMS/calendar booking forces front-desk staff into slow manual phone tag."
+  ],
+  "estimated_monthly_leak_usd": 7200,
+  "recommended_retainer_usd": 2500,
+  "recommended_setup_fee_usd": 1500,
+  "micro_demo_concept": "Branded 24/7 AI Smile Concierge & Missed-Lead Revenue Recovery Calculator tailored to Austin Dental Spa—triaging DURAthin veneers, Invisalign, and sedation dentistry inquiries in real time, qualifying timeline/budget, booking consult slots, and outputting an instant CRM lead card.",
+  "deliverable_scope_14_days": [
+    "Custom-trained 24/7 AI Smile Concierge embedded on austindentalspa.com covering DURAthin veneers, smile makeovers, Invisalign, sedation dentistry, and whitening with compliant ballpark ranges.",
+    "Automated Missed-Call Text-Back & SMS Qualification flow that engages unanswered calls within 15 seconds and routes high-intent cosmetic leads to consultation booking.",
+    "Direct calendar & front-desk CRM/PMS handoff generating structured lead summaries (service interest, smile goals, anxiety/sedation notes, preferred consultation window).",
+    "End-to-end QA testing, tone calibration with Dr. Mark Sweeney's clinical standards, staff walkthrough, and live conversion tracking dashboard."
+  ]
+}

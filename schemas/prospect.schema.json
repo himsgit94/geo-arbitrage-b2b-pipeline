@@ -1,0 +1,45 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ProspectBatch",
+  "type": "object",
+  "required": ["niche_id", "prospects"],
+  "properties": {
+    "niche_id": { "type": "string" },
+    "prospects": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "slug",
+          "company_name",
+          "website",
+          "location",
+          "country",
+          "services",
+          "contact_channels",
+          "observable_gaps",
+          "evidence_notes"
+        ],
+        "properties": {
+          "slug": { "type": "string", "description": "lowercase kebab-case identifier" },
+          "company_name": { "type": "string" },
+          "website": { "type": "string" },
+          "location": { "type": "string" },
+          "country": { "type": "string" },
+          "services": { "type": "array", "items": { "type": "string" } },
+          "contact_channels": {
+            "type": "object",
+            "properties": {
+              "email": { "type": ["string", "null"] },
+              "contact_page": { "type": ["string", "null"] },
+              "phone": { "type": ["string", "null"] },
+              "decision_maker": { "type": ["string", "null"] }
+            }
+          },
+          "observable_gaps": { "type": "array", "items": { "type": "string" } },
+          "evidence_notes": { "type": "string" }
+        }
+      }
+    }
+  }
+}

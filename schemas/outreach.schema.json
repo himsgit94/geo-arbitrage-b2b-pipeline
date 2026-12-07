@@ -1,0 +1,36 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "OutreachSequence",
+  "type": "object",
+  "required": ["slug", "company_name", "email_1", "followup_1", "followup_2", "dm_short", "loom_script_60s"],
+  "properties": {
+    "slug": { "type": "string" },
+    "company_name": { "type": "string" },
+    "email_1": {
+      "type": "object",
+      "required": ["subject", "body"],
+      "properties": {
+        "subject": { "type": "string" },
+        "body": { "type": "string" }
+      }
+    },
+    "followup_1": {
+      "type": "object",
+      "required": ["subject", "body"],
+      "properties": {
+        "subject": { "type": "string" },
+        "body": { "type": "string" }
+      }
+    },
+    "followup_2": {
+      "type": "object",
+      "required": ["subject", "body"],
+      "properties": {
+        "subject": { "type": "string" },
+        "body": { "type": "string" }
+      }
+    },
+    "dm_short": { "type": "string" },
+    "loom_script_60s": { "type": "string" }
+  }
+}

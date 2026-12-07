@@ -1,0 +1,26 @@
+{
+  "slug": "latelier-aesthetics-london",
+  "company_name": "L'Atelier Aesthetics",
+  "website": "https://latelieraesthetics.co.uk",
+  "location": "101 Harley Street, Marylebone, London",
+  "country": "United Kingdom",
+  "services": [
+    "Dermal Fillers & Anti-Wrinkle Injectables",
+    "Medical-Grade Laser & Skin Resurfacing",
+    "Bespoke Skin Consultations",
+    "Profhilo & Biostimulators",
+    "HydraFacial & Medical Facials"
+  ],
+  "contact_channels": {
+    "email": "info@latelieraesthetics.co.uk",
+    "contact_page": "https://latelieraesthetics.co.uk/contact/",
+    "phone": null,
+    "decision_maker": null
+  },
+  "observable_gaps": [
+    "New patient inquiries are split across email (info@latelieraesthetics.co.uk), Instagram DMs, and a standard booking portal without a unified 24/7 AI skin & treatment triage concierge.",
+    "First-time Harley Street patients unsure which treatment matches their skin concern (e.g., pigmentation vs. volume loss) face friction before booking a paid consultation.",
+    "No automated instant FAQ + pre-consultation qualification summary pushed to clinic coordinators before the appointment."
+  ],
+  "evidence_notes": "Boutique aesthetics clinic at 101 Harley Street, London; high-ticket medical aesthetics treatments with public email info@latelieraesthetics.co.uk and manual DM/email inquiries."
+}

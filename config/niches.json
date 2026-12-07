@@ -1,0 +1,64 @@
+{
+  "default_niche": "us_uk_medspa_dental",
+  "usd_to_inr": 84,
+  "niches": {
+    "us_uk_medspa_dental": {
+      "label": "US/UK Private Dental & MedSpa Clinics",
+      "target_regions": ["United States", "United Kingdom"],
+      "avg_deal_value_usd": 2200,
+      "suggested_retainer_usd": 2000,
+      "setup_fee_usd": 1500,
+      "demo_template_type": "ai_patient_concierge_booking",
+      "search_queries": [
+        "private cosmetic dental clinic Austin Texas book consultation",
+        "aesthetic medspa London boutique clinic contact form",
+        "private dentist Manchester Invisalign implants contact us",
+        "medspa Miami facial aesthetics consultation request"
+      ],
+      "qualification_criteria": [
+        "Independent or boutique clinic (1-5 locations, not a massive corporate chain or directory)",
+        "Located in US, UK, or EU",
+        "Offers high-ticket treatments ($1,000+ / £800+ such as Invisalign, implants, laser, injectables)",
+        "Observable intake friction: static contact form, no 24/7 instant qualification/booking assistant, or no instant cost/treatment estimator"
+      ]
+    },
+    "us_uk_home_services": {
+      "label": "US/UK High-Ticket Home Services (HVAC, Roofing, Plumbing)",
+      "target_regions": ["United States", "United Kingdom"],
+      "avg_deal_value_usd": 3500,
+      "suggested_retainer_usd": 2500,
+      "setup_fee_usd": 1500,
+      "demo_template_type": "ai_emergency_quote_dispatcher",
+      "search_queries": [
+        "family owned HVAC repair Dallas Texas request quote",
+        "local roofing contractor Denver Colorado free estimate",
+        "heating and boiler installation Bristol UK contact us"
+      ],
+      "qualification_criteria": [
+        "Local family-owned or regional contractor (not national franchise)",
+        "Located in US or UK",
+        "High-ticket jobs ($1,500+ replacements/repairs)",
+        "Observable friction: phone-only emergency booking or slow static quote form with no instant ballpark estimator"
+      ]
+    },
+    "us_uk_b2b_agencies": {
+      "label": "US/UK Boutique B2B Agencies (Recruiting, Marketing, Accounting)",
+      "target_regions": ["United States", "United Kingdom", "EU"],
+      "avg_deal_value_usd": 4000,
+      "suggested_retainer_usd": 3000,
+      "setup_fee_usd": 2000,
+      "demo_template_type": "ai_lead_enrichment_audit_dashboard",
+      "search_queries": [
+        "boutique B2B recruiting agency London tech hiring contact",
+        "performance marketing agency New York ecommerce book a call",
+        "fractional CFO accounting firm UK SaaS contact"
+      ],
+      "qualification_criteria": [
+        "Boutique firm (5-40 employees)",
+        "Located in US, UK, or EU",
+        "Relies heavily on outbound prospecting, manual lead research, or manual client reporting",
+        "Observable friction: generic discovery form, no interactive ROI calculator or automated intake triage"
+      ]
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "slug": "latelier-aesthetics-london",
+  "company_name": "L'Atelier Aesthetics",
+  "icp_score": 86,
+  "qualified": true,
+  "score_breakdown": {
+    "geo_ticket_fit": 28,
+    "automation_gap": 25,
+    "reachability": 15,
+    "demo_wow_factor": 18
+  },
+  "top_pain_points": [
+    "New patient enquiries are fragmented across email (info@latelieraesthetics.co.uk), Instagram DMs, and a standard booking portal, creating evening and weekend response gaps.",
+    "First-time Harley Street patients unsure whether they need Profhilo, dermal fillers, or medical-grade laser resurfacing hesitate before committing to a paid consultation.",
+    "Clinic coordinators handle repetitive downtime, pricing, and event-timing FAQs manually without an automated pre-consultation qualification summary."
+  ],
+  "estimated_monthly_leak_usd": 6000,
+  "recommended_retainer_usd": 2000,
+  "recommended_setup_fee_usd": 1500,
+  "micro_demo_concept": "A luxury 24/7 AI Skin & Treatment Triage Concierge branded for L'Atelier Aesthetics (101 Harley Street) that answers downtime and pricing FAQs, guides undecided patients to the right consultation, captures event timelines, reserves slots, and generates a live Coordinator Triage Card — paired with an interactive Missed-Lead Revenue Recovery Calculator.",
+  "deliverable_scope_14_days": [
+    "Days 1-4: Configure and brand the 24/7 AI Skin Concierge on L'Atelier Aesthetics' treatments, downtime guidance, fee ranges, and Harley Street consultation policies.",
+    "Days 5-8: Unify website, email, and Instagram DM enquiries into a single triage workflow that pushes structured Coordinator Pre-Consultation Summaries to clinic staff.",
+    "Days 9-11: Integrate live consultation calendar booking, automated SMS/email appointment reminders, and polite follow-ups for undecided first-time enquiries.",
+    "Days 12-14: Clinical tone QA with your team, staff handoff walkthrough, and live launch with weekly enquiry-to-consultation tracking."
+  ]
+}
