@@ -5,27 +5,80 @@
       "slug": "austin-dental-spa",
       "company_name": "Austin Dental Spa",
       "website": "https://www.austindentalspa.com",
+      "address": "3305 Northland Dr, Suite #515, Austin, TX 78731",
       "location": "Austin, TX",
       "country": "United States",
+      "office_hours": {
+        "monday": "8:00 AM – 5:00 PM",
+        "tuesday": "8:00 AM – 5:00 PM",
+        "wednesday": "8:00 AM – 5:00 PM",
+        "thursday": "7:00 AM – 2:00 PM",
+        "friday": "Closed",
+        "saturday": "Closed",
+        "sunday": "Closed",
+        "weekend_coverage_gap_hours": 90,
+        "weekend_gap_window": "Thursday 2:00 PM → Monday 8:00 AM (89+ hours uninterrupted)"
+      },
+      "doctors": [
+        {
+          "name": "Dr. Mark Sweeney, DDS",
+          "role": "Founder (Practicing since 1979)",
+          "specialties": [
+            "DURAthin® Porcelain Veneers",
+            "Smile Makeovers",
+            "Sedation Dentistry"
+          ]
+        },
+        {
+          "name": "Dr. Krista Froehlich (DeCoursin), DDS",
+          "role": "Cosmetic & Restorative Dentist",
+          "specialties": [
+            "Porcelain Veneers",
+            "Smile Makeovers",
+            "Invisalign Clear Aligners",
+            "Dental Implants"
+          ]
+        },
+        {
+          "name": "Dr. Elaheh \"Ela\" Askari, DMD",
+          "role": "Comprehensive & Digital Dentist",
+          "specialties": [
+            "Comprehensive Care",
+            "3D Digital Scanning",
+            "CEREC Single-Visit Crowns"
+          ]
+        }
+      ],
       "services": [
-        "DURAthin Porcelain Veneers",
+        "DURAthin® Porcelain Veneers",
         "Smile Makeovers",
         "Invisalign Clear Aligners",
         "Sedation Dentistry",
-        "Teeth Whitening"
+        "CEREC Single-Visit Crowns",
+        "3D Digital Scanning",
+        "Dental Implants",
+        "TruDenta"
+      ],
+      "signature_differentiators": [
+        "Complimentary hand, arm, and foot massages by a licensed massage therapist",
+        "Warm blankets and aromatherapy for anxious patients",
+        "CEREC single-visit crowns",
+        "DURAthin® minimal-prep porcelain veneers",
+        "TruDenta headache/TMJ therapy",
+        "Full-spectrum sedation dentistry"
       ],
       "contact_channels": {
         "email": null,
         "contact_page": "https://www.austindentalspa.com/contact/",
-        "phone": null,
-        "decision_maker": "Dr. Mark Sweeney (Founder)"
+        "phone": "(512) 452-9296",
+        "decision_maker": "Dr. Mark Sweeney, DDS (Founder)"
       },
       "observable_gaps": [
-        "High-ticket cosmetic inquiries (veneers & smile makeovers) route through a static consultation request form with no instant 24/7 AI triage or ballpark investment guide.",
-        "After-hours website visitors and missed phone calls wait until the next business day for a callback, risking drop-off to competing Austin cosmetic practices.",
-        "No interactive smile-goal qualification or automated SMS/calendar booking flow on initial inquiry."
+        "89+ hour uninterrupted weekend coverage gap (Thursday 2:00 PM → Monday 8:00 AM): office is closed Friday–Sunday, so high-ticket DURAthin® veneer and sedation patients browsing Fri/Sat/Sun hit voicemail or a static request form.",
+        "No instant 24/7 doctor-routing triage to match incoming cosmetic inquiries between Dr. Mark Sweeney (DURAthin® veneers/sedation), Dr. Krista Froehlich (Invisalign/veneers/implants), and Dr. Elaheh Askari (CEREC/3D scanning).",
+        "Anxious patients researching sedation and spa amenities (complimentary massage, warm blankets, aromatherapy) receive no immediate empathetic reassurance or Mon–Thu consultation booking during closed hours."
       ],
-      "evidence_notes": "Independent Austin cosmetic practice led by Dr. Mark Sweeney specializing in high-ticket DURAthin veneers and sedation dentistry; relies on static appointment request forms and phone calls."
+      "evidence_notes": "Established independent Austin cosmetic & spa-focused dental practice at 3305 Northland Dr, Suite #515, Austin, TX 78731 ((512) 452-9296), founded by Dr. Mark Sweeney (practicing since 1979) with Dr. Krista Froehlich and Dr. Elaheh Askari. Open Mon–Wed 8am–5pm and Thu 7am–2pm, closed Fri–Sun—creating an 89+ hour weekly weekend conversion gap."
     }
   ]
 }

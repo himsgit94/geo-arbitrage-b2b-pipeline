@@ -1,27 +1,50 @@
 {
   "slug": "austin-dental-spa",
   "company_name": "Austin Dental Spa",
-  "icp_score": 88,
+  "address": "3305 Northland Dr, Suite #515, Austin, TX 78731",
+  "phone": "(512) 452-9296",
+  "icp_score": 92,
   "qualified": true,
   "score_breakdown": {
-    "geo_ticket_fit": 28,
-    "automation_gap": 26,
+    "geo_ticket_fit": 29,
+    "automation_gap": 28,
     "reachability": 16,
-    "demo_wow_factor": 18
+    "demo_wow_factor": 19
   },
+  "coverage_gap_analysis": {
+    "office_hours": "Mon–Wed 8:00 AM–5:00 PM, Thu 7:00 AM–2:00 PM, Closed Fri–Sun",
+    "open_hours_per_week": 34,
+    "closed_hours_per_week": 134,
+    "weekend_gap_window": "Thursday 2:00 PM → Monday 8:00 AM",
+    "weekend_gap_hours": "89+ hours uninterrupted every weekend"
+  },
+  "doctor_routing_matrix": [
+    {
+      "doctor": "Dr. Mark Sweeney, DDS",
+      "focus": "DURAthin® porcelain veneers, full smile makeovers, sedation dentistry"
+    },
+    {
+      "doctor": "Dr. Krista Froehlich (DeCoursin), DDS",
+      "focus": "Invisalign clear aligners, porcelain veneers, smile makeovers, dental implants"
+    },
+    {
+      "doctor": "Dr. Elaheh \"Ela\" Askari, DMD",
+      "focus": "CEREC single-visit crowns, 3D digital scanning, comprehensive care"
+    }
+  ],
   "top_pain_points": [
-    "High-ticket cosmetic inquiries (DURAthin porcelain veneers and full smile makeovers) hit a static consultation request form with no instant 24/7 triage or transparent ballpark investment guide.",
-    "After-hours website visitors and unanswered front-desk calls wait until the next business day for a callback, creating high drop-off risk in a competitive Austin cosmetic market.",
-    "Lack of automated smile-goal qualification, sedation-anxiety intake, and instant SMS/calendar booking forces front-desk staff into slow manual phone tag."
+    "89+ Hour Weekend Conversion Gap (Thu 2:00 PM → Mon 8:00 AM): Because Austin Dental Spa closes Thursday at 2 PM and is closed Friday–Sunday, high-ticket DURAthin® veneer, smile makeover, and sedation inquiries arriving over the weekend hit voicemail at (512) 452-9296 or a static contact form.",
+    "No Automated Multi-Doctor Triage: Incoming leads are not routed automatically between Dr. Mark Sweeney (DURAthin® veneers & sedation), Dr. Krista Froehlich (Invisalign, veneers & implants), and Dr. Elaheh Askari (CEREC single-visit crowns & 3D scanning), creating Monday-morning front-desk bottlenecks.",
+    "Unleveraged Spa Differentiators at First Touch: Anxious patients researching sedation dentistry don't get instant reassurance about complimentary hand/arm/foot massages by a licensed massage therapist, warm blankets, aromatherapy, or TruDenta—causing drop-off before Monday 8 AM."
   ],
   "estimated_monthly_leak_usd": 7200,
   "recommended_retainer_usd": 2500,
   "recommended_setup_fee_usd": 1500,
-  "micro_demo_concept": "Branded 24/7 AI Smile Concierge & Missed-Lead Revenue Recovery Calculator tailored to Austin Dental Spa—triaging DURAthin veneers, Invisalign, and sedation dentistry inquiries in real time, qualifying timeline/budget, booking consult slots, and outputting an instant CRM lead card.",
+  "micro_demo_concept": "Branded 24/7 AI Smile Concierge & Thu 2 PM–Mon 8 AM Weekend Coverage Simulator tailored to Austin Dental Spa—triaging DURAthin® veneers, Invisalign, sedation/spa comfort, and CEREC/3D scanning inquiries, routing leads to Dr. Sweeney, Dr. Froehlich, or Dr. Askari, booking Mon–Thu consult slots, and outputting a live CRM Triage Card.",
   "deliverable_scope_14_days": [
-    "Custom-trained 24/7 AI Smile Concierge embedded on austindentalspa.com covering DURAthin veneers, smile makeovers, Invisalign, sedation dentistry, and whitening with compliant ballpark ranges.",
-    "Automated Missed-Call Text-Back & SMS Qualification flow that engages unanswered calls within 15 seconds and routes high-intent cosmetic leads to consultation booking.",
-    "Direct calendar & front-desk CRM/PMS handoff generating structured lead summaries (service interest, smile goals, anxiety/sedation notes, preferred consultation window).",
-    "End-to-end QA testing, tone calibration with Dr. Mark Sweeney's clinical standards, staff walkthrough, and live conversion tracking dashboard."
+    "Custom-trained 24/7 AI Smile Concierge embedded on austindentalspa.com engineered specifically to bridge the 89+ hour Thu 2 PM–Mon 8 AM weekend gap and weeknight hours.",
+    "Multi-doctor routing logic assigning inquiries to Dr. Mark Sweeney (DURAthin® veneers/sedation), Dr. Krista Froehlich (Invisalign/veneers/implants), or Dr. Elaheh Askari (CEREC/3D scan/comprehensive care) while highlighting complimentary spa massages, warm blankets, and aromatherapy.",
+    "Automated Missed-Call Text-Back on (512) 452-9296 engaging unanswered Thu–Sun calls within 15 seconds and booking Mon–Thu consultation slots.",
+    "Front-desk CRM/PMS handoff cards (Assigned Doctor, Treatment Interest, Comfort/Spa/Sedation Preference, Preferred Mon–Thu Slot) plus QA calibration, staff walkthrough, and ROI tracking."
   ]
 }

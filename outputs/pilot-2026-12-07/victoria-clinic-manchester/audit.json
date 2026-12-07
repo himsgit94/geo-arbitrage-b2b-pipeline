@@ -1,27 +1,27 @@
 {
   "slug": "victoria-clinic-manchester",
   "company_name": "Victoria Clinic Manchester",
-  "icp_score": 84,
+  "icp_score": 88,
   "qualified": true,
   "score_breakdown": {
-    "geo_ticket_fit": 26,
-    "automation_gap": 25,
-    "reachability": 16,
-    "demo_wow_factor": 17
+    "geo_ticket_fit": 27,
+    "automation_gap": 26,
+    "reachability": 17,
+    "demo_wow_factor": 18
   },
   "top_pain_points": [
-    "After-hours and peak-hour phone/email reliance (0161 832 4153 & info@victoriaclinic.uk) causes high-intent implant and Invisalign enquiries to go cold before reception can call back.",
-    "Absence of an interactive treatment & monthly-finance estimator forces reception staff to handle repetitive price-shopping calls instead of pre-qualified consultations.",
-    "Manual reception sorting across multidisciplinary departments (Implantology, Orthodontics, Cosmetic Bonding, and Emergency Care) slows response speed and increases triage errors."
+    "7-day late-evening operations (open until 22:00 Wed/Fri/Sat/Sun and 21:00 Thu at 109 Corporation St, next to Victoria Station) generate heavy evening commuter and weekend urgent call/email spikes on 0161 832 4153, 074 5026 6440, and info@victoriaclinic.uk.",
+    "Reception spends hours answering repetitive published-fee queries (£60 new patient consult, £100 implant consult, implants from £1,000, composite bonding from £250, £30 painless WAND, £95 sedation consult) instead of confirming pre-qualified bookings.",
+    "Multidisciplinary routing across Implantology, Orthodontics/Invisalign & Cosmetic, Periodontics (£150 consult), and Microscopic Endodontics (£350–£550+ re-treatment) for clinicians including Dr. Piotr and Dr. Orla Mannion is handled manually rather than via instant triage briefs."
   ],
   "estimated_monthly_leak_usd": 5800,
   "recommended_retainer_usd": 2000,
   "recommended_setup_fee_usd": 1500,
-  "micro_demo_concept": "24/7 AI Patient Triage Concierge & Implant/Invisalign Monthly Finance Estimator branded for Victoria Clinic Manchester, featuring instant department routing (Implantology, Orthodontics, Cosmetic, Emergency), transparent 0%/low-APR monthly payment ballparks, callback slot booking, and a live Reception Triage Summary plus an interactive Missed-Lead Revenue Recovery Calculator.",
+  "micro_demo_concept": "Fee-grounded 24/7 AI Patient Triage & Fee Concierge branded for Victoria Clinic Manchester (109 Corporation St, M4 4DX · Open 7 Days Until 10 PM), trained on their exact published fee schedule (£60 new patient / £40 check-up, £100 implant consult / implants from £1,000, composite bonding from £250, £30 painless WAND, £95 sedation consult, £350–£550+ microscopic root canal re-treatment), outputting a live Reception Triage Card with Department, Exact Quoted Consultation Fee, WAND/Sedation Flag, and Late-Evening/Weekend Slot Preference.",
   "deliverable_scope_14_days": [
-    "Week 1: Deploy branded 24/7 AI Patient Triage & Finance Estimator widget on victoriaclinic.uk trained on Victoria Clinic's real treatments, pricing bands, and Manchester Victoria Station location details.",
-    "Week 1: Configure automated department routing (Implantology, Invisalign Orthodontics, Cosmetic Bonding, Same-Day Emergency) with structured lead briefs sent straight to reception and clinic PMS/CRM.",
-    "Week 2: Enable missed-call SMS/WhatsApp instant text-back for 0161 832 4153 during busy reception windows and evenings so high-ticket leads book a callback slot immediately.",
-    "Week 2: Clinical copy sign-off, GDC-compliant disclaimer review, staff handover training, and live conversion tracking dashboard."
+    "Week 1: Deploy branded 24/7 AI Patient Triage & Fee Concierge on victoriaclinic.uk grounded in Victoria Clinic's exact published fees (£60/£40/£100/£1,000+/£250+/£150/£95/£30 WAND/£350–£550+ endo) and 7-day 10 PM Victoria Station schedule.",
+    "Week 1: Configure automated multidisciplinary routing (Implantology, Orthodontics & Cosmetic, Emergency & Microscopic Endo) with WAND/sedation flags and structured briefs sent to info@victoriaclinic.uk and clinic PMS/CRM.",
+    "Week 2: Enable instant missed-call SMS/WhatsApp text-back on 0161 832 4153 & 074 5026 6440 during peak evening/weekend rush hours (18:00–22:00) so commuters and urgent patients lock in slots immediately.",
+    "Week 2: Clinical copy & GDC-compliant disclaimer sign-off with practice leads (incl. Dr. Piotr & Dr. Orla Mannion's teams), 15-minute reception handover, and live lead-recovery tracking."
   ]
 }

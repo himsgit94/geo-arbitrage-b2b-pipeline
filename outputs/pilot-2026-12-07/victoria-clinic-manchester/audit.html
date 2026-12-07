@@ -10,6 +10,7 @@
       --teal: #0d7a6f;
       --teal-soft: #e6f4f2;
       --gold: #b8925a;
+      --gold-soft: #f9f4eb;
       --bg: #f4f6f9;
       --surface: #ffffff;
       --border: #dfe6ee;
@@ -29,7 +30,7 @@
     }
 
     .page {
-      max-width: 900px;
+      max-width: 920px;
       margin: 0 auto;
       background: var(--surface);
       border: 1px solid var(--border);
@@ -65,7 +66,19 @@
     .header .meta {
       font-size: 13px;
       color: #c8daea;
-      margin-top: 4px;
+      margin-top: 5px;
+      line-height: 1.5;
+    }
+    .header .hours-tag {
+      display: inline-block;
+      margin-top: 7px;
+      font-size: 11.5px;
+      font-weight: 600;
+      color: #f4d9a8;
+      background: rgba(244, 217, 168, 0.12);
+      border: 1px solid rgba(244, 217, 168, 0.3);
+      padding: 3px 10px;
+      border-radius: 999px;
     }
 
     .score-pill {
@@ -74,7 +87,7 @@
       border-radius: 12px;
       padding: 12px 18px;
       text-align: center;
-      min-width: 145px;
+      min-width: 148px;
     }
     .score-pill .s-label {
       font-size: 10.5px;
@@ -131,10 +144,10 @@
 
     /* Content */
     .content {
-      padding: 26px 32px 30px;
+      padding: 24px 32px 28px;
       display: flex;
       flex-direction: column;
-      gap: 22px;
+      gap: 20px;
     }
 
     .kpi-strip {
@@ -149,10 +162,10 @@
       background: #f8fafc;
       border: 1px solid var(--border);
       border-radius: 10px;
-      padding: 13px 14px;
+      padding: 12px 14px;
     }
     .kpi .k-label {
-      font-size: 11px;
+      font-size: 10.5px;
       font-weight: 700;
       text-transform: uppercase;
       letter-spacing: 0.05em;
@@ -172,7 +185,7 @@
     }
 
     h2 {
-      font-size: 14px;
+      font-size: 13.5px;
       font-weight: 800;
       text-transform: uppercase;
       letter-spacing: 0.07em;
@@ -206,6 +219,38 @@
     .gap-card p {
       font-size: 12.5px;
       color: var(--muted);
+    }
+
+    /* Verified Fee Schedule Strip */
+    .fee-strip {
+      background: var(--gold-soft);
+      border: 1px solid #e7d8be;
+      border-radius: 10px;
+      padding: 12px 16px;
+    }
+    .fee-strip .f-title {
+      font-size: 11.5px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #825e2a;
+      margin-bottom: 8px;
+    }
+    .fee-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+    }
+    .fee-pill {
+      background: #ffffff;
+      border: 1px solid #e2d3b8;
+      border-radius: 8px;
+      padding: 5px 10px;
+      font-size: 12px;
+      color: var(--navy);
+    }
+    .fee-pill strong {
+      color: var(--teal);
     }
 
     .two-col {
@@ -305,18 +350,22 @@
       <div>
         <div class="eyebrow">1-Page Executive ROI Audit · Private Dental Automation</div>
         <h1>Victoria Clinic Manchester</h1>
-        <div class="meta">victoriaclinic.uk · Manchester City Centre (Next to Victoria Station) · 0161 832 4153</div>
+        <div class="meta">
+          109 Corporation Street, Manchester, M4 4DX (Next to Victoria Station)<br />
+          victoriaclinic.uk · 0161 832 4153 / 074 5026 6440 · info@victoriaclinic.uk
+        </div>
+        <span class="hours-tag">Open 7 Days · Late Evenings Until 22:00 (Wed/Fri/Sat/Sun) &amp; 21:00 (Thu)</span>
       </div>
       <div class="score-pill">
         <div class="s-label">Automation Fit</div>
-        <div class="s-num">84 / 100</div>
+        <div class="s-num">88 / 100</div>
         <div class="s-sub">High-ROI Pilot Candidate</div>
       </div>
     </header>
 
     <!-- Prominent Link to Interactive Prototype -->
     <div class="cta-bar">
-      <p><strong>Live Prototype Ready:</strong> Test Victoria Clinic Manchester's 24/7 AI Patient Triage &amp; Implant/Invisalign Finance Estimator.</p>
+      <p><strong>Live Fee-Grounded Prototype Ready:</strong> Test Victoria Clinic's 24/7 AI Patient Triage &amp; Fee Concierge using your exact published fees.</p>
       <a class="btn-primary" href="./demo.html">Open Interactive Prototype →</a>
     </div>
 
@@ -331,12 +380,12 @@
         <div class="kpi">
           <div class="k-label">Annual Recovery</div>
           <div class="k-val">$69,600 / yr</div>
-          <div class="k-sub">Based on 2 lost cases/month</div>
+          <div class="k-sub">Just 2 lost evening cases/mo</div>
         </div>
         <div class="kpi">
           <div class="k-label">Break-Even Point</div>
           <div class="k-val">1 Case / mo</div>
-          <div class="k-sub">Single implant or Invisalign</div>
+          <div class="k-sub">Implant or Invisalign/Bonding</div>
         </div>
         <div class="kpi">
           <div class="k-label">Deployment Speed</div>
@@ -347,20 +396,36 @@
 
       <!-- Observed Gaps -->
       <section>
-        <h2>Observed Intake &amp; Conversion Gaps on victoriaclinic.uk</h2>
+        <h2>Why Victoria Clinic's 7-Day 10 PM Advantage Needs Instant AI Triage</h2>
         <div class="gap-list">
           <div class="gap-card">
-            <h3>1. After-Hours &amp; Peak-Call Leakage</h3>
-            <p>High-ticket implant and Invisalign enquiries rely primarily on phone (0161 832 4153) and email (info@victoriaclinic.uk). Evening browsers and missed calls wait hours for a callback and often enquire with a competing city-centre clinic.</p>
+            <h3>1. 7-Day Late-Evening Commuter Surge</h3>
+            <p>Being open 7 days a week until 22:00 (Wed/Fri/Sat/Sun) and 21:00 (Thu) next to Victoria Station is a major differentiator — but evening commuter and weekend urgent calls overload reception across <strong>0161 832 4153</strong>, <strong>074 5026 6440</strong>, and <strong>info@victoriaclinic.uk</strong>.</p>
           </div>
           <div class="gap-card">
-            <h3>2. No Instant Finance Estimator</h3>
-            <p>Prospective implant and Invisalign patients search for monthly payment clarity before booking. Without an interactive finance guide on-site, reception spends valuable desk time fielding unqualified price-shopping calls.</p>
+            <h3>2. Repetitive Published-Fee Questions</h3>
+            <p>Reception spends hours repeating published prices ("How much is an implant consult?", "Do you offer painless WAND?", "Can I book tonight?") instead of confirming pre-qualified, fee-informed appointments.</p>
           </div>
           <div class="gap-card">
-            <h3>3. Manual Multidisciplinary Routing</h3>
-            <p>Enquiries across Implantology, Invisalign Orthodontics, Composite Bonding, and Same-Day Emergency Care require manual reception sorting instead of instant automated triage and structured booking briefs.</p>
+            <h3>3. Multidisciplinary Clinician Routing</h3>
+            <p>Sorting Implantology, Orthodontics/Invisalign, Cosmetic Bonding, Periodontics, and Microscopic Endodontics across clinicians (including <strong>Dr. Piotr</strong> &amp; <strong>Dr. Orla Mannion</strong>) happens manually instead of via structured triage cards with WAND/sedation flags.</p>
           </div>
+        </div>
+      </section>
+
+      <!-- Verified Published Fee Grounding -->
+      <section class="fee-strip">
+        <div class="f-title">Exact Published Fees Grounded Into Victoria Clinic's AI Concierge (victoriaclinic.uk)</div>
+        <div class="fee-pills">
+          <span class="fee-pill">New Patient Consult: <strong>£60</strong></span>
+          <span class="fee-pill">Routine Check-up: <strong>£40</strong></span>
+          <span class="fee-pill">Implant Consult: <strong>£100</strong></span>
+          <span class="fee-pill">Dental Implants: <strong>from £1,000</strong></span>
+          <span class="fee-pill">Composite Bonding: <strong>from £250</strong></span>
+          <span class="fee-pill">Periodontal Consult: <strong>£150</strong></span>
+          <span class="fee-pill">Sedation Consult: <strong>£95</strong></span>
+          <span class="fee-pill">Painless WAND: <strong>£30</strong></span>
+          <span class="fee-pill">Microscopic Root Canal Re-tx: <strong>£350–£550+</strong></span>
         </div>
       </section>
 
@@ -370,19 +435,19 @@
           <h2>14-Day Deployment Roadmap</h2>
           <div class="roadmap">
             <div class="week-box">
-              <div class="w-title">Week 1 — Build, Finance Logic &amp; Department Routing</div>
+              <div class="w-title">Week 1 — Fee-Grounded Concierge &amp; Department Routing</div>
               <ul>
-                <li>Deploy branded 24/7 AI Patient Triage &amp; Implant/Invisalign Finance Estimator on victoriaclinic.uk.</li>
-                <li>Configure automated routing across Implantology, Orthodontics, Cosmetic Bonding, and Urgent Emergency Care.</li>
-                <li>Connect structured Reception Triage Summaries directly to clinic email (info@victoriaclinic.uk) &amp; PMS/CRM.</li>
+                <li>Deploy branded 24/7 AI Patient Triage &amp; Fee Concierge on victoriaclinic.uk trained on your exact £40–£1,000+ published fees and 7-day 10 PM schedule.</li>
+                <li>Configure automated routing (Implantology, Orthodontics &amp; Cosmetic, Emergency &amp; Microscopic Endo) with WAND (£30) &amp; Sedation (£95) flags.</li>
+                <li>Deliver structured Reception Triage Cards straight to <strong>info@victoriaclinic.uk</strong> &amp; clinic PMS/CRM.</li>
               </ul>
             </div>
             <div class="week-box">
-              <div class="w-title">Week 2 — Missed-Call Fallback, QA &amp; Go-Live</div>
+              <div class="w-title">Week 2 — Peak-Evening Missed-Call Capture &amp; Go-Live</div>
               <ul>
-                <li>Enable instant missed-call SMS/WhatsApp text-back for 0161 832 4153 during peak desk hours and evenings.</li>
-                <li>Clinical copy &amp; GDC-compliant finance disclaimer sign-off with practice management.</li>
-                <li>15-minute reception handover and live monthly lead-recovery dashboard.</li>
+                <li>Enable instant missed-call SMS/WhatsApp text-back on <strong>0161 832 4153</strong> &amp; <strong>074 5026 6440</strong> during 18:00–22:00 and weekend spikes.</li>
+                <li>Clinical copy &amp; GDC-compliant disclaimer review with practice leads (incl. Dr. Piotr &amp; Dr. Orla Mannion's teams).</li>
+                <li>15-minute reception handover and live monthly lead-recovery tracking.</li>
               </ul>
             </div>
           </div>
@@ -404,7 +469,7 @@
               <strong style="color: var(--teal);">+$3,800 / mo</strong>
             </div>
             <div class="pricing-note">
-              <strong>Conservative ROI Math:</strong> At 40 monthly high-value enquiries, a 20% missed-call/after-hours rate (8 leads) and 25% close rate equals <strong>2 lost cases/month (~$5,800)</strong>. Recovering just 1 implant or Invisalign patient per month makes the pilot self-funding.
+              <strong>Conservative ROI Math:</strong> At 40 monthly high-value enquiries across your 7-day 10 PM schedule, a 20% peak-hour/evening drop-off (8 leads) and 25% close rate equals <strong>2 lost cases/month (~$5,800 / £4,580)</strong>. Recovering just 1 implant or Invisalign/bonding patient per month makes the pilot self-funding.
             </div>
           </div>
         </div>
@@ -412,7 +477,7 @@
     </div>
 
     <footer class="footer-bar">
-      <span>Prepared for Victoria Clinic Manchester · Confidential Executive Brief</span>
+      <span>Prepared for Victoria Clinic Manchester · 109 Corporation St, M4 4DX · Confidential Executive Brief</span>
       <a href="./demo.html">Launch Live Interactive Prototype (demo.html) →</a>
     </footer>
   </article>

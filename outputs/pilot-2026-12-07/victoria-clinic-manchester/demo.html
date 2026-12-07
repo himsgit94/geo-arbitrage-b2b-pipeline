@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Victoria Clinic Manchester — 24/7 AI Patient Triage & Finance Estimator Prototype</title>
+  <title>Victoria Clinic Manchester — 24/7 AI Patient Triage &amp; Published Fee Concierge</title>
   <style>
     :root {
       --navy: #0e2235;
@@ -98,8 +98,8 @@
       gap: 14px;
     }
     .brand-mark {
-      width: 44px;
-      height: 44px;
+      width: 46px;
+      height: 46px;
       border-radius: 12px;
       background: linear-gradient(135deg, var(--navy) 0%, var(--teal) 100%);
       color: #fff;
@@ -111,21 +111,22 @@
       flex-shrink: 0;
     }
     .brand h1 {
-      font-size: 19px;
+      font-size: 18.5px;
       font-weight: 700;
       color: var(--navy);
       letter-spacing: -0.01em;
     }
     .brand p {
-      font-size: 13px;
+      font-size: 12.5px;
       color: var(--muted);
+      margin-top: 2px;
     }
     .header-meta {
       display: flex;
       align-items: center;
-      gap: 16px;
+      gap: 12px;
       flex-wrap: wrap;
-      font-size: 13px;
+      font-size: 12.5px;
       color: var(--muted);
     }
     .pill-live {
@@ -135,7 +136,7 @@
       background: var(--success-bg);
       color: var(--success);
       font-weight: 600;
-      font-size: 12.5px;
+      font-size: 12px;
       padding: 5px 12px;
       border-radius: 999px;
       border: 1px solid #abefc6;
@@ -147,11 +148,32 @@
       background: #12b76a;
     }
 
+    /* Quick Hours & Fee Reference Strip */
+    .clinic-strip {
+      background: #f8fafc;
+      border-bottom: 1px solid var(--border);
+      padding: 10px 24px;
+      font-size: 12px;
+      color: var(--muted);
+    }
+    .clinic-strip-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .clinic-strip strong {
+      color: var(--navy);
+    }
+
     /* Main Container */
     .container {
       max-width: 1200px;
       margin: 0 auto;
-      padding: 28px 20px 64px;
+      padding: 26px 20px 64px;
     }
 
     .section-intro {
@@ -179,14 +201,14 @@
     .section-intro p {
       font-size: 14px;
       color: var(--muted);
-      max-width: 680px;
+      max-width: 740px;
       margin-top: 4px;
     }
 
     /* Module 1: Concierge + Live Reception Triage Summary */
     .triage-grid {
       display: grid;
-      grid-template-columns: 1.35fr 0.95fr;
+      grid-template-columns: 1.32fr 0.98fr;
       gap: 22px;
       align-items: start;
       margin-bottom: 44px;
@@ -262,15 +284,16 @@
       border: 1px solid #cbd5e1;
       background: #fff;
       color: var(--navy);
-      font-size: 13px;
+      font-size: 12.5px;
       font-weight: 600;
-      padding: 8px 13px;
+      padding: 8px 12px;
       border-radius: 10px;
       cursor: pointer;
       transition: all 0.15s;
       display: inline-flex;
       align-items: center;
       gap: 7px;
+      text-align: left;
     }
     .scenario-chip:hover {
       border-color: var(--teal);
@@ -287,8 +310,8 @@
     /* Chat Window */
     .chat-feed {
       padding: 20px;
-      min-height: 370px;
-      max-height: 470px;
+      min-height: 375px;
+      max-height: 485px;
       overflow-y: auto;
       display: flex;
       flex-direction: column;
@@ -296,10 +319,10 @@
       background: #ffffff;
     }
     .msg {
-      max-width: 88%;
+      max-width: 90%;
       padding: 12px 15px;
       border-radius: 14px;
-      font-size: 14px;
+      font-size: 13.8px;
       line-height: 1.5;
       animation: fadeUp 0.22s ease;
     }
@@ -344,11 +367,11 @@
     .estimate-box .price-line {
       font-weight: 700;
       color: var(--navy);
-      font-size: 14.5px;
-      margin-bottom: 3px;
+      font-size: 14px;
+      margin-bottom: 4px;
     }
     .estimate-box .note {
-      font-size: 12px;
+      font-size: 11.5px;
       color: var(--muted);
     }
 
@@ -391,7 +414,7 @@
       border: 1px solid #cbd5e1;
       border-radius: 10px;
       padding: 11px 14px;
-      font-size: 14px;
+      font-size: 13.5px;
       color: var(--text);
       outline: none;
       transition: border-color 0.15s;
@@ -415,7 +438,7 @@
       background: var(--teal-dark);
     }
 
-    /* Reception Triage Summary Panel */
+    /* Reception Triage Card */
     .triage-body {
       padding: 18px 20px 20px;
       display: flex;
@@ -442,7 +465,6 @@
     }
     .badge-idle { background: #e2e8f0; color: #475569; }
     .badge-implant { background: #e6f4f2; color: #095c54; }
-    .badge-ortho { background: #eef2ff; color: #3730a3; }
     .badge-cosmetic { background: var(--gold-soft); color: #8c6630; }
     .badge-emergency { background: var(--danger-bg); color: var(--danger); }
     .badge-booked { background: var(--success-bg); color: var(--success); }
@@ -452,6 +474,9 @@
       grid-template-columns: 1fr 1fr;
       gap: 10px;
     }
+    @media (max-width: 520px) {
+      .kv-grid { grid-template-columns: 1fr; }
+    }
     .kv-item {
       background: #fbfcfd;
       border: 1px solid var(--border);
@@ -459,8 +484,12 @@
       padding: 10px 12px;
     }
     .kv-item.full { grid-column: 1 / -1; }
+    .kv-item.highlight {
+      background: var(--teal-light);
+      border-color: #b7dfd9;
+    }
     .kv-label {
-      font-size: 11px;
+      font-size: 10.5px;
       font-weight: 700;
       text-transform: uppercase;
       letter-spacing: 0.05em;
@@ -477,7 +506,7 @@
       display: flex;
       flex-direction: column;
       gap: 6px;
-      font-size: 13px;
+      font-size: 12.8px;
       color: var(--text);
     }
     .notes-list li {
@@ -541,11 +570,13 @@
       font-weight: 600;
       color: var(--navy);
       margin-bottom: 8px;
+      gap: 10px;
     }
     .slider-val {
       font-size: 16px;
       font-weight: 700;
       color: var(--teal);
+      white-space: nowrap;
     }
     .slider-hint {
       font-size: 12px;
@@ -596,6 +627,9 @@
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 12px;
+    }
+    @media (max-width: 480px) {
+      .metric-row { grid-template-columns: 1fr; }
     }
     .metric-tile {
       background: rgba(255,255,255,0.07);
@@ -649,7 +683,7 @@
   <div class="proto-banner">
     <div class="left">
       <span class="proto-dot"></span>
-      <span><strong>Interactive Prototype Prepared for Victoria Clinic Manchester</strong> — 24/7 AI Patient Triage &amp; Implant/Invisalign Estimator</span>
+      <span><strong>Live Interactive Prototype Built for Victoria Clinic Manchester</strong> — Grounded in Real Published Fees &amp; 7-Day 10 PM Hours</span>
     </div>
     <a href="./audit.html">View 1-Page Executive ROI Audit →</a>
   </div>
@@ -660,27 +694,35 @@
       <div class="brand">
         <div class="brand-mark">VC</div>
         <div>
-          <h1>Victoria Clinic Manchester</h1>
-          <p>Private Dental Implants, Invisalign &amp; Cosmetic Dentistry · Next to Manchester Victoria Station</p>
+          <h1>Victoria Clinic · 109 Corporation St, M4 4DX (Next to Victoria Station) · Open 7 Days Until 10 PM</h1>
+          <p>Multidisciplinary Implants, Invisalign, Composite Bonding, Microscopic Endodontics &amp; Painless WAND Dentistry</p>
         </div>
       </div>
       <div class="header-meta">
-        <span>Reception: <strong>0161 832 4153</strong></span>
+        <span><strong>0161 832 4153</strong> / <strong>074 5026 6440</strong></span>
         <span>·</span>
         <span><strong>info@victoriaclinic.uk</strong></span>
-        <span class="pill-live"><span></span>24/7 AI Triage Active</span>
+        <span class="pill-live"><span></span>24/7 Fee Concierge Active</span>
       </div>
     </div>
   </header>
+
+  <!-- Verified Hours & Clinicians Strip -->
+  <div class="clinic-strip">
+    <div class="clinic-strip-inner">
+      <span><strong>Hours:</strong> Mon–Tue 11:00–18:00 · Wed &amp; Fri 11:00–22:00 · Thu 11:00–21:00 · Sat 09:00–22:00 · Sun 11:00–22:00</span>
+      <span><strong>Clinical Team:</strong> Incl. Dr. Piotr &amp; Dr. Orla Mannion</span>
+    </div>
+  </div>
 
   <main class="container">
 
     <!-- Module 1 Intro -->
     <div class="section-intro">
       <div>
-        <div class="eyebrow">Module 01 · Live Patient Intake &amp; Department Routing</div>
-        <h2>24/7 AI Patient Triage Concierge</h2>
-        <p>Click a realistic patient scenario below — or type any dental enquiry — to see how Victoria Clinic Manchester can pre-qualify implant, Invisalign, cosmetic, and emergency leads around the clock and hand reception a structured booking brief.</p>
+        <div class="eyebrow">Module 01 · Live Fee-Grounded Patient Intake &amp; Evening Triage</div>
+        <h2>24/7 AI Patient Triage &amp; Fee Concierge</h2>
+        <p>Click a realistic Victoria Clinic Manchester scenario below — or type any question (e.g., microscopic root canal re-treatment, periodontal consult, or routine check-up) — to see how evening &amp; weekend commuters get exact published fees and reception receives a structured triage card.</p>
       </div>
     </div>
 
@@ -689,18 +731,18 @@
       <div class="card">
         <div class="card-header">
           <div>
-            <h3>Victoria Clinic Patient Concierge</h3>
-            <div class="sub">Instant department routing · Transparent monthly finance guides · Callback booking</div>
+            <h3>Victoria Clinic Patient &amp; Fee Concierge</h3>
+            <div class="sub">Exact victoriaclinic.uk fees · WAND/Sedation screening · Late-evening &amp; weekend slots</div>
           </div>
           <button class="reset-btn" id="resetChatBtn" type="button">Reset Demo</button>
         </div>
 
         <div class="scenario-bar">
-          <div class="scenario-label">Try a live patient scenario (or type below):</div>
+          <div class="scenario-label">Click a live Victoria Clinic scenario (or type your own enquiry below):</div>
           <div class="scenario-chips">
-            <button class="scenario-chip" data-scenario="implant" type="button">🦷 Single Dental Implant Cost &amp; Finance</button>
-            <button class="scenario-chip" data-scenario="invisalign" type="button">✨ Invisalign Timeline &amp; Free Scan</button>
-            <button class="scenario-chip" data-scenario="emergency" type="button">🚨 Same-Day Emergency Toothache</button>
+            <button class="scenario-chip" data-scenario="implant" type="button">🦷 Dental Implant (from £1,000) &amp; £100 Implant Consult</button>
+            <button class="scenario-chip" data-scenario="cosmetic" type="button">✨ Composite Bonding (from £250) / Invisalign Evening Slot</button>
+            <button class="scenario-chip" data-scenario="emergency" type="button">🚨 Anxious Evening Emergency — Painless WAND (£30) &amp; £95 Sedation Consult</button>
           </div>
         </div>
 
@@ -710,19 +752,19 @@
           <input
             type="text"
             id="chatInput"
-            placeholder="Type a patient enquiry (e.g. 'Composite bonding for 4 front teeth' or 'Missing molar implant')..."
+            placeholder="Try typing: 'Microscopic root canal re-treatment cost', 'Periodontal consult', or 'Routine check-up tonight'..."
             autocomplete="off"
           />
           <button class="send-btn" type="submit">Send</button>
         </form>
       </div>
 
-      <!-- Right: Live Reception Triage Summary -->
+      <!-- Right: Live Reception Triage Card -->
       <aside class="card">
         <div class="card-header">
           <div>
-            <h3>Live Reception Triage Summary</h3>
-            <div class="sub">Auto-generated brief for front desk &amp; PMS</div>
+            <h3>Live Reception Triage Card</h3>
+            <div class="sub">Auto-populated brief for 109 Corporation St desk &amp; PMS</div>
           </div>
           <span class="badge badge-idle" id="deptBadge">Awaiting Enquiry</span>
         </div>
@@ -735,36 +777,32 @@
 
           <div class="kv-grid">
             <div class="kv-item">
-              <div class="kv-label">Routed Department</div>
+              <div class="kv-label">Department</div>
               <div class="kv-val" id="sumDept">—</div>
             </div>
-            <div class="kv-item">
-              <div class="kv-label">Priority / Tier</div>
-              <div class="kv-val" id="sumPriority">—</div>
-            </div>
-            <div class="kv-item">
-              <div class="kv-label">Est. Case Value</div>
-              <div class="kv-val" id="sumValue">—</div>
-            </div>
-            <div class="kv-item">
-              <div class="kv-label">Finance Guide Shown</div>
-              <div class="kv-val" id="sumFinance">—</div>
+            <div class="kv-item highlight">
+              <div class="kv-label">Exact Quoted Consultation Fee</div>
+              <div class="kv-val" id="sumConsultFee">—</div>
             </div>
             <div class="kv-item full">
-              <div class="kv-label">Booked Callback / Assessment Slot</div>
-              <div class="kv-val" id="sumSlot">Not booked yet</div>
+              <div class="kv-label">WAND / Sedation Flag</div>
+              <div class="kv-val" id="sumWandFlag">—</div>
+            </div>
+            <div class="kv-item full">
+              <div class="kv-label">Late-Evening / Weekend Slot Preference</div>
+              <div class="kv-val" id="sumSlot">Not selected yet</div>
             </div>
           </div>
 
           <div class="kv-item full">
             <div class="kv-label">Structured Clinical &amp; Reception Notes</div>
             <ul class="notes-list" id="sumNotes">
-              <li>Select a scenario or type a message on the left to watch live triage populate in real time.</li>
+              <li>Select one of the 3 Victoria Clinic scenarios or type an enquiry on the left to watch this Reception Triage Card populate live.</li>
             </ul>
           </div>
 
           <div class="dispatch-box" id="dispatchBox">
-            Pending dispatch to <strong>info@victoriaclinic.uk</strong> &amp; Reception Desk (0161 832 4153).
+            Pending dispatch to <strong>info@victoriaclinic.uk</strong> &amp; Reception Desk (<strong>0161 832 4153</strong> / <strong>074 5026 6440</strong>).
           </div>
         </div>
       </aside>
@@ -775,7 +813,7 @@
       <div>
         <div class="eyebrow">Module 02 · Conservative Clinic Economics</div>
         <h2>Missed-Lead Revenue Recovery Calculator</h2>
-        <p>Adjust the sliders to reflect Victoria Clinic Manchester's monthly implant and Invisalign enquiry volume. Calculations use a conservative 25% consultation-to-treatment close rate.</p>
+        <p>Adjust the sliders to reflect Victoria Clinic Manchester's 7-day late-evening enquiry volume (implants from £1,000, Invisalign, composite bonding from £250, microscopic endodontics). Uses a conservative 25% consultation-to-treatment close rate.</p>
       </div>
     </div>
 
@@ -785,29 +823,29 @@
         <div class="calc-controls">
           <div class="slider-group">
             <label for="inquiriesRange">
-              <span>Monthly High-Value Enquiries (Implants, Invisalign, Cosmetic)</span>
+              <span>Monthly High-Value Enquiries (Implants, Invisalign, Bonding, Endo)</span>
               <span class="slider-val" id="inquiriesVal">40 / mo</span>
             </label>
             <input type="range" id="inquiriesRange" min="15" max="120" step="5" value="40" />
-            <div class="slider-hint">Combined phone calls, website enquiries, and evening browsers.</div>
+            <div class="slider-hint">Combined calls to 0161 832 4153 / 074 5026 6440, evening web browsers, and weekend commuters.</div>
           </div>
 
           <div class="slider-group">
             <label for="missedRange">
-              <span>Missed-Call / After-Hours Drop-Off Rate</span>
+              <span>Peak-Evening / Weekend Drop-Off Rate</span>
               <span class="slider-val" id="missedVal">20%</span>
             </label>
             <input type="range" id="missedRange" min="5" max="45" step="1" value="20" />
-            <div class="slider-hint">Typical UK private dental clinics miss 18–30% of calls during peak desk hours &amp; evenings.</div>
+            <div class="slider-hint">Conservative 18–30% missed-call / slow-reply leakage during busy 18:00–22:00 &amp; weekend shifts.</div>
           </div>
 
           <div class="slider-group">
             <label for="caseValRange">
-              <span>Average Implant / Invisalign Case Value (USD)</span>
+              <span>Average High-Ticket Case Value (USD)</span>
               <span class="slider-val" id="caseValVal">$2,900</span>
             </label>
             <input type="range" id="caseValRange" min="1200" max="6000" step="100" value="2900" />
-            <div class="slider-hint">Approx. £2,300 GBP average across single implants (£2,400–£2,800) and Invisalign (£2,200–£3,800).</div>
+            <div class="slider-hint">Approx. £2,290 GBP average across implants (from £1,000+), Invisalign, multi-tooth bonding (£250+/tooth), and endo.</div>
           </div>
 
           <div class="slider-group">
@@ -816,7 +854,7 @@
               <span class="slider-val" id="closeVal">25%</span>
             </label>
             <input type="range" id="closeRange" min="15" max="50" step="5" value="25" />
-            <div class="slider-hint">Conservative benchmark for pre-qualified private dental consultations.</div>
+            <div class="slider-hint">Pre-qualified patients who already know your £60 / £100 / £95 consult fees convert reliably.</div>
           </div>
         </div>
 
@@ -848,14 +886,14 @@
           </div>
 
           <div class="roi-footnote">
-            <strong>Break-even threshold:</strong> Recovering just <strong>1 extra implant or Invisalign case per month</strong> covers the $2,000/mo AI concierge retainer with margin to spare.
+            <strong>Break-even threshold:</strong> Recovering just <strong>1 extra implant or Invisalign/bonding case per month</strong> covers the $2,000/mo AI concierge retainer with margin to spare — while freeing reception from repetitive fee calls.
           </div>
         </div>
       </div>
     </section>
 
     <div class="footer">
-      Prototype built exclusively for <strong>Victoria Clinic Manchester</strong> (victoriaclinic.uk) ·
+      Prototype built exclusively for <strong>Victoria Clinic Manchester</strong> · 109 Corporation Street, M4 4DX ·
       <a href="./audit.html">Open 1-Page Executive ROI Audit</a>
     </div>
   </main>
@@ -868,13 +906,12 @@
       const resetChatBtn = document.getElementById("resetChatBtn");
       const scenarioChips = document.querySelectorAll(".scenario-chip");
 
-      // Summary DOM
+      // Reception Triage Card DOM
       const deptBadge = document.getElementById("deptBadge");
       const leadStatus = document.getElementById("leadStatus");
       const sumDept = document.getElementById("sumDept");
-      const sumPriority = document.getElementById("sumPriority");
-      const sumValue = document.getElementById("sumValue");
-      const sumFinance = document.getElementById("sumFinance");
+      const sumConsultFee = document.getElementById("sumConsultFee");
+      const sumWandFlag = document.getElementById("sumWandFlag");
       const sumSlot = document.getElementById("sumSlot");
       const sumNotes = document.getElementById("sumNotes");
       const dispatchBox = document.getElementById("dispatchBox");
@@ -883,95 +920,107 @@
 
       const SCENARIOS = {
         implant: {
-          userPrompt: "Hi, I'm missing a lower molar and looking into a single dental implant. Roughly how much is it and do you offer monthly finance?",
+          userPrompt: "Hi, I'm missing a back tooth and saw your dental implants start from £1,000. How much is the implant consultation and can I book an evening slot after work near Victoria Station?",
           dept: "Implantology",
           badgeClass: "badge-implant",
-          priority: "High-Value Implant Lead",
-          caseValue: "£2,400 – £2,850 (~$3,300)",
-          finance: "From £195/mo (0% APR over 12m) or £62/mo (60m)",
-          reply: "Welcome to Victoria Clinic Manchester! I've routed your enquiry straight to our <strong>Implantology team</strong> next to Manchester Victoria Station.",
-          estimateTitle: "Single Dental Implant — Illustrative Guide",
-          estimateBody: "Typical total package: <strong>£2,400 – £2,850</strong> · Monthly finance from <strong>£195/mo (0% APR, 12 months)</strong> or from <strong>£62/mo</strong> over 60 months (subject to status &amp; clinical CBCT assessment).",
-          qualifyQuestion: "To help our Implant Coordinator prepare for your call, how soon are you hoping to start treatment?",
+          consultFee: "£100 (Implant Placement Consult)",
+          wandFlag: "Optional — Painless WAND (£30) & Sedation (£95 consult) available",
+          reply: "Welcome to <strong>Victoria Clinic Manchester</strong> (109 Corporation St, right next to Victoria Station)! I've routed your enquiry straight to our <strong>Implantology team</strong> (incl. Dr. Piotr's implant desk).",
+          estimateTitle: "Published Implant Fees — Victoria Clinic Manchester",
+          estimateBody: "<strong>Implant Placement Consultation: £100</strong> · <strong>Dental Implants: from £1,000</strong>. Optional comfort add-ons: <strong>Painless Local Anaesthesia (WAND) £30</strong> or <strong>Sedation Consultation £95</strong>.",
+          qualifyQuestion: "To help our Implant Coordinator prep your brief, would you also like us to note Painless WAND (£30) or Sedation (£95 consult) on your file?",
           qualifyOptions: [
-            "Within the next 4 weeks (ready for consultation)",
-            "Researching options for the next 2–3 months",
-            "Interested in 0% finance details first"
+            "Yes — please note Painless WAND (£30) for comfort",
+            "Standard local anaesthesia is fine — ready for £100 consult",
+            "I'm nervous — please include £95 Sedation Consult info"
           ],
-          slots: ["Tomorrow · 09:30 AM Callback", "Tomorrow · 01:15 PM Callback", "Tomorrow · 05:30 PM Callback"],
-          initialNotes: [
-            "Treatment interest: Single dental implant (lower molar)",
-            "Requested transparent pricing & monthly finance guide",
-            "Auto-routed to Implantology Coordinator"
-          ]
-        },
-        invisalign: {
-          userPrompt: "How long does Invisalign usually take for mild crowding, and can I book a consultation or 3D scan?",
-          dept: "Invisalign Orthodontics",
-          badgeClass: "badge-ortho",
-          priority: "High-Value Ortho Lead",
-          caseValue: "£2,500 – £3,800 (~$3,800)",
-          finance: "From £208/mo (0% APR over 12m) or £69/mo (60m)",
-          reply: "Great question — I've routed your enquiry to our <strong>Invisalign Orthodontics desk</strong> at Victoria Clinic Manchester.",
-          estimateTitle: "Invisalign Clear Aligners — Guide & Timeline",
-          estimateBody: "Mild-to-moderate crowding typically completes in <strong>6 to 12 months</strong>. Packages range from <strong>£2,500 – £3,800</strong> with finance from <strong>£208/mo (0% APR, 12m)</strong> or <strong>£69/mo</strong> over 60 months (includes retainers &amp; digital scan preview).",
-          qualifyQuestion: "Which best describes what you'd like to focus on during your Invisalign assessment?",
-          qualifyOptions: [
-            "Upper & lower crowding (both arches)",
-            "Relapse after previous braces",
-            "Combine Invisalign with whitening / composite bonding"
+          slots: [
+            "Wed Evening · 19:30 (Open until 22:00)",
+            "Fri Evening · 20:15 (Open until 22:00)",
+            "Sat Afternoon · 16:00 (Open 09:00–22:00)"
           ],
-          slots: ["Tomorrow · 10:00 AM Scan Consult", "Tomorrow · 02:30 PM Scan Consult", "Evening Callback · 06:00 PM"],
           initialNotes: [
-            "Treatment interest: Invisalign clear aligners (mild crowding)",
-            "Asked about treatment timeline & digital 3D scan",
-            "Auto-routed to Orthodontics Coordinator"
-          ]
-        },
-        emergency: {
-          userPrompt: "I woke up with severe throbbing toothache on my upper right side and slight swelling. Do you have any same-day emergency slots near Victoria Station?",
-          dept: "Emergency Dental Care",
-          badgeClass: "badge-emergency",
-          priority: "URGENT — Same-Day Triage",
-          caseValue: "£95 Exam + Follow-Up Care",
-          finance: "Pay-as-you-go / Treatment Plan",
-          reply: "I'm sorry you're in pain — I've flagged this as <strong>URGENT Same-Day Triage</strong> for our clinical desk next to Manchester Victoria Station.",
-          estimateTitle: "Same-Day Emergency Assessment",
-          estimateBody: "Emergency assessment &amp; X-ray from <strong>£95</strong>. Any follow-up stabilisation (dressing, prescription, or extraction) is quoted transparently before treatment begins.",
-          qualifyQuestion: "Quick safety check before we hold a same-day slot: are you experiencing any fever or difficulty swallowing?",
-          qualifyOptions: [
-            "No fever or swallowing issues — just sharp tooth pain",
-            "Mild gum swelling near the tooth, no fever",
-            "Chipped/broken tooth with sensitivity"
-          ],
-          slots: ["Priority Callback within 15 mins", "Today · 11:45 AM Emergency Slot", "Today · 03:30 PM Emergency Slot"],
-          initialNotes: [
-            "URGENT: Severe upper-right throbbing toothache + mild swelling",
-            "Flagged for immediate reception desk review (0161 832 4153)",
-            "Safety triage question prompted"
+            "Enquiry: Single dental implant (from £1,000) + £100 Implant Placement Consult",
+            "Location fit: Commuter near Manchester Victoria Station (109 Corporation St)",
+            "Routed to Implantology desk (clinician allocation incl. Dr. Piotr)"
           ]
         },
         cosmetic: {
-          userPrompt: "",
-          dept: "Cosmetic Dentistry",
+          userPrompt: "I'm interested in composite bonding for my front teeth and possibly Invisalign. Can I come in after work on Thursday or over the weekend?",
+          dept: "Orthodontics & Cosmetic",
           badgeClass: "badge-cosmetic",
-          priority: "High-Value Cosmetic Lead",
-          caseValue: "£1,200 – £2,600 (~$2,300)",
-          finance: "From £100/mo (0% APR over 12m)",
-          reply: "Thanks for reaching out to Victoria Clinic Manchester! I've routed your enquiry to our <strong>Cosmetic Dentistry team</strong>.",
-          estimateTitle: "Composite Bonding & Cosmetic Smile Guide",
-          estimateBody: "Composite bonding typically ranges from <strong>£280–£350 per tooth</strong> (4–6 teeth packages from <strong>£1,200 – £2,100</strong>), with 0% monthly finance available over 12 months.",
-          qualifyQuestion: "Are you aiming to refresh your smile for a specific upcoming date or event?",
+          consultFee: "£60 (New Patient Consultation)",
+          wandFlag: "Standard — Painless WAND (£30) available on request",
+          reply: "Great news — we're open until <strong>21:00 on Thursdays</strong> and <strong>22:00 on Wed, Fri, Sat &amp; Sun</strong>! I've routed your enquiry to our <strong>Orthodontics &amp; Cosmetic team</strong> (incl. Dr. Orla Mannion's cosmetic/aligner desk).",
+          estimateTitle: "Published Cosmetic & New Patient Fees — Victoria Clinic Manchester",
+          estimateBody: "<strong>New Patient Consultation: £60</strong> (Routine Check-up £40) · <strong>Composite Bonding: from £250</strong> per tooth. Invisalign &amp; tailored smile plans are confirmed with exact itemised quotes at your £60 consultation.",
+          qualifyQuestion: "Which cosmetic goal would you like our clinician to focus on during your evening or weekend visit?",
           qualifyOptions: [
-            "Yes — within the next 6–8 weeks",
-            "No fixed deadline — exploring options",
-            "Interested in whitening + edge bonding combo"
+            "Composite Bonding (from £250/tooth) for edge chips / gaps",
+            "Invisalign clear aligners + whitening/bonding finish",
+            "Full smile assessment — open to best recommendation"
           ],
-          slots: ["Tomorrow · 11:00 AM Callback", "Tomorrow · 03:00 PM Callback", "Evening Callback · 05:45 PM"],
+          slots: [
+            "Thu Evening · 19:00 (Open until 21:00)",
+            "Sat Evening · 18:30 (Open until 22:00)",
+            "Sun Afternoon · 15:00 (Open 11:00–22:00)"
+          ],
           initialNotes: [
-            "Treatment interest: Cosmetic dentistry / composite bonding",
-            "Transparent per-tooth & package guide shared",
-            "Auto-routed to Cosmetic Coordinator"
+            "Enquiry: Composite Bonding (from £250) & Invisalign Orthodontics",
+            "Quoted New Patient Consultation (£60) & Routine Check-up (£40)",
+            "Routed to Orthodontics & Cosmetic desk (incl. Dr. Orla Mannion)"
+          ]
+        },
+        emergency: {
+          userPrompt: "I've got throbbing pain in a previously treated molar tonight and I'm really anxious about injections. Do you have painless WAND or sedation, and can I be seen before 10 PM?",
+          dept: "Emergency & Endo",
+          badgeClass: "badge-emergency",
+          consultFee: "£95 (Sedation Consult) / £60 (New Patient)",
+          wandFlag: "FLAGGED: Anxious Patient — Painless WAND (£30) + £95 Sedation Consult",
+          reply: "We completely understand dental anxiety — you're in safe hands at <strong>109 Corporation St</strong>. I've flagged this as <strong>Priority Emergency &amp; Microscopic Endodontics</strong> with our <strong>Painless WAND (£30)</strong> and <strong>Sedation</strong> options ready.",
+          estimateTitle: "Published Emergency, Comfort & Microscopic Endo Fees",
+          estimateBody: "<strong>New Patient Consult: £60</strong> · <strong>Painless Local Anaesthesia (WAND): £30</strong> · <strong>Sedation Consultation: £95</strong> · <strong>Microscopic Root Canal Re-treatment: £350–£550+</strong> (exact quote confirmed before any treatment).",
+          qualifyQuestion: "Quick comfort & safety check before we hold a late-evening slot: no fever or swallowing difficulty, and which comfort option do you prefer?",
+          qualifyOptions: [
+            "No fever — please book Painless WAND (£30) with tonight's visit",
+            "No fever — I want the £95 Sedation Consultation first",
+            "Previously root-treated tooth — likely Microscopic Endo (£350–£550+)"
+          ],
+          slots: [
+            "Tonight · 20:30 Late-Evening Urgent Slot (Open til 22:00)",
+            "Tomorrow Evening · 19:45 Priority Slot",
+            "Sunday Urgent Slot · 13:30 (Open 11:00–22:00)"
+          ],
+          initialNotes: [
+            "URGENT: Anxious patient with throbbing molar pain (possible re-treatment)",
+            "WAND (£30) & Sedation Consult (£95) explicitly quoted; Microscopic Endo £350–£550+ noted",
+            "Flagged for immediate reception alert (0161 832 4153 / 074 5026 6440)"
+          ]
+        },
+        perio: {
+          userPrompt: "",
+          dept: "Emergency & Endo",
+          badgeClass: "badge-implant",
+          consultFee: "£150 (Periodontal Consultation)",
+          wandFlag: "Optional — Painless WAND (£30) available for deep cleaning",
+          reply: "Thanks for messaging <strong>Victoria Clinic Manchester</strong>! I've routed your gum health enquiry to our <strong>Periodontal &amp; Restorative desk</strong> at 109 Corporation St.",
+          estimateTitle: "Published Periodontal & Hygiene Fees",
+          estimateBody: "<strong>Periodontal Consultation: £150</strong> · <strong>New Patient Consultation: £60</strong> · <strong>Routine Check-up: £40</strong> · Optional <strong>Painless WAND Anaesthesia: £30</strong>.",
+          qualifyQuestion: "Are you experiencing bleeding gums, recession, or were you referred for specialist periodontal care?",
+          qualifyOptions: [
+            "Bleeding / receding gums — want £150 Periodontal Consult",
+            "Just need a £60 New Patient Consult / £40 Routine Check-up",
+            "Would like Painless WAND (£30) noted for sensitivity"
+          ],
+          slots: [
+            "Wed Evening · 19:00 (Open until 22:00)",
+            "Thu Evening · 18:30 (Open until 21:00)",
+            "Sat Morning · 10:30 (Open 09:00–22:00)"
+          ],
+          initialNotes: [
+            "Enquiry: Periodontal / gum health consultation (£150 published fee)",
+            "Painless WAND (£30) comfort option shared",
+            "Routed to Periodontal & Restorative desk"
           ]
         }
       };
@@ -980,20 +1029,19 @@
         currentState = null;
         scenarioChips.forEach(c => c.classList.remove("active"));
         chatFeed.innerHTML = "";
-        appendMessage("ai", "Victoria Clinic AI Concierge",
-          "Hello! I'm the 24/7 digital triage assistant for <strong>Victoria Clinic Manchester</strong>. Ask about <strong>Dental Implants</strong>, <strong>Invisalign</strong>, <strong>Composite Bonding</strong>, or <strong>Same-Day Emergency Care</strong> — or click a scenario above to test live routing."
+        appendMessage("ai", "Victoria Clinic AI Concierge · 109 Corporation St",
+          "Hello! I'm the 24/7 digital triage &amp; fee assistant for <strong>Victoria Clinic Manchester</strong> (open <strong>7 days a week until 22:00</strong> next to Victoria Station). Ask about <strong>Implants (from £1,000)</strong>, <strong>Composite Bonding (from £250)</strong>, <strong>Invisalign</strong>, <strong>Painless WAND (£30)</strong>, <strong>Sedation (£95)</strong>, or <strong>Microscopic Root Canal Re-treatment (£350–£550+)</strong> — or click a scenario above."
         );
         deptBadge.className = "badge badge-idle";
         deptBadge.textContent = "Awaiting Enquiry";
         leadStatus.textContent = "Idle — Click a scenario";
         sumDept.textContent = "—";
-        sumPriority.textContent = "—";
-        sumValue.textContent = "—";
-        sumFinance.textContent = "—";
-        sumSlot.textContent = "Not booked yet";
-        sumNotes.innerHTML = "<li>Select a scenario or type a message on the left to watch live triage populate in real time.</li>";
+        sumConsultFee.textContent = "—";
+        sumWandFlag.textContent = "—";
+        sumSlot.textContent = "Not selected yet";
+        sumNotes.innerHTML = "<li>Select one of the 3 Victoria Clinic scenarios or type an enquiry on the left to watch this Reception Triage Card populate live.</li>";
         dispatchBox.className = "dispatch-box";
-        dispatchBox.innerHTML = "Pending dispatch to <strong>info@victoriaclinic.uk</strong> &amp; Reception Desk (0161 832 4153).";
+        dispatchBox.innerHTML = "Pending dispatch to <strong>info@victoriaclinic.uk</strong> &amp; Reception Desk (<strong>0161 832 4153</strong> / <strong>074 5026 6440</strong>).";
       }
 
       function appendMessage(role, meta, htmlContent) {
@@ -1007,20 +1055,19 @@
 
       function updateSummary(sc, extraNotes, bookedSlot) {
         deptBadge.className = "badge " + (bookedSlot ? "badge-booked" : sc.badgeClass);
-        deptBadge.textContent = bookedSlot ? "Callback Booked" : sc.dept;
-        leadStatus.textContent = bookedSlot ? "Pre-Qualified & Scheduled" : "Triaged — Qualifying";
+        deptBadge.textContent = bookedSlot ? "Slot Reserved" : sc.dept;
+        leadStatus.textContent = bookedSlot ? "Fee-Informed & Pre-Qualified" : "Triaged — Fee Quoted";
         sumDept.textContent = sc.dept;
-        sumPriority.textContent = sc.priority;
-        sumValue.textContent = sc.caseValue;
-        sumFinance.textContent = sc.finance;
+        sumConsultFee.textContent = sc.consultFee;
+        sumWandFlag.textContent = sc.wandFlag;
         if (bookedSlot) {
           sumSlot.textContent = bookedSlot;
           dispatchBox.className = "dispatch-box ready";
-          dispatchBox.innerHTML = `✓ Dispatched to <strong>${sc.dept} Desk</strong> &amp; logged for <strong>info@victoriaclinic.uk</strong> (SMS confirmation sent to patient).`;
+          dispatchBox.innerHTML = `✓ Dispatched to <strong>${sc.dept} Desk</strong> &amp; logged for <strong>info@victoriaclinic.uk</strong> (0161 832 4153 · SMS confirmation sent).`;
         } else {
-          sumSlot.textContent = "Awaiting slot selection";
+          sumSlot.textContent = "Awaiting evening / weekend slot pick";
           dispatchBox.className = "dispatch-box";
-          dispatchBox.innerHTML = `Ready to dispatch to <strong>${sc.dept} Desk</strong> once callback slot is confirmed.`;
+          dispatchBox.innerHTML = `Ready to dispatch to <strong>${sc.dept} Desk</strong> at 109 Corporation St once slot is chosen.`;
         }
         const allNotes = [...sc.initialNotes, ...(extraNotes || [])];
         sumNotes.innerHTML = allNotes.map(n => `<li>${n}</li>`).join("");
@@ -1028,10 +1075,10 @@
 
       function classifyText(text) {
         const t = text.toLowerCase();
-        if (/(pain|ache|swoll|emerg|urgent|broken|abscess|bleed|today)/.test(t)) return "emergency";
-        if (/(invisalign|aligner|brace|crowd|straight|ortho|bite)/.test(t)) return "invisalign";
+        if (/(gum|perio|reced|hygien|periodont)/.test(t)) return "perio";
+        if (/(pain|ache|swoll|emerg|urgent|broken|abscess|wand|sedat|anxious|nervous|root canal|endo|microscop|tonight)/.test(t)) return "emergency";
+        if (/(bond|invisalign|aligner|brace|crowd|straight|ortho|veneer|whiten|cosmetic|smile|check-up|checkup)/.test(t)) return "cosmetic";
         if (/(implant|missing|molar|crown|bridge|denture|titanium)/.test(t)) return "implant";
-        if (/(bond|veneer|whiten|cosmetic|smile|gap)/.test(t)) return "cosmetic";
         return "implant";
       }
 
@@ -1040,6 +1087,12 @@
         const userText = customText || sc.userPrompt;
         if (customText) {
           sc.initialNotes[0] = `Patient enquiry: "${customText}"`;
+          if (/(wand|sedat|anxious|nervous)/.test(customText.toLowerCase())) {
+            sc.wandFlag = "FLAGGED: Patient mentioned WAND (£30) / Sedation (£95 consult)";
+          }
+          if (/(check-up|checkup|routine)/.test(customText.toLowerCase())) {
+            sc.consultFee = "£60 (New Patient) / £40 (Routine Check-up)";
+          }
         }
         currentState = { sc, extraNotes: [], bookedSlot: null };
 
@@ -1056,7 +1109,7 @@
             <div class="estimate-box">
               <div class="price-line">${sc.estimateTitle}</div>
               <div>${sc.estimateBody}</div>
-              <div class="note" style="margin-top:4px;">Illustrative guide only — exact treatment plan confirmed after clinical examination.</div>
+              <div class="note" style="margin-top:4px;">Published guide fees from victoriaclinic.uk — exact written treatment plan confirmed after clinical examination.</div>
             </div>
             <div style="margin-top:10px;">${sc.qualifyQuestion}</div>
             <div class="quick-options" data-step="qualify"></div>
@@ -1072,7 +1125,7 @@
             optWrap.appendChild(btn);
           });
           chatFeed.scrollTop = chatFeed.scrollHeight;
-        }, 280);
+        }, 260);
       }
 
       function handleQualifyAnswer(answer, optWrap) {
@@ -1080,13 +1133,24 @@
         optWrap.querySelectorAll("button").forEach(b => b.disabled = true);
         appendMessage("user", "Prospective Patient", answer);
 
-        currentState.extraNotes.push(`Qualification response: ${answer}`);
+        // Dynamically update WAND/Sedation flag & consult fee based on patient click
+        if (/WAND/i.test(answer) && /Sedation/i.test(answer)) {
+          currentState.sc.wandFlag = "REQUESTED: Painless WAND (£30) + £95 Sedation Consult";
+          currentState.sc.consultFee = "£95 (Sedation Consult)";
+        } else if (/WAND/i.test(answer)) {
+          currentState.sc.wandFlag = "REQUESTED: Painless Local Anaesthesia (WAND — £30)";
+        } else if (/Sedation/i.test(answer)) {
+          currentState.sc.wandFlag = "REQUESTED: £95 Sedation Consultation";
+          currentState.sc.consultFee = "£95 (Sedation Consult)";
+        }
+
+        currentState.extraNotes.push(`Patient selection: ${answer}`);
         updateSummary(currentState.sc, currentState.extraNotes, null);
 
         setTimeout(() => {
           const msgEl = appendMessage("ai", `AI Concierge · ${currentState.sc.dept}`, `
-            Perfect — I've noted that for our <strong>${currentState.sc.dept}</strong> coordinator so you won't need to repeat yourself.
-            <div style="margin-top:8px;">Which callback / consultation slot works best for you?</div>
+            Perfect — I've updated your Reception Triage Card so you won't need to repeat yourself at 109 Corporation St.
+            <div style="margin-top:8px;">Which <strong>late-evening or weekend slot</strong> works best for you?</div>
             <div class="quick-options" data-step="slot"></div>
           `);
           const slotWrap = msgEl.querySelector('[data-step="slot"]');
@@ -1099,23 +1163,23 @@
             slotWrap.appendChild(btn);
           });
           chatFeed.scrollTop = chatFeed.scrollHeight;
-        }, 260);
+        }, 250);
       }
 
       function handleSlotBooked(slot, slotWrap) {
         if (!currentState) return;
         slotWrap.querySelectorAll("button").forEach(b => b.disabled = true);
-        appendMessage("user", "Prospective Patient", `Please book: ${slot}`);
+        appendMessage("user", "Prospective Patient", `Please reserve: ${slot}`);
 
         currentState.bookedSlot = slot;
-        currentState.extraNotes.push(`Slot confirmed: ${slot}`);
+        currentState.extraNotes.push(`Preferred slot locked: ${slot}`);
         updateSummary(currentState.sc, currentState.extraNotes, slot);
 
         setTimeout(() => {
-          appendMessage("ai", "Victoria Clinic Booking Confirmed", `
-            <strong>You're all set!</strong> We've reserved <strong>${slot}</strong> with our ${currentState.sc.dept} desk. Your structured summary has been sent to reception (0161 832 4153) along with your finance guide.
+          appendMessage("ai", "Victoria Clinic Reception Brief Sent", `
+            <strong>Slot preference reserved!</strong> We've logged <strong>${slot}</strong> with our <strong>${currentState.sc.dept}</strong> desk at 109 Corporation Street, M4 4DX (next to Victoria Station), including your exact fee quote (<strong>${currentState.sc.consultFee}</strong>). Reception will confirm via SMS/call from <strong>0161 832 4153</strong>.
           `);
-        }, 220);
+        }, 210);
       }
 
       scenarioChips.forEach(btn => {

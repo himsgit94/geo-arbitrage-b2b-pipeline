@@ -1,27 +1,30 @@
 {
   "slug": "latelier-aesthetics-london",
   "company_name": "L'Atelier Aesthetics",
-  "icp_score": 86,
+  "icp_score": 92,
   "qualified": true,
   "score_breakdown": {
-    "geo_ticket_fit": 28,
-    "automation_gap": 25,
-    "reachability": 15,
-    "demo_wow_factor": 18
+    "geo_ticket_fit": 29,
+    "automation_gap": 26,
+    "reachability": 18,
+    "demo_wow_factor": 19
   },
   "top_pain_points": [
-    "New patient enquiries are fragmented across email (info@latelieraesthetics.co.uk), Instagram DMs, and a standard booking portal, creating evening and weekend response gaps.",
-    "First-time Harley Street patients unsure whether they need Profhilo, dermal fillers, or medical-grade laser resurfacing hesitate before committing to a paid consultation.",
-    "Clinic coordinators handle repetitive downtime, pricing, and event-timing FAQs manually without an automated pre-consultation qualification summary."
+    "Fragmented 4-channel intake: New patient enquiries arrive across Phone (020 7637 3208), Email (info@latelieraesthetics.co.uk), WhatsApp, and the online booking portal with no unified 24/7 AI concierge.",
+    "Manual practitioner-routing bottleneck: Medical Secretary Sarah Libberton must manually triage whether first-time Harley Street patients should book a VISIA Facial Skin Analysis with aestheticians Emma Appleby, Bronte Bell, or Kate Varga, or a medical injectable / Sculptra / Julaine / Thread Lift / Sofwave / Morpheus8 consultation with Dr. Duncan Brennand.",
+    "After-hours & Sunday conversion leak: With clinic hours closing at 5pm (Mon/Wed/Fri), 7pm (Tue/Thu), 3pm (Sat), and closed all day Sunday, high-intent evening and Sunday evening enquiries go cold before Monday morning."
   ],
   "estimated_monthly_leak_usd": 6000,
+  "estimated_monthly_leak_gbp": 4680,
   "recommended_retainer_usd": 2000,
+  "recommended_retainer_gbp": 1560,
   "recommended_setup_fee_usd": 1500,
-  "micro_demo_concept": "A luxury 24/7 AI Skin & Treatment Triage Concierge branded for L'Atelier Aesthetics (101 Harley Street) that answers downtime and pricing FAQs, guides undecided patients to the right consultation, captures event timelines, reserves slots, and generates a live Coordinator Triage Card — paired with an interactive Missed-Lead Revenue Recovery Calculator.",
+  "recommended_setup_fee_gbp": 1170,
+  "micro_demo_concept": "A luxury 24/7 AI Skin & Practitioner Triage Concierge tailored to L'Atelier Aesthetics (101 Harley St, London, W1G 6AH) that unifies WhatsApp, email, and web enquiries, distinguishes Dr. Duncan Brennand's medical tracks (Profhilo, Sculptra, Julaine, Thread Lifts, Sofwave, Morpheus8) from aesthetician tracks (VISIA Facial Skin Analysis, medical facials, microneedling, peels with Emma Appleby, Bronte Bell, or Kate Varga), captures Sunday/after-hours bookings, and generates a live Medical Secretary Triage Card for Sarah Libberton.",
   "deliverable_scope_14_days": [
-    "Days 1-4: Configure and brand the 24/7 AI Skin Concierge on L'Atelier Aesthetics' treatments, downtime guidance, fee ranges, and Harley Street consultation policies.",
-    "Days 5-8: Unify website, email, and Instagram DM enquiries into a single triage workflow that pushes structured Coordinator Pre-Consultation Summaries to clinic staff.",
-    "Days 9-11: Integrate live consultation calendar booking, automated SMS/email appointment reminders, and polite follow-ups for undecided first-time enquiries.",
-    "Days 12-14: Clinical tone QA with your team, staff handoff walkthrough, and live launch with weekly enquiry-to-consultation tracking."
+    "Days 1-4: Train and brand the 24/7 AI Concierge on L'Atelier Aesthetics' exact 101 Harley Street menu — separating Dr. Duncan Brennand's medical consultations (Sculptra, Julaine, Profhilo, Thread Lifts, Sofwave, Morpheus8) from VISIA Facial Skin Analysis and aesthetician protocols (Emma Appleby, Bronte Bell, Kate Varga).",
+    "Days 5-8: Unify WhatsApp, info@latelieraesthetics.co.uk email enquiries, and website chat into one triage pipeline that pushes structured Medical Secretary Triage Cards straight to Sarah Libberton.",
+    "Days 9-11: Connect real clinic hours (Mon/Wed/Fri 9-5, Tue/Thu 9-7, Sat 10-3, Sunday closed), provisional consultation slot holds, and polite automated follow-ups for after-hours and Sunday evening enquiries.",
+    "Days 12-14: Clinical tone QA with Dr. Brennand and Sarah Libberton, WhatsApp/CRM handoff walkthrough, and live go-live with weekly enquiry-to-consultation tracking."
   ]
 }

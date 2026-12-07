@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Executive ROI Audit — L'Atelier Aesthetics (101 Harley Street, London)</title>
+  <title>Executive ROI Audit — L'Atelier Aesthetics (101 Harley St, London W1G 6AH)</title>
   <style>
     :root {
       --bg: #F6F1EA;
@@ -14,7 +14,7 @@
       --subtle: #847B72;
       --gold: #A88652;
       --gold-dark: #8A6B3C;
-      --sage: #3D6354;
+      --sage: #355E4F;
       --border: rgba(28, 25, 23, 0.12);
       --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, "Times New Roman", serif;
       --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
@@ -32,7 +32,7 @@
     }
 
     .sheet {
-      max-width: 920px;
+      max-width: 940px;
       margin: 0 auto;
       background: var(--paper);
       border: 1px solid var(--border);
@@ -56,7 +56,7 @@
     .kicker {
       font-size: 10.5px;
       text-transform: uppercase;
-      letter-spacing: 0.22em;
+      letter-spacing: 0.20em;
       color: #E2C593;
       font-weight: 600;
       margin-bottom: 6px;
@@ -68,10 +68,12 @@
       line-height: 1.15;
     }
     .header-meta {
-      font-size: 13px;
+      font-size: 12.8px;
       color: #CFC6BC;
       margin-top: 6px;
+      line-height: 1.55;
     }
+    .header-meta strong { color: #FAF7F2; font-weight: 600; }
 
     .score-box {
       background: rgba(255, 255, 255, 0.07);
@@ -79,7 +81,7 @@
       border-radius: 12px;
       padding: 12px 18px;
       text-align: center;
-      min-width: 145px;
+      min-width: 148px;
     }
     .score-label {
       font-size: 10px;
@@ -179,7 +181,7 @@
     }
     .kpi-val {
       font-family: var(--serif);
-      font-size: 24px;
+      font-size: 23px;
       color: var(--ink);
       margin-top: 3px;
     }
@@ -188,6 +190,85 @@
       color: var(--muted);
       margin-top: 2px;
     }
+
+    /* Practitioner-Routing Architecture */
+    .arch-banner {
+      background: #FCF9F4;
+      border: 1px solid rgba(168, 134, 82, 0.35);
+      border-radius: 12px;
+      padding: 16px 18px;
+    }
+    .arch-channels {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 14px;
+      align-items: center;
+      font-size: 12px;
+      color: var(--muted);
+    }
+    .ch-pill {
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-weight: 500;
+      color: var(--ink);
+      font-size: 11.5px;
+    }
+    .arch-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+    @media (max-width: 680px) {
+      .arch-grid { grid-template-columns: 1fr; }
+    }
+    .track-card {
+      border-radius: 10px;
+      padding: 13px 15px;
+      border: 1px solid var(--border);
+      background: #FFFFFF;
+    }
+    .track-card.doctor {
+      border-left: 4px solid var(--gold-dark);
+    }
+    .track-card.aesthetician {
+      border-left: 4px solid var(--sage);
+    }
+    .track-kicker {
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+    .track-card.doctor .track-kicker { color: var(--gold-dark); }
+    .track-card.aesthetician .track-kicker { color: var(--sage); }
+    .track-name {
+      font-family: var(--serif);
+      font-size: 16.5px;
+      color: var(--ink);
+      margin-bottom: 4px;
+    }
+    .track-desc {
+      font-size: 12.3px;
+      color: var(--muted);
+    }
+    .handoff-strip {
+      background: var(--ink);
+      color: #FAF7F2;
+      border-radius: 9px;
+      padding: 10px 14px;
+      font-size: 12.3px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .handoff-strip strong { color: #E2C593; }
 
     /* Two-column sections */
     .two-col {
@@ -218,7 +299,7 @@
     .gap-list li {
       position: relative;
       padding-left: 20px;
-      font-size: 13px;
+      font-size: 12.8px;
       color: var(--muted);
     }
     .gap-list li::before {
@@ -281,7 +362,7 @@
       margin-bottom: 4px;
     }
     .step-card p {
-      font-size: 12.5px;
+      font-size: 12.4px;
       color: var(--muted);
     }
 
@@ -306,26 +387,31 @@
     .pilot-sub {
       font-size: 12.5px;
       color: #CFC6BC;
-      max-width: 520px;
+      max-width: 490px;
     }
     .pilot-terms {
       display: flex;
-      gap: 22px;
+      gap: 20px;
       align-items: center;
       flex-wrap: wrap;
     }
     .term-item span {
       display: block;
-      font-size: 10.5px;
+      font-size: 10px;
       text-transform: uppercase;
       letter-spacing: 0.14em;
       color: #E2C593;
     }
     .term-item strong {
       font-family: var(--serif);
-      font-size: 22px;
+      font-size: 21px;
       font-weight: 400;
       color: #FFFFFF;
+    }
+    .term-item small {
+      display: block;
+      font-size: 11px;
+      color: #CFC6BC;
     }
 
     .footer-note {
@@ -342,7 +428,7 @@
       body { background: #FFFFFF; padding: 0; }
       .sheet { box-shadow: none; border: none; border-radius: 0; max-width: 100%; }
       .btn-outline { display: none; }
-      .header, .pilot-box { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+      .header, .pilot-box, .handoff-strip { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
     }
   </style>
 </head>
@@ -350,22 +436,23 @@
   <article class="sheet">
     <header class="header">
       <div>
-        <div class="kicker">Executive ROI Audit · AI Patient Intake &amp; Triage</div>
+        <div class="kicker">Executive ROI Audit · Prepared for Dr. Duncan Brennand &amp; Sarah Libberton</div>
         <h1>L'Atelier Aesthetics</h1>
         <div class="header-meta">
-          101 Harley Street, Marylebone, London · latelieraesthetics.co.uk · info@latelieraesthetics.co.uk
+          <strong>101 Harley St, London, W1G 6AH</strong> · 020 7637 3208 · info@latelieraesthetics.co.uk<br />
+          Hours: Mon/Wed/Fri 9am–5pm · Tue/Thu 9am–7pm · Sat 10am–3pm · Closed Sunday
         </div>
       </div>
       <div class="score-box">
         <div class="score-label">ICP Fit Score</div>
-        <div class="score-num">86<span style="font-size:16px; color:#CFC6BC;">/100</span></div>
+        <div class="score-num">92<span style="font-size:16px; color:#CFC6BC;">/100</span></div>
         <div class="score-sub">Qualified · High ROI</div>
       </div>
     </header>
 
     <div class="action-bar">
       <div class="action-text">
-        <strong>Working Prototype Ready:</strong> Test the 24/7 AI Skin Concierge &amp; Coordinator Triage Card built specifically for 101 Harley Street.
+        <strong>Interactive Prototype Ready:</strong> Test the 24/7 AI Concierge with Dr. Brennand vs. VISIA routing &amp; Sarah's Medical Secretary Triage Card.
       </div>
       <div class="action-btns">
         <a class="btn-primary" href="./demo.html">Open Interactive AI Concierge Prototype →</a>
@@ -378,61 +465,95 @@
       <section class="kpi-grid">
         <div class="kpi">
           <div class="kpi-label">Est. Monthly Leak</div>
-          <div class="kpi-val">$6,000</div>
-          <div class="kpi-note">~3 lost plans/mo @ $2,000 avg</div>
+          <div class="kpi-val">£4,680 <span style="font-size:14px; color:var(--muted);">($6k)</span></div>
+          <div class="kpi-note">~3 lost plans/mo @ £1,560 ($2k)</div>
         </div>
         <div class="kpi">
           <div class="kpi-label">Annual Opportunity</div>
-          <div class="kpi-val">$72,000</div>
-          <div class="kpi-note">Conservative recovery baseline</div>
+          <div class="kpi-val">£56,160 <span style="font-size:14px; color:var(--muted);">($72k)</span></div>
+          <div class="kpi-note">Conservative after-hours recovery</div>
         </div>
         <div class="kpi">
           <div class="kpi-label">Projected ROI</div>
           <div class="kpi-val">3.0x</div>
-          <div class="kpi-note">vs. $2,000/mo managed retainer</div>
+          <div class="kpi-note">vs. £1,560 ($2,000)/mo retainer</div>
         </div>
         <div class="kpi">
           <div class="kpi-label">Deployment Speed</div>
           <div class="kpi-val">14 Days</div>
-          <div class="kpi-note">Turnkey build, QA &amp; go-live</div>
+          <div class="kpi-note">Zero disruption to booking portal</div>
+        </div>
+      </section>
+
+      <!-- Practitioner-Routing Architecture -->
+      <section>
+        <h2 class="sec-title">101 Harley Street Practitioner-Routing Architecture</h2>
+        <div class="arch-banner">
+          <div class="arch-channels">
+            <span><strong>Unified 24/7 Intake:</strong></span>
+            <span class="ch-pill">Phone (020 7637 3208)</span>
+            <span class="ch-pill">WhatsApp</span>
+            <span class="ch-pill">Email (info@latelieraesthetics.co.uk)</span>
+            <span class="ch-pill">Online Booking Portal</span>
+          </div>
+          <div class="arch-grid">
+            <div class="track-card doctor">
+              <div class="track-kicker">Track A · Doctor-Led Medical Consultations</div>
+              <div class="track-name">Dr. Duncan Brennand (FRCR, MBBS, BSc Hons)</div>
+              <div class="track-desc">
+                Auto-routes enquiries for <strong>Medical Injectables, Profhilo, Sculptra, Julaine, Thread Lifts, Sofwave, and Morpheus8</strong> — answering downtime &amp; lifting FAQs before booking.
+              </div>
+            </div>
+            <div class="track-card aesthetician">
+              <div class="track-kicker">Track B · Diagnostic &amp; Aesthetician Protocols</div>
+              <div class="track-name">Emma Appleby (BHSc MI), Bronte Bell &amp; Kate Varga</div>
+              <div class="track-desc">
+                Auto-routes first-time skin health enquiries to <strong>VISIA Facial Skin Analysis, medical facials, microneedling, and peels</strong> — protecting Dr. Brennand's medical diary.
+              </div>
+            </div>
+          </div>
+          <div class="handoff-strip">
+            <span><strong>Output → Sarah Libberton (Medical Secretary):</strong> Structured WhatsApp/CRM Triage Card with practitioner assigned, skin concern, event/downtime window &amp; provisional clinic-hours slot hold.</span>
+            <span><strong>Coverage:</strong> Evenings after 5pm &amp; Sundays</span>
+          </div>
         </div>
       </section>
 
       <!-- Gaps + Score Breakdown -->
       <section class="two-col">
         <div>
-          <h2 class="sec-title">Observed Intake &amp; Conversion Gaps</h2>
+          <h2 class="sec-title">Verified Intake &amp; Conversion Gaps</h2>
           <ul class="gap-list">
             <li>
-              <strong>Fragmented Enquiry Channels:</strong> New patient enquiries split across email (<code>info@latelieraesthetics.co.uk</code>), Instagram DMs, and a standard booking portal without a unified 24/7 AI triage concierge.
+              <strong>4-Channel Fragmentation:</strong> Enquiries arrive across phone (<code>020 7637 3208</code>), WhatsApp, <code>info@latelieraesthetics.co.uk</code>, and the online portal with no unified 24/7 AI triage layer.
             </li>
             <li>
-              <strong>Pre-Consultation Hesitation:</strong> First-time Harley Street patients unsure whether they need Profhilo, dermal fillers, or medical-grade laser face friction before committing to a paid consultation.
+              <strong>Manual Triage Burden on Sarah Libberton:</strong> First-time Harley Street patients rarely know whether to book a <strong>VISIA Facial Skin Analysis</strong> (Emma/Bronte/Kate) or a <strong>Sofwave / Morpheus8 / Sculptra / Julaine</strong> consult with <strong>Dr. Duncan Brennand</strong>.
             </li>
             <li>
-              <strong>Manual Coordinator Triage:</strong> Clinic staff handle repetitive downtime, pricing, and event-timing FAQs manually without an automated pre-consultation qualification summary.
+              <strong>After-5pm &amp; Sunday Revenue Leak:</strong> Closing at 5pm Mon/Wed/Fri, 3pm Sat, and all day Sunday leaves high-intent evening and Sunday WhatsApp/email enquiries waiting until Monday morning.
             </li>
           </ul>
         </div>
 
         <div>
-          <h2 class="sec-title">Qualification Breakdown (86 / 100)</h2>
+          <h2 class="sec-title">Qualification Breakdown (92 / 100)</h2>
           <div class="breakdown">
             <div class="bd-row">
-              <div class="bd-top"><span>Geo &amp; High-Ticket Fit (Harley St, London)</span><strong>28 / 30</strong></div>
-              <div class="bd-bar"><div class="bd-fill" style="width: 93%;"></div></div>
+              <div class="bd-top"><span>Geo &amp; High-Ticket Fit (101 Harley St)</span><strong>29 / 30</strong></div>
+              <div class="bd-bar"><div class="bd-fill" style="width: 97%;"></div></div>
             </div>
             <div class="bd-row">
-              <div class="bd-top"><span>Verifiable Automation Gap</span><strong>25 / 30</strong></div>
-              <div class="bd-bar"><div class="bd-fill" style="width: 83%;"></div></div>
+              <div class="bd-top"><span>Verifiable Triage &amp; After-Hours Gap</span><strong>26 / 30</strong></div>
+              <div class="bd-bar"><div class="bd-fill" style="width: 87%;"></div></div>
             </div>
             <div class="bd-row">
-              <div class="bd-top"><span>Channel Reachability</span><strong>15 / 20</strong></div>
-              <div class="bd-bar"><div class="bd-fill" style="width: 75%;"></div></div>
-            </div>
-            <div class="bd-row">
-              <div class="bd-top"><span>Custom Prototype Impact</span><strong>18 / 20</strong></div>
+              <div class="bd-top"><span>Direct Channel Reachability</span><strong>18 / 20</strong></div>
               <div class="bd-bar"><div class="bd-fill" style="width: 90%;"></div></div>
+            </div>
+            <div class="bd-row">
+              <div class="bd-top"><span>Practitioner-Routing Demo Impact</span><strong>19 / 20</strong></div>
+              <div class="bd-bar"><div class="bd-fill" style="width: 95%;"></div></div>
             </div>
           </div>
         </div>
@@ -443,20 +564,20 @@
         <h2 class="sec-title">14-Day Turnkey Deployment Roadmap</h2>
         <div class="roadmap-grid">
           <div class="step-card">
-            <div class="step-tag">Week 1 · Days 1–4 · Clinical Training</div>
-            <p>Configure and brand the 24/7 AI Skin Concierge on L'Atelier Aesthetics' treatment menu (Profhilo, laser, injectables, HydraFacial), downtime guidance, fee ranges, and Harley Street policies.</p>
+            <div class="step-tag">Week 1 · Days 1–4 · Clinical &amp; Practitioner Training</div>
+            <p>Configure the 24/7 AI Concierge on Dr. Duncan Brennand's medical menu (Sculptra, Julaine, Profhilo, Thread Lifts, Sofwave, Morpheus8) and Emma, Bronte &amp; Kate's VISIA and aesthetician protocols.</p>
           </div>
           <div class="step-card">
-            <div class="step-tag">Week 1 · Days 5–8 · Unified Intake &amp; CRM</div>
-            <p>Unify website, email, and Instagram DM enquiries into one triage workflow that automatically pushes structured Coordinator Pre-Consultation Summaries to your clinic team.</p>
+            <div class="step-tag">Week 1 · Days 5–8 · WhatsApp, Email &amp; Portal Unification</div>
+            <p>Connect WhatsApp, <code>info@latelieraesthetics.co.uk</code>, and website chat into one pipeline that delivers ready-to-confirm Medical Secretary Triage Cards to Sarah Libberton.</p>
           </div>
           <div class="step-card">
-            <div class="step-tag">Week 2 · Days 9–11 · Calendar &amp; Follow-Up</div>
-            <p>Connect live consultation slots, automated SMS/email appointment reminders, and polite follow-up nudges for undecided first-time patients.</p>
+            <div class="step-tag">Week 2 · Days 9–11 · Clinic Hours &amp; Sunday Capture</div>
+            <p>Sync real opening hours (Mon/Wed/Fri 9–5, Tue/Thu 9–7, Sat 10–3, Closed Sun), provisional consultation holds, and polite follow-ups for undecided enquiries.</p>
           </div>
           <div class="step-card">
-            <div class="step-tag">Week 2 · Days 12–14 · QA &amp; Go-Live</div>
-            <p>Clinical tone review with your practitioners, coordinator handoff walkthrough, and live launch with weekly enquiry-to-consultation reporting.</p>
+            <div class="step-tag">Week 2 · Days 12–14 · Tone QA &amp; Go-Live</div>
+            <p>Clinical tone sign-off with Dr. Brennand and Sarah Libberton, WhatsApp/CRM handoff walkthrough, and live launch with weekly enquiry-to-consultation reporting.</p>
           </div>
         </div>
       </section>
@@ -466,25 +587,27 @@
         <div>
           <div class="pilot-title">Transparent Pilot Investment</div>
           <div class="pilot-sub">
-            Recovering just 1–2 missed high-ticket treatment plans per month covers the entire retainer. Zero disruption to your existing booking portal.
+            Recovering just 1 Sofwave/Sculptra plan or 2 VISIA-led skin programmes per month covers the entire retainer — while saving Sarah hours of manual WhatsApp &amp; email triage.
           </div>
         </div>
         <div class="pilot-terms">
           <div class="term-item">
             <span>One-Time Setup</span>
-            <strong>$1,500</strong>
+            <strong>£1,170</strong>
+            <small>$1,500 USD</small>
           </div>
           <div class="term-item">
             <span>Managed Retainer</span>
-            <strong>$2,000 / mo</strong>
+            <strong>£1,560 / mo</strong>
+            <small>$2,000 USD / mo</small>
           </div>
           <a class="btn-primary" href="./demo.html">Launch Live Demo →</a>
         </div>
       </section>
 
       <div class="footer-note">
-        <span>Conservative ROI Model: 60 monthly enquiries × 25% after-hours/DM drop-off × 20% AI recovery = 3.0 plans/mo × $2,000 avg value = $6,000/mo.</span>
-        <span>Prepared for L'Atelier Aesthetics · 101 Harley Street</span>
+        <span>Conservative ROI Model: 60 monthly enquiries × 25% after-hours/Sunday drop-off × 20% AI recovery = 3.0 plans/mo × £1,560 ($2,000) = £4,680 ($6,000)/mo.</span>
+        <span>L'Atelier Aesthetics · 101 Harley St, London, W1G 6AH</span>
       </div>
     </div>
   </article>

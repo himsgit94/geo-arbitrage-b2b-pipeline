@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Austin Dental Spa — 24/7 AI Smile Concierge Prototype</title>
+  <title>Austin Dental Spa — 24/7 AI Smile Concierge &amp; Weekend Coverage Simulator</title>
   <style>
     :root {
       --bg: #FAF8F5;
@@ -48,7 +48,7 @@
       letter-spacing: -0.01em;
     }
 
-    /* Subtle Prototype Banner */
+    /* Top Practice Bar */
     .proto-banner {
       background: var(--primary);
       color: #F4EFE6;
@@ -63,7 +63,7 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 16px;
+      gap: 14px;
       flex-wrap: wrap;
     }
 
@@ -72,6 +72,7 @@
       align-items: center;
       gap: 8px;
       font-weight: 500;
+      flex-wrap: wrap;
     }
 
     .pulse-dot {
@@ -81,12 +82,27 @@
       background: #4ADE80;
       box-shadow: 0 0 0 3px rgba(74, 222, 128, 0.25);
       display: inline-block;
+      flex-shrink: 0;
+    }
+
+    .weekend-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(184, 148, 95, 0.2);
+      border: 1px solid rgba(227, 199, 152, 0.55);
+      color: #F7EBD5;
+      font-size: 11.5px;
+      font-weight: 600;
+      padding: 3px 10px;
+      border-radius: 999px;
+      letter-spacing: 0.02em;
     }
 
     .proto-links {
       display: flex;
       align-items: center;
-      gap: 16px;
+      gap: 14px;
       flex-wrap: wrap;
     }
 
@@ -123,7 +139,7 @@
     }
 
     .hero {
-      padding: 36px 0 28px;
+      padding: 32px 0 26px;
       display: flex;
       justify-content: space-between;
       align-items: flex-end;
@@ -134,15 +150,31 @@
 
     .brand-eyebrow {
       font-size: 12px;
-      letter-spacing: 0.14em;
+      letter-spacing: 0.12em;
       text-transform: uppercase;
       color: var(--accent);
       font-weight: 700;
       margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .sim-pill {
+      background: var(--accent-soft);
+      border: 1px solid #DEC9A4;
+      color: var(--primary);
+      font-size: 11px;
+      text-transform: none;
+      letter-spacing: 0.01em;
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-weight: 600;
     }
 
     .hero h1 {
-      font-size: clamp(28px, 3.6vw, 40px);
+      font-size: clamp(28px, 3.6vw, 39px);
       color: var(--primary);
       font-weight: 400;
       line-height: 1.15;
@@ -150,16 +182,16 @@
 
     .hero-sub {
       color: var(--muted);
-      max-width: 640px;
+      max-width: 670px;
       margin-top: 10px;
-      font-size: 15.5px;
+      font-size: 15px;
     }
 
     .service-tags {
       display: flex;
       flex-wrap: wrap;
-      gap: 8px;
-      margin-top: 16px;
+      gap: 7px;
+      margin-top: 14px;
     }
 
     .service-tag {
@@ -178,34 +210,34 @@
       border-radius: var(--radius);
       padding: 16px 20px;
       box-shadow: var(--shadow-sm);
-      min-width: 260px;
+      min-width: 270px;
     }
 
     .hero-stat-label {
-      font-size: 11.5px;
+      font-size: 11px;
       text-transform: uppercase;
       letter-spacing: 0.08em;
       color: var(--muted);
-      font-weight: 600;
+      font-weight: 700;
     }
 
     .hero-stat-value {
       font-size: 24px;
-      font-weight: 700;
+      font-weight: 800;
       color: var(--primary);
       margin-top: 2px;
     }
 
     .hero-stat-note {
-      font-size: 12.5px;
+      font-size: 12.2px;
       color: var(--success);
-      margin-top: 2px;
-      font-weight: 500;
+      margin-top: 3px;
+      font-weight: 600;
     }
 
     /* Section Headers */
     .section {
-      padding: 36px 0;
+      padding: 34px 0;
     }
 
     .section-head {
@@ -213,7 +245,7 @@
       justify-content: space-between;
       align-items: flex-end;
       gap: 16px;
-      margin-bottom: 20px;
+      margin-bottom: 18px;
       flex-wrap: wrap;
     }
 
@@ -235,14 +267,14 @@
     .section-desc {
       color: var(--muted);
       font-size: 14.5px;
-      max-width: 680px;
+      max-width: 720px;
       margin-top: 4px;
     }
 
     /* Module 1: Concierge + Live CRM Grid */
     .concierge-grid {
       display: grid;
-      grid-template-columns: 1.35fr 0.95fr;
+      grid-template-columns: 1.32fr 0.98fr;
       gap: 22px;
       align-items: start;
     }
@@ -265,7 +297,7 @@
     .chat-header {
       background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
       color: #FFFFFF;
-      padding: 16px 20px;
+      padding: 15px 20px;
       display: flex;
       align-items: center;
       justify-content: space-between;
@@ -288,7 +320,7 @@
       align-items: center;
       justify-content: center;
       font-family: Georgia, serif;
-      font-size: 17px;
+      font-size: 16px;
       color: #F7EBD5;
       flex-shrink: 0;
     }
@@ -331,7 +363,7 @@
     }
 
     .scenario-label {
-      font-size: 11.5px;
+      font-size: 11px;
       text-transform: uppercase;
       letter-spacing: 0.08em;
       color: var(--muted);
@@ -342,16 +374,16 @@
     .scenario-buttons {
       display: flex;
       flex-wrap: wrap;
-      gap: 8px;
+      gap: 7px;
     }
 
     .scenario-btn {
       background: var(--surface);
       border: 1px solid #D8CFC0;
       color: var(--primary);
-      padding: 7px 12px;
+      padding: 7px 11px;
       border-radius: 999px;
-      font-size: 12.5px;
+      font-size: 12px;
       font-weight: 600;
       cursor: pointer;
       transition: all 0.15s ease;
@@ -371,7 +403,7 @@
 
     /* Messages Area */
     .chat-messages {
-      height: 420px;
+      height: 430px;
       overflow-y: auto;
       padding: 18px 20px;
       display: flex;
@@ -381,10 +413,10 @@
     }
 
     .msg {
-      max-width: 86%;
+      max-width: 87%;
       padding: 12px 15px;
       border-radius: 14px;
-      font-size: 14px;
+      font-size: 13.8px;
       line-height: 1.5;
       animation: fadeUp 0.22s ease;
     }
@@ -410,12 +442,6 @@
       border-bottom-right-radius: 4px;
     }
 
-    .msg-meta {
-      font-size: 11px;
-      opacity: 0.7;
-      margin-top: 5px;
-    }
-
     .msg strong {
       color: var(--primary);
     }
@@ -437,7 +463,7 @@
       color: var(--primary);
       padding: 6px 12px;
       border-radius: 999px;
-      font-size: 12.5px;
+      font-size: 12.2px;
       font-weight: 600;
       cursor: pointer;
       transition: all 0.15s;
@@ -522,9 +548,9 @@
       background: var(--primary-light);
     }
 
-    /* Instant CRM Lead Card */
+    /* Instant CRM Triage Card */
     .crm-header {
-      padding: 16px 20px;
+      padding: 15px 20px;
       background: var(--surface-soft);
       border-bottom: 1px solid var(--border);
       display: flex;
@@ -545,7 +571,7 @@
     }
 
     .status-badge {
-      font-size: 11.5px;
+      font-size: 11px;
       font-weight: 700;
       padding: 5px 10px;
       border-radius: 999px;
@@ -553,6 +579,7 @@
       color: var(--muted);
       text-transform: uppercase;
       letter-spacing: 0.04em;
+      white-space: nowrap;
     }
 
     .status-badge.qualifying {
@@ -571,7 +598,7 @@
     }
 
     .crm-body {
-      padding: 18px 20px;
+      padding: 16px 20px;
     }
 
     .crm-score-row {
@@ -581,12 +608,12 @@
       background: var(--bg);
       border: 1px solid var(--border);
       border-radius: 10px;
-      padding: 12px 14px;
-      margin-bottom: 14px;
+      padding: 11px 14px;
+      margin-bottom: 13px;
     }
 
     .score-num {
-      font-size: 24px;
+      font-size: 23px;
       font-weight: 800;
       color: var(--primary);
     }
@@ -594,7 +621,13 @@
     .crm-fields {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 10px;
+      gap: 9px;
+    }
+
+    @media (max-width: 520px) {
+      .crm-fields {
+        grid-template-columns: 1fr;
+      }
     }
 
     .crm-field {
@@ -609,21 +642,26 @@
       grid-column: 1 / -1;
     }
 
+    .crm-field.doctor-highlight {
+      background: #F1F6F6;
+      border-color: #C7DCDC;
+    }
+
     .crm-field.flash {
       background: var(--accent-soft);
       border-color: var(--accent);
     }
 
     .crm-label {
-      font-size: 11px;
+      font-size: 10.5px;
       text-transform: uppercase;
       letter-spacing: 0.06em;
       color: var(--muted);
-      font-weight: 600;
+      font-weight: 700;
     }
 
     .crm-val {
-      font-size: 13.5px;
+      font-size: 13.2px;
       font-weight: 600;
       color: var(--primary);
       margin-top: 2px;
@@ -631,17 +669,17 @@
     }
 
     .sms-preview {
-      margin-top: 14px;
+      margin-top: 13px;
       background: #F0F5F4;
       border: 1px solid #CFE0DD;
       border-radius: 10px;
-      padding: 12px 14px;
-      font-size: 12.5px;
+      padding: 11px 13px;
+      font-size: 12.4px;
       color: #1A3A3D;
     }
 
     .sms-preview-title {
-      font-size: 11px;
+      font-size: 10.5px;
       font-weight: 700;
       text-transform: uppercase;
       letter-spacing: 0.06em;
@@ -652,7 +690,7 @@
     .crm-actions {
       display: flex;
       gap: 10px;
-      margin-top: 14px;
+      margin-top: 13px;
     }
 
     .btn-outline {
@@ -678,7 +716,7 @@
       display: grid;
       grid-template-columns: 1.05fr 1fr;
       gap: 24px;
-      padding: 26px;
+      padding: 24px;
     }
 
     @media (max-width: 900px) {
@@ -700,6 +738,7 @@
       justify-content: space-between;
       align-items: baseline;
       margin-bottom: 6px;
+      gap: 8px;
     }
 
     .slider-label {
@@ -709,12 +748,13 @@
     }
 
     .slider-val {
-      font-size: 16px;
+      font-size: 15.5px;
       font-weight: 700;
       color: var(--accent);
       background: var(--accent-soft);
       padding: 2px 10px;
       border-radius: 6px;
+      white-space: nowrap;
     }
 
     .slider-hint {
@@ -734,7 +774,7 @@
       background: var(--primary);
       color: #FFFFFF;
       border-radius: 12px;
-      padding: 24px;
+      padding: 22px;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
@@ -743,15 +783,21 @@
     .roi-kpis {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 14px;
-      margin-bottom: 20px;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+
+    @media (max-width: 520px) {
+      .roi-kpis {
+        grid-template-columns: 1fr;
+      }
     }
 
     .roi-kpi {
       background: rgba(255, 255, 255, 0.08);
       border: 1px solid rgba(255, 255, 255, 0.14);
       border-radius: 10px;
-      padding: 14px;
+      padding: 13px;
     }
 
     .roi-kpi.highlight {
@@ -760,14 +806,14 @@
     }
 
     .roi-kpi-label {
-      font-size: 11.5px;
+      font-size: 11px;
       text-transform: uppercase;
       letter-spacing: 0.06em;
       color: #D2E1DF;
     }
 
     .roi-kpi-val {
-      font-size: 26px;
+      font-size: 25px;
       font-weight: 700;
       margin-top: 4px;
       color: #FFFFFF;
@@ -781,7 +827,7 @@
 
     /* Comparison Bars */
     .bar-section {
-      margin: 8px 0 18px;
+      margin: 8px 0 16px;
     }
 
     .bar-row {
@@ -853,17 +899,18 @@
 </head>
 <body>
 
-  <!-- Top Prototype Banner -->
+  <!-- Top Practice & Weekend Coverage Banner -->
   <div class="proto-banner">
     <div class="proto-banner-inner">
       <div class="proto-pill">
         <span class="pulse-dot"></span>
-        <span>Interactive Prototype Prepared for <strong>Austin Dental Spa</strong> — 24/7 AI Smile Concierge Preview</span>
+        <span><strong>Austin Dental Spa</strong> &middot; 3305 Northland Dr, Suite #515, Austin, TX &middot; (512) 452-9296</span>
+        <span class="weekend-badge">Thu 2 PM&ndash;Mon 8 AM Weekend Coverage Simulator</span>
       </div>
       <div class="proto-links">
         <a href="#concierge">AI Smile Concierge</a>
-        <a href="#calculator">Revenue Recovery Calculator</a>
-        <a href="./audit.html" class="audit-cta">View 1-Page Executive Audit →</a>
+        <a href="#calculator">Revenue Calculator</a>
+        <a href="./audit.html" class="audit-cta">View 1-Page Executive Audit &rarr;</a>
       </div>
     </div>
   </div>
@@ -872,34 +919,38 @@
     <!-- Branded Hero -->
     <header class="hero">
       <div>
-        <div class="brand-eyebrow">Austin, Texas • Cosmetic &amp; Sedation Dentistry</div>
-        <h1>Austin Dental Spa — AI Smile Concierge</h1>
+        <div class="brand-eyebrow">
+          <span>3305 Northland Dr, Suite #515, Austin, TX 78731 &bull; (512) 452-9296</span>
+          <span class="sim-pill">Thu 2 PM&ndash;Mon 8 AM Weekend Coverage Simulator</span>
+        </div>
+        <h1>Austin Dental Spa &mdash; AI Smile Concierge</h1>
         <p class="hero-sub">
-          Designed for Dr. Mark Sweeney’s practice to convert after-hours cosmetic visitors and missed calls into qualified, booked consultations in under 60 seconds.
+          Built for <strong>Dr. Mark Sweeney, Dr. Krista Froehlich, and Dr. Elaheh &ldquo;Ela&rdquo; Askari</strong> to capture high-ticket veneer, Invisalign, CEREC, and sedation patients during the <strong>89+ hour Thu 2 PM&ndash;Mon 8 AM weekend window</strong>—routing each case to the right doctor and booking open Mon&ndash;Thu slots.
         </p>
         <div class="service-tags">
-          <span class="service-tag">DURAthin Porcelain Veneers</span>
-          <span class="service-tag">Smile Makeovers</span>
-          <span class="service-tag">Invisalign Clear Aligners</span>
-          <span class="service-tag">Sedation Dentistry</span>
-          <span class="service-tag">Teeth Whitening</span>
+          <span class="service-tag">DURAthin&reg; Porcelain Veneers</span>
+          <span class="service-tag">Sedation &amp; Spa Massages</span>
+          <span class="service-tag">Invisalign &amp; Smile Makeovers</span>
+          <span class="service-tag">CEREC Single-Visit Crowns</span>
+          <span class="service-tag">3D Digital Scanning</span>
+          <span class="service-tag">TruDenta</span>
         </div>
       </div>
       <div class="hero-stat-box">
-        <div class="hero-stat-label">Conservative Recovery Estimate</div>
-        <div class="hero-stat-value">$7,200+ / mo</div>
-        <div class="hero-stat-note">~2 recovered cosmetic cases/mo vs. $2,500 retainer</div>
+        <div class="hero-stat-label">Weekend Coverage Gap</div>
+        <div class="hero-stat-value">89+ hrs / wknd</div>
+        <div class="hero-stat-note">Thu 2:00 PM &rarr; Mon 8:00 AM &bull; $7,200+/mo upside</div>
       </div>
     </header>
 
-    <!-- Module 1: AI Smile Concierge + Live CRM Lead Card -->
+    <!-- Module 1: AI Smile Concierge + Live CRM Triage Card -->
     <section id="concierge" class="section">
       <div class="section-head">
         <div>
-          <div class="section-kicker">Module 01 • Live Patient Intake Simulation</div>
-          <h2 class="section-title">24/7 AI Smile Concierge &amp; Instant Front-Desk CRM Card</h2>
+          <div class="section-kicker">Module 01 &bull; Live Weekend Patient Intake Simulation</div>
+          <h2 class="section-title">24/7 AI Smile Concierge &amp; Multi-Doctor CRM Triage Card</h2>
           <p class="section-desc">
-            Click one of the realistic after-hours patient scenarios below—or type any custom question—to see how the concierge answers clinical questions, qualifies budget &amp; timeline, books a consultation slot, and populates your CRM automatically.
+            Simulate a Saturday-evening patient browsing austindentalspa.com. Click a scenario below—or type any question—to see how the concierge matches patients to <strong>Dr. Sweeney, Dr. Froehlich, or Dr. Askari</strong>, highlights complimentary spa massages &amp; warm blankets, and books open <strong>Mon&ndash;Thu</strong> consult slots.
           </p>
         </div>
       </div>
@@ -909,12 +960,12 @@
         <div class="card">
           <div class="chat-header">
             <div class="chat-identity">
-              <div class="avatar">AS</div>
+              <div class="avatar">ADS</div>
               <div>
                 <div class="chat-name">Austin Dental Spa Concierge</div>
                 <div class="chat-status">
                   <span class="pulse-dot" style="width:7px;height:7px;"></span>
-                  Online 24/7 • Avg reply: 4 seconds
+                  Simulating Sat 8:42 PM CT (Office Closed Thu 2 PM&ndash;Mon 8 AM)
                 </div>
               </div>
             </div>
@@ -922,11 +973,12 @@
           </div>
 
           <div class="scenario-bar">
-            <div class="scenario-label">Try a realistic patient scenario:</div>
+            <div class="scenario-label">Test weekend doctor-routing scenarios:</div>
             <div class="scenario-buttons">
-              <button class="scenario-btn" data-scenario="veneers" type="button">1. DURAthin Veneers Cost &amp; Timeline</button>
-              <button class="scenario-btn" data-scenario="invisalign" type="button">2. Invisalign Consultation After Hours</button>
-              <button class="scenario-btn" data-scenario="sedation" type="button">3. Anxious Patient Asking About Sedation</button>
+              <button class="scenario-btn" data-scenario="veneers" type="button">1. DURAthin&reg; Veneers (Dr. Sweeney)</button>
+              <button class="scenario-btn" data-scenario="invisalign" type="button">2. Invisalign / Makeover (Dr. Froehlich)</button>
+              <button class="scenario-btn" data-scenario="sedation" type="button">3. Anxious &bull; Spa &amp; Sedation (Dr. Sweeney)</button>
+              <button class="scenario-btn" data-scenario="cerec" type="button">4. CEREC Crown / 3D Scan (Dr. Askari)</button>
             </div>
           </div>
 
@@ -936,19 +988,19 @@
             <input
               type="text"
               id="chatInput"
-              placeholder="Ask about DURAthin veneers, Invisalign, sedation, pricing, or book a slot..."
+              placeholder="Ask about DURAthin veneers, Invisalign, CEREC crowns, spa massage, sedation..."
               autocomplete="off"
             />
             <button class="btn-primary" type="submit">Send</button>
           </form>
         </div>
 
-        <!-- Right: Live CRM Lead Card -->
+        <!-- Right: Live CRM Triage Card -->
         <div class="card">
           <div class="crm-header">
             <div>
-              <div class="crm-title">Instant CRM Lead Card</div>
-              <div class="crm-sub">Auto-synced to Front Desk &amp; Calendar</div>
+              <div class="crm-title">Live CRM Triage Card</div>
+              <div class="crm-sub">Ready for Front Desk at Monday 8:00 AM</div>
             </div>
             <span class="status-badge" id="crmStatus">Awaiting Inquiry</span>
           </div>
@@ -957,46 +1009,50 @@
             <div class="crm-score-row">
               <div>
                 <div class="crm-label">AI Lead Qualification Score</div>
-                <div style="font-size:12.5px; color:var(--muted);" id="crmScoreSub">Waiting for patient interaction</div>
+                <div style="font-size:12.2px; color:var(--muted);" id="crmScoreSub">Waiting for weekend visitor interaction</div>
               </div>
               <div class="score-num" id="crmScore">--</div>
             </div>
 
             <div class="crm-fields">
-              <div class="crm-field" id="fieldChannel">
-                <div class="crm-label">Source &amp; Time</div>
-                <div class="crm-val" id="crmChannel">Web Concierge • 9:18 PM CT</div>
+              <div class="crm-field full doctor-highlight" id="fieldDoctor">
+                <div class="crm-label">Assigned Doctor</div>
+                <div class="crm-val" id="crmDoctor">Auto-routing pending inquiry</div>
+              </div>
+              <div class="crm-field full" id="fieldService">
+                <div class="crm-label">Treatment Interest</div>
+                <div class="crm-val" id="crmService">Not yet identified</div>
+              </div>
+              <div class="crm-field" id="fieldComfort">
+                <div class="crm-label">Comfort Preference (Spa/Sedation)</div>
+                <div class="crm-val" id="crmComfort">Standard Spa Amenities</div>
               </div>
               <div class="crm-field" id="fieldValue">
                 <div class="crm-label">Est. Case Value</div>
                 <div class="crm-val" id="crmValue">Pending triage</div>
               </div>
-              <div class="crm-field full" id="fieldService">
-                <div class="crm-label">Primary Service Interest</div>
-                <div class="crm-val" id="crmService">Not yet identified</div>
+              <div class="crm-field full" id="fieldSlot">
+                <div class="crm-label">Preferred Slot (Mon&ndash;Thu)</div>
+                <div class="crm-val" id="crmSlot">Not yet scheduled (Open Mon&ndash;Wed 8&ndash;5, Thu 7&ndash;2)</div>
+              </div>
+              <div class="crm-field" id="fieldChannel">
+                <div class="crm-label">Captured During</div>
+                <div class="crm-val" id="crmChannel">Sat 8:42 PM CT (Weekend Gap)</div>
               </div>
               <div class="crm-field" id="fieldTimeline">
                 <div class="crm-label">Target Timeline</div>
                 <div class="crm-val" id="crmTimeline">Pending</div>
               </div>
-              <div class="crm-field" id="fieldComfort">
-                <div class="crm-label">Comfort / Sedation Flag</div>
-                <div class="crm-val" id="crmComfort">Standard</div>
-              </div>
-              <div class="crm-field full" id="fieldSlot">
-                <div class="crm-label">Consultation Slot</div>
-                <div class="crm-val" id="crmSlot">Not yet scheduled</div>
-              </div>
               <div class="crm-field full" id="fieldSummary">
-                <div class="crm-label">Front-Desk Handoff Note</div>
-                <div class="crm-val" style="font-weight:500; font-size:13px;" id="crmSummary">
-                  Select a patient scenario or type a message on the left to watch live qualification and booking.
+                <div class="crm-label">Monday 8 AM Front-Desk Handoff Note</div>
+                <div class="crm-val" style="font-weight:500; font-size:12.8px;" id="crmSummary">
+                  Select a patient scenario or type a message on the left to watch live multi-doctor triage and Mon&ndash;Thu booking.
                 </div>
               </div>
             </div>
 
             <div class="sms-preview" id="smsPreview" style="display:none;">
-              <div class="sms-preview-title">Automated SMS Confirmation Sent</div>
+              <div class="sms-preview-title">Automated SMS Confirmation Sent (via (512) 452-9296)</div>
               <div id="smsText"></div>
             </div>
 
@@ -1010,13 +1066,13 @@
     </section>
 
     <!-- Module 2: Missed-Lead Revenue Recovery Calculator -->
-    <section id="calculator" class="section" style="padding-top: 12px;">
+    <section id="calculator" class="section" style="padding-top: 10px;">
       <div class="section-head">
         <div>
-          <div class="section-kicker">Module 02 • Conservative Practice Economics</div>
+          <div class="section-kicker">Module 02 &bull; Conservative Practice Economics</div>
           <h2 class="section-title">Missed-Lead Revenue Recovery Calculator</h2>
           <p class="section-desc">
-            Adjust the sliders to match Austin Dental Spa’s monthly cosmetic inquiry volume. Even capturing a modest share of after-hours veneer, Invisalign, and smile makeover inquiries covers the monthly retainer several times over.
+            Model the upside of bridging Austin Dental Spa&rsquo;s <strong>89+ hour Thu 2 PM&ndash;Mon 8 AM weekend gap</strong> plus weeknight inquiries. Even recovering two cosmetic or restorative cases per month covers the retainer nearly 3x over.
           </p>
         </div>
       </div>
@@ -1031,25 +1087,25 @@
                 <span class="slider-val" id="inquiriesVal">30 / mo</span>
               </div>
               <input type="range" id="inquiriesSlider" min="10" max="100" step="1" value="30" />
-              <div class="slider-hint">Web forms, after-hours visitors, and unanswered front-desk calls combined.</div>
+              <div class="slider-hint">Web inquiries and unanswered calls to (512) 452-9296 across veneers, Invisalign, CEREC &amp; sedation.</div>
             </div>
 
             <div class="slider-group">
               <div class="slider-top">
-                <label class="slider-label" for="missedSlider">After-Hours / Slow-Response Drop-Off Rate</label>
+                <label class="slider-label" for="missedSlider">Thu 2 PM&ndash;Mon 8 AM &amp; After-Hours Drop-Off</label>
                 <span class="slider-val" id="missedVal">28%</span>
               </div>
               <input type="range" id="missedSlider" min="10" max="60" step="1" value="28" />
-              <div class="slider-hint">Industry benchmark for dental leads waiting &gt;1 hour or overnight for a callback is 25%–40%.</div>
+              <div class="slider-hint">With 89+ closed weekend hours every week, 25%&ndash;45% of Fri&ndash;Sun cosmetic leads cool off before Monday 8 AM.</div>
             </div>
 
             <div class="slider-group">
               <div class="slider-top">
-                <label class="slider-label" for="caseValueSlider">Average Cosmetic Case Value</label>
+                <label class="slider-label" for="caseValueSlider">Average Cosmetic / Restorative Case Value</label>
                 <span class="slider-val" id="caseValueVal">$3,500</span>
               </div>
               <input type="range" id="caseValueSlider" min="1500" max="12000" step="250" value="3500" />
-              <div class="slider-hint">Conservative blend across Invisalign, whitening packages, and DURAthin veneer cases.</div>
+              <div class="slider-hint">Conservative blend across CEREC crowns, Invisalign, implants, sedation, and DURAthin&reg; veneer cases.</div>
             </div>
 
             <div class="slider-group">
@@ -1058,7 +1114,7 @@
                 <span class="slider-val" id="closeRateVal">25%</span>
               </div>
               <input type="range" id="closeRateSlider" min="15" max="55" step="1" value="25" />
-              <div class="slider-hint">Conservative % of re-engaged leads who book and proceed with treatment.</div>
+              <div class="slider-hint">Conservative % of weekend leads captured instantly who book a Mon&ndash;Thu consult and start care.</div>
             </div>
           </div>
 
@@ -1114,7 +1170,7 @@
   </div>
 
   <footer>
-    Custom interactive preview built for <strong>Austin Dental Spa</strong> (Austin, TX) •
+    Custom Weekend Coverage Prototype built for <strong>Austin Dental Spa</strong> &middot; 3305 Northland Dr, Suite #515, Austin, TX 78731 &middot; (512) 452-9296 &bull;
     <a href="./audit.html">Open 1-Page Executive ROI Audit</a>
   </footer>
 
@@ -1129,12 +1185,13 @@
       const crmStatus = document.getElementById("crmStatus");
       const crmScore = document.getElementById("crmScore");
       const crmScoreSub = document.getElementById("crmScoreSub");
-      const crmChannel = document.getElementById("crmChannel");
-      const crmValue = document.getElementById("crmValue");
+      const crmDoctor = document.getElementById("crmDoctor");
       const crmService = document.getElementById("crmService");
-      const crmTimeline = document.getElementById("crmTimeline");
       const crmComfort = document.getElementById("crmComfort");
+      const crmValue = document.getElementById("crmValue");
       const crmSlot = document.getElementById("crmSlot");
+      const crmChannel = document.getElementById("crmChannel");
+      const crmTimeline = document.getElementById("crmTimeline");
       const crmSummary = document.getElementById("crmSummary");
       const smsPreview = document.getElementById("smsPreview");
       const smsText = document.getElementById("smsText");
@@ -1143,20 +1200,19 @@
 
       function defaultState() {
         return {
-          practice: "Austin Dental Spa",
+          practice: "Austin Dental Spa (3305 Northland Dr, Suite #515, Austin, TX 78731)",
           status: "Awaiting Inquiry",
           statusClass: "",
           score: "--",
-          scoreSub: "Waiting for patient interaction",
-          channel: "Web Concierge • 9:18 PM CT",
+          scoreSub: "Waiting for weekend visitor interaction",
+          doctor: "Auto-routing pending inquiry",
           service: "Not yet identified",
+          comfort: "Standard Spa Amenities",
           estValue: "Pending triage",
+          slot: "Not yet scheduled (Open Mon–Wed 8–5, Thu 7–2)",
+          channel: "Sat 8:42 PM CT (Weekend Gap)",
           timeline: "Pending",
-          comfort: "Standard",
-          slot: "Not yet scheduled",
-          summary: "Select a patient scenario or type a message on the left to watch live qualification and booking.",
-          stage: "idle",
-          activeTopic: null,
+          summary: "Select a patient scenario or type a message on the left to watch live multi-doctor triage and Mon–Thu booking.",
           sms: ""
         };
       }
@@ -1175,12 +1231,13 @@
         crmStatus.className = "status-badge" + (leadState.statusClass ? " " + leadState.statusClass : "");
         crmScore.textContent = leadState.score;
         crmScoreSub.textContent = leadState.scoreSub;
-        crmChannel.textContent = leadState.channel;
+        crmDoctor.textContent = leadState.doctor;
         crmService.textContent = leadState.service;
-        crmValue.textContent = leadState.estValue;
-        crmTimeline.textContent = leadState.timeline;
         crmComfort.textContent = leadState.comfort;
+        crmValue.textContent = leadState.estValue;
         crmSlot.textContent = leadState.slot;
+        crmChannel.textContent = leadState.channel;
+        crmTimeline.textContent = leadState.timeline;
         crmSummary.textContent = leadState.summary;
 
         if (leadState.sms) {
@@ -1228,7 +1285,7 @@
         setTimeout(() => {
           t.remove();
           callback();
-        }, 420);
+        }, 400);
       }
 
       function initChat() {
@@ -1238,81 +1295,106 @@
         scenarioBtns.forEach((b) => b.classList.remove("active"));
         appendMessage(
           "bot",
-          "Welcome to <strong>Austin Dental Spa</strong>. Even though our office is closed for the evening, I can answer questions about <strong>DURAthin veneers, smile makeovers, Invisalign, or sedation dentistry</strong> and reserve a consultation with Dr. Mark Sweeney’s team. How can I help tonight?"
+          "Welcome to <strong>Austin Dental Spa</strong> on Northland Drive. Our office is closed for the weekend (Thu 2 PM &ndash; Mon 8 AM), but I&rsquo;m here 24/7 to answer questions about <strong>DURAthin&reg; veneers, Invisalign, CEREC single-visit crowns, or sedation dentistry</strong>, match you with the right doctor, and reserve an open <strong>Mon&ndash;Thu</strong> consultation. How can I help tonight?"
         );
       }
 
       const SCENARIOS = {
         veneers: {
-          userPrompt: "Hi, I'm interested in DURAthin porcelain veneers. How much do they typically cost and how many visits does it take?",
+          userPrompt: "Hi! I'm researching DURAthin porcelain veneers for my upper teeth. How much do they cost and who does them at your office?",
           botReply:
-            "Great question—<strong>DURAthin porcelain veneers</strong> are one of Dr. Mark Sweeney’s signature treatments because they preserve natural tooth structure with little to no drilling.<br><br><strong>Typical ballpark:</strong> Most patients invest around <strong>$1,600–$2,200 per veneer</strong> (or flexible monthly financing), and treatment usually takes just <strong>2–3 visits</strong> from smile design to placement.<br><br>Are you thinking about a full smile makeover (6–10 teeth) or enhancing a few front teeth—and do you have a target date in mind?",
+            "<strong>DURAthin&reg; porcelain veneers</strong> are a signature specialty of our founder, <strong>Dr. Mark Sweeney, DDS</strong> (practicing in Austin since 1979). Because DURAthin&reg; veneers are ultra-thin, they preserve natural tooth structure with little to no drilling.<br><br><strong>Typical ballpark:</strong> Most patients invest around <strong>$1,600&ndash;$2,200 per veneer</strong> (flexible monthly financing available) over <strong>2&ndash;3 visits</strong>—and every visit includes complimentary spa comforts like warm blankets and aromatherapy.<br><br>Are you picturing a full smile makeover (6&ndash;10 teeth) or enhancing 2&ndash;4 front teeth?",
           chips: [
             { label: "6–8 upper veneers before a wedding in 3 months", action: "qualify_veneers_hot" },
-            { label: "Just 2–4 front teeth, exploring options", action: "qualify_veneers_warm" }
-          ],
-          crmUpdate: {
-            status: "Qualifying",
-            statusClass: "qualifying",
-            score: "82 / 100",
-            scoreSub: "High-ticket DURAthin veneer inquiry",
-            service: "DURAthin Porcelain Veneers",
-            estValue: "$8,500 – $16,000",
-            timeline: "Asking timeline...",
-            comfort: "Standard",
-            summary: "After-hours visitor asking about DURAthin veneer pricing & visit count. Ballpark range shared; awaiting scope & timeline."
-          },
-          changed: ["fieldService", "fieldValue", "fieldSummary"]
-        },
-        invisalign: {
-          userPrompt: "Do you offer Invisalign consultations? I'm looking to fix crowding on my bottom teeth and want to know how long it takes.",
-          botReply:
-            "Yes! We offer <strong>Invisalign Clear Aligners</strong> with digital 3D scanning (no messy impressions) so you can preview your projected smile at your consultation.<br><br><strong>Typical ballpark:</strong> Most Austin Dental Spa Invisalign cases run <strong>$4,200–$6,800</strong> (often partially covered by dental insurance or 0% monthly payment plans) and take <strong>6–14 months</strong>.<br><br>Would you like to check our next open consultation times with Dr. Sweeney’s team?",
-          chips: [
-            { label: "Yes — ideally this week", action: "qualify_invisalign_hot" },
-            { label: "Looking to start in the next 30 days", action: "qualify_invisalign_warm" }
-          ],
-          crmUpdate: {
-            status: "Qualifying",
-            statusClass: "qualifying",
-            score: "79 / 100",
-            scoreSub: "Clear aligner consult inquiry",
-            service: "Invisalign Clear Aligners",
-            estValue: "$4,500 – $6,500",
-            timeline: "Asking timeline...",
-            comfort: "Standard",
-            summary: "After-hours visitor inquiring about lower-arch crowding & Invisalign duration. Transparent ballpark shared; ready for consult."
-          },
-          changed: ["fieldService", "fieldValue", "fieldSummary"]
-        },
-        sedation: {
-          userPrompt: "I've avoided the dentist for years because of severe anxiety, but I really want to fix my smile. What sedation options do you offer?",
-          botReply:
-            "You’re in the right place—making anxious patients feel completely at ease is a core part of our spa-like approach here at <strong>Austin Dental Spa</strong>.<br><br>Dr. Mark Sweeney offers <strong>nitrous oxide, oral conscious sedation, and IV sedation</strong>, plus noise-canceling headphones and warm blankets so most patients remember almost nothing of the visit.<br><br>If you’re comfortable sharing, would you like to start with a gentle, <strong>no-pressure consultation &amp; chat</strong> first?",
-          chips: [
-            { label: "Yes, a no-pressure consult with sedation info", action: "qualify_sedation_hot" },
-            { label: "Interested in IV sedation + smile makeover", action: "qualify_sedation_makeover" }
+            { label: "2–4 front teeth, would love sedation info too", action: "qualify_veneers_sedation" }
           ],
           crmUpdate: {
             status: "Qualifying",
             statusClass: "qualifying",
             score: "85 / 100",
-            scoreSub: "High-empathy sedation & cosmetic lead",
-            service: "Sedation Dentistry + Cosmetic Eval",
-            estValue: "$3,500 – $9,500",
-            timeline: "Needs gentle onboarding",
-            comfort: "High Anxiety — Sedation Priority",
-            summary: "Dental-anxious patient seeking reassurance on sedation options before starting smile restoration. Warm empathy path active."
+            scoreSub: "Routed to Dr. Mark Sweeney (DURAthin® Veneers)",
+            doctor: "Dr. Mark Sweeney, DDS (Founder)",
+            service: "DURAthin® Porcelain Veneers",
+            comfort: "Warm Blankets & Aromatherapy Noted",
+            estValue: "$8,500 – $16,000",
+            timeline: "Asking scope & date...",
+            summary: "Saturday evening DURAthin® veneer inquiry routed to Dr. Mark Sweeney. Ballpark range shared; awaiting scope & Mon–Thu consult booking."
           },
-          changed: ["fieldService", "fieldValue", "fieldComfort", "fieldSummary"]
+          changed: ["fieldDoctor", "fieldService", "fieldValue", "fieldSummary"]
+        },
+        invisalign: {
+          userPrompt: "Do you offer Invisalign or smile makeovers? I'd like to straighten my teeth and brighten my smile before summer.",
+          botReply:
+            "Yes! I&rsquo;ll pair you with <strong>Dr. Krista Froehlich, DDS</strong>, who specializes in <strong>Invisalign clear aligners, veneers, smile makeovers, and implants</strong> here at Austin Dental Spa.<br><br><strong>Typical ballpark:</strong> Most Invisalign cases run <strong>$4,200&ndash;$6,800</strong> (often with insurance benefits or monthly payment plans) and include a 3D digital scan so you can preview your projected smile right away.<br><br>Would you like to reserve an open <strong>Mon&ndash;Thu</strong> consultation with Dr. Froehlich?",
+          chips: [
+            { label: "Yes — let's book this coming week", action: "qualify_invisalign_hot" },
+            { label: "Also curious about combining Invisalign + veneers", action: "qualify_invisalign_makeover" }
+          ],
+          crmUpdate: {
+            status: "Qualifying",
+            statusClass: "qualifying",
+            score: "82 / 100",
+            scoreSub: "Routed to Dr. Krista Froehlich (Invisalign / Makeover)",
+            doctor: "Dr. Krista Froehlich (DeCoursin), DDS",
+            service: "Invisalign + Smile Makeover",
+            comfort: "Standard Spa Amenities",
+            estValue: "$4,800 – $9,500",
+            timeline: "Before summer",
+            summary: "Weekend visitor seeking Invisalign & smile brightening before summer. Routed to Dr. Krista Froehlich; ready for Mon–Thu consultation slot."
+          },
+          changed: ["fieldDoctor", "fieldService", "fieldValue", "fieldTimeline", "fieldSummary"]
+        },
+        sedation: {
+          userPrompt: "I have severe dental anxiety and haven't been to a dentist in 6 years, but I need cosmetic work. How do you handle nervous patients?",
+          botReply:
+            "You&rsquo;re in the most welcoming place in Austin for nervous patients. At <strong>Austin Dental Spa</strong>, we pair <strong>Dr. Mark Sweeney&rsquo;s sedation dentistry</strong> (nitrous oxide, oral conscious sedation, and IV sedation) with true spa-level comfort—including <strong>complimentary hand, arm, and foot massages by our licensed massage therapist, warm blankets, and aromatherapy</strong>.<br><br>We can start with a gentle, <strong>zero-pressure chat</strong> first so you feel 100% in control. Would you like to request spa massage + sedation info for your first Mon&ndash;Thu visit?",
+          chips: [
+            { label: "Yes — IV/oral sedation + complimentary spa massage", action: "qualify_sedation_hot" },
+            { label: "Start with a gentle consult + warm blanket & massage", action: "qualify_sedation_gentle" }
+          ],
+          crmUpdate: {
+            status: "Qualifying",
+            statusClass: "qualifying",
+            score: "88 / 100",
+            scoreSub: "High-empathy sedation & spa-comfort lead",
+            doctor: "Dr. Mark Sweeney, DDS (Sedation Specialist)",
+            service: "Sedation Dentistry + Cosmetic Evaluation",
+            comfort: "High Anxiety • Licensed Massage + Warm Blanket + Sedation",
+            estValue: "$4,500 – $12,000",
+            timeline: "Gentle first visit",
+            summary: "Anxious patient (6 yrs since last visit) reassured by complimentary licensed massage, warm blankets, aromatherapy & Dr. Sweeney's sedation options."
+          },
+          changed: ["fieldDoctor", "fieldService", "fieldComfort", "fieldValue", "fieldSummary"]
+        },
+        cerec: {
+          userPrompt: "I chipped a molar crown and heard you do single-visit crowns with 3D scanning instead of messy impressions. Can I come in early this week?",
+          botReply:
+            "We sure do! I&rsquo;ll route you to <strong>Dr. Elaheh &ldquo;Ela&rdquo; Askari, DMD</strong>, who focuses on <strong>comprehensive care, 3D digital scanning, and CEREC single-visit crowns</strong>—so we can digitally scan, mill, and place a custom porcelain crown in one relaxing visit with no temporary crown.<br><br>Even though we&rsquo;re closed Friday&ndash;Sunday, I can lock in a priority <strong>Mon&ndash;Thu</strong> slot right now so you&rsquo;re first on Monday&rsquo;s schedule. Are you having any sensitivity or pain?",
+          chips: [
+            { label: "Mild sensitivity — earliest Mon/Tue slot please", action: "qualify_cerec_urgent" },
+            { label: "No pain, just want a CEREC crown + 3D scan", action: "qualify_cerec_std" }
+          ],
+          crmUpdate: {
+            status: "Qualifying",
+            statusClass: "qualifying",
+            score: "86 / 100",
+            scoreSub: "Routed to Dr. Ela Askari (CEREC / 3D Scan)",
+            doctor: "Dr. Elaheh \"Ela\" Askari, DMD",
+            service: "CEREC Single-Visit Crown + 3D Scan",
+            comfort: "No Messy Impressions • Spa Comfort",
+            estValue: "$1,850 – $3,600",
+            timeline: "Early this week",
+            summary: "Weekend chipped-crown inquiry routed to Dr. Ela Askari for CEREC single-visit crown & 3D digital scan. Offering priority Mon–Thu slots."
+          },
+          changed: ["fieldDoctor", "fieldService", "fieldComfort", "fieldValue", "fieldTimeline", "fieldSummary"]
         }
       };
 
-      function offerSlots(introText) {
+      function offerMonThuSlots(introText) {
         appendMessage("bot", introText, [
-          { label: "Book: Tomorrow 10:30 AM", action: "book_slot:Tomorrow, 10:30 AM CT" },
-          { label: "Book: Thursday 2:00 PM", action: "book_slot:Thursday, 2:00 PM CT" },
-          { label: "Book: Friday 11:00 AM", action: "book_slot:Friday, 11:00 AM CT" }
+          { label: "Mon 9:30 AM CT", action: "book_slot:Monday, 9:30 AM CT" },
+          { label: "Tue 2:00 PM CT", action: "book_slot:Tuesday, 2:00 PM CT" },
+          { label: "Thu 10:30 AM CT", action: "book_slot:Thursday, 10:30 AM CT" }
         ]);
       }
 
@@ -1322,112 +1404,131 @@
         showTyping(() => {
           if (action && action.startsWith("book_slot:")) {
             const slot = action.replace("book_slot:", "");
+            const docShort = leadState.doctor.includes("Auto-routing")
+              ? "Dr. Mark Sweeney, DDS"
+              : leadState.doctor;
+            leadState.doctor = docShort;
             leadState.status = "Consult Booked ✓";
             leadState.statusClass = "booked";
             leadState.score = "96 / 100";
-            leadState.scoreSub = "Confirmed consultation • Ready for Dr. Sweeney";
-            leadState.slot = slot + " (Dr. Mark Sweeney's Team)";
-            leadState.summary = `Confirmed ${leadState.service} consultation for ${slot}. Est. value ${leadState.estValue}. Comfort note: ${leadState.comfort}. Front desk notified via PMS/CRM.`;
-            leadState.sms = `Austin Dental Spa: You're confirmed for ${slot} at our Austin office! Reply C to confirm or R to reschedule. We look forward to welcoming you.`;
-            renderCRM(["fieldSlot", "fieldSummary"]);
+            leadState.scoreSub = "Weekend lead captured • Ready for Mon 8 AM";
+            leadState.slot = slot + " (Mon–Thu Open Window)";
+            leadState.summary = `Confirmed ${leadState.service} with ${docShort} for ${slot}. Comfort: ${leadState.comfort}. Est. value: ${leadState.estValue}. Synced for Monday 8 AM front-desk review.`;
+            leadState.sms = `Austin Dental Spa (3305 Northland Dr #515): You're confirmed with ${docShort.split(",")[0]} on ${slot}! Your spa comfort preferences are saved. Call (512) 452-9296 Mon–Thu or reply R to adjust.`;
+            renderCRM(["fieldDoctor", "fieldSlot", "fieldSummary"]);
 
             appendMessage(
               "bot",
-              `You're all set! I've reserved <strong>${slot}</strong> at <strong>Austin Dental Spa</strong> and sent an instant SMS confirmation.<br><br>Our coordinator has your notes ready so you won't have to repeat anything when you arrive. Anything else I can help with tonight?`
+              `You&rsquo;re all set! I&rsquo;ve reserved <strong>${slot}</strong> with <strong>${docShort}</strong> at <strong>Austin Dental Spa</strong> (3305 Northland Dr, Suite #515) and sent your SMS confirmation.<br><br>Our coordinator will see your full triage card first thing Monday at 8:00 AM—including your comfort preferences—so you won&rsquo;t have to repeat a thing.`
             );
             return;
           }
 
-          if (action === "qualify_veneers_hot" || action === "qualify_veneers_warm") {
+          if (action === "qualify_veneers_hot" || action === "qualify_veneers_sedation") {
             const isHot = action === "qualify_veneers_hot";
             leadState.status = "High-Intent Cosmetic";
             leadState.statusClass = "hot";
-            leadState.score = isHot ? "94 / 100" : "86 / 100";
-            leadState.scoreSub = isHot ? "Event-driven full veneer case" : "Partial veneer cosmetic lead";
-            leadState.timeline = isHot ? "Within 90 days (Wedding)" : "1–3 months (Exploring)";
-            leadState.estValue = isHot ? "$11,000 – $16,000" : "$4,000 – $7,500";
+            leadState.score = isHot ? "95 / 100" : "90 / 100";
+            leadState.scoreSub = "DURAthin® case ready for Dr. Sweeney";
+            leadState.timeline = isHot ? "Within 90 days (Wedding)" : "Next 1–2 months";
+            leadState.estValue = isHot ? "$11,000 – $16,000" : "$4,500 – $8,000";
+            if (!isHot) {
+              leadState.comfort = "Sedation Info + Complimentary Spa Massage & Warm Blanket";
+            }
             leadState.summary = isHot
-              ? "High-intent patient seeking 6–8 upper DURAthin veneers ahead of a wedding in 3 months. Ready for Dr. Sweeney smile design consult."
-              : "Patient exploring 2–4 front DURAthin veneers; interested in conservative enhancement and financing options.";
-            renderCRM(["fieldTimeline", "fieldValue", "fieldSummary"]);
+              ? "Event-driven patient seeking 6–8 upper DURAthin® veneers ahead of a wedding in 3 months. Assigned to Dr. Mark Sweeney."
+              : "Patient exploring 2–4 front DURAthin® veneers with sedation & spa comfort options. Assigned to Dr. Mark Sweeney.";
+            renderCRM(["fieldTimeline", "fieldValue", "fieldComfort", "fieldSummary"]);
 
-            offerSlots(
+            offerMonThuSlots(
               isHot
-                ? "Congratulations on the upcoming wedding! Starting now gives us plenty of time to design and finalize 6–8 <strong>DURAthin veneers</strong> well ahead of your big day.<br><br>Which consultation window works best with Dr. Sweeney’s team?"
-                : "Enhancing 2–4 front teeth is a great conservative option, and we can review exact digital mockups and monthly payment options in person.<br><br>Would you like to hold one of these consultation windows?"
+                ? "Congratulations on the wedding! Starting now gives <strong>Dr. Mark Sweeney</strong> plenty of time to design and craft 6&ndash;8 <strong>DURAthin&reg; veneers</strong> well ahead of your big day.<br><br>Which open <strong>Mon&ndash;Thu</strong> consultation window works best?"
+                : "We can pair your conservative 2&ndash;4 veneer consultation with <strong>Dr. Mark Sweeney&rsquo;s sedation options</strong> plus a complimentary hand/foot massage and warm blanket.<br><br>Which <strong>Mon&ndash;Thu</strong> window works best for you?"
             );
             return;
           }
 
-          if (action === "qualify_invisalign_hot" || action === "qualify_invisalign_warm") {
-            const isHot = action === "qualify_invisalign_hot";
+          if (action === "qualify_invisalign_hot" || action === "qualify_invisalign_makeover") {
+            const isMakeover = action === "qualify_invisalign_makeover";
             leadState.status = "High-Intent Cosmetic";
             leadState.statusClass = "hot";
-            leadState.score = isHot ? "91 / 100" : "85 / 100";
-            leadState.scoreSub = "Ready for 3D Invisalign scan";
-            leadState.timeline = isHot ? "Immediate (This week)" : "Next 30 days";
-            leadState.summary = "Invisalign prospect interested in lower-arch crowding correction + 3D digital scan. Ready to confirm consultation slot.";
+            leadState.score = isMakeover ? "93 / 100" : "90 / 100";
+            leadState.scoreSub = "Ready for Dr. Froehlich 3D smile preview";
+            leadState.service = isMakeover ? "Invisalign + Porcelain Veneers Makeover" : "Invisalign Clear Aligners";
+            leadState.estValue = isMakeover ? "$9,000 – $15,000" : "$4,800 – $6,800";
+            leadState.timeline = "Immediate (This week)";
+            leadState.summary = isMakeover
+              ? "High-ticket patient interested in combining Invisalign + veneers before summer. Assigned to Dr. Krista Froehlich."
+              : "Invisalign consult lead ready to book this week with Dr. Krista Froehlich + 3D digital scan.";
+            renderCRM(["fieldService", "fieldValue", "fieldTimeline", "fieldSummary"]);
+
+            offerMonThuSlots(
+              "<strong>Dr. Krista Froehlich</strong> loves designing Invisalign + veneer smile transformations with a 3D digital preview at your first visit. Which open <strong>Mon&ndash;Thu</strong> slot works best?"
+            );
+            return;
+          }
+
+          if (action === "qualify_sedation_hot" || action === "qualify_sedation_gentle") {
+            const isIV = action === "qualify_sedation_hot";
+            leadState.status = "High-Intent Cosmetic";
+            leadState.statusClass = "hot";
+            leadState.score = isIV ? "94 / 100" : "89 / 100";
+            leadState.scoreSub = "Sedation & spa-comfort priority";
+            leadState.comfort = isIV
+              ? "IV/Oral Sedation + Complimentary Licensed Massage + Warm Blanket"
+              : "Gentle Consult + Complimentary Hand/Foot Massage + Aromatherapy";
+            leadState.timeline = "Ready for gentle Mon–Thu visit";
+            leadState.summary = "Anxious cosmetic patient reassured by complimentary licensed massage, warm blankets, aromatherapy & Dr. Mark Sweeney's sedation care. Flagged for extra-gentle welcome.";
+            renderCRM(["fieldComfort", "fieldTimeline", "fieldSummary"]);
+
+            offerMonThuSlots(
+              "I&rsquo;ve flagged your chart for our <strong>complimentary licensed spa massage, warm blanket, and aromatherapy</strong>—plus a completely pressure-free conversation with <strong>Dr. Mark Sweeney</strong> about sedation options.<br><br>Which <strong>Mon&ndash;Thu</strong> time feels most comfortable?"
+            );
+            return;
+          }
+
+          if (action === "qualify_cerec_urgent" || action === "qualify_cerec_std") {
+            const isUrgent = action === "qualify_cerec_urgent";
+            leadState.status = "High-Intent Restorative";
+            leadState.statusClass = "hot";
+            leadState.score = isUrgent ? "92 / 100" : "87 / 100";
+            leadState.scoreSub = "Priority CEREC slot with Dr. Askari";
+            leadState.timeline = isUrgent ? "Priority (Mon/Tue AM)" : "This week (Mon–Thu)";
+            leadState.summary = isUrgent
+              ? "Chipped crown with mild sensitivity captured Saturday night. Routed to Dr. Ela Askari for priority Mon/Tue CEREC single-visit crown + 3D scan."
+              : "Patient requesting CEREC single-visit crown & 3D digital scan with Dr. Ela Askari.";
             renderCRM(["fieldTimeline", "fieldSummary"]);
 
-            offerSlots(
-              "Perfect—we include a quick 3D digital smile preview during your Invisalign consult so you can see the expected result right away. Which time works best for you?"
-            );
-            return;
-          }
-
-          if (action === "qualify_sedation_hot" || action === "qualify_sedation_makeover") {
-            const isMakeover = action === "qualify_sedation_makeover";
-            leadState.status = "High-Intent Cosmetic";
-            leadState.statusClass = "hot";
-            leadState.score = isMakeover ? "93 / 100" : "88 / 100";
-            leadState.scoreSub = "Sedation-priority patient ready to book";
-            leadState.service = isMakeover ? "IV Sedation + Smile Makeover" : "Sedation Dentistry Consultation";
-            leadState.estValue = isMakeover ? "$7,500 – $14,000" : "$3,500 – $6,500";
-            leadState.timeline = "Ready for gentle first visit";
-            leadState.comfort = "IV / Oral Sedation Requested • Gentle First Visit";
-            leadState.summary = "High-anxiety patient comforted by Austin Dental Spa's sedation options. Flagged for extra-gentle coordinator welcome and no-pressure consultation.";
-            renderCRM(["fieldService", "fieldValue", "fieldTimeline", "fieldComfort", "fieldSummary"]);
-
-            offerSlots(
-              "We'll make your first visit completely relaxed—just a conversation in a quiet room to discuss your goals and sedation options, with zero judgment and zero pressure.<br><br>Which time feels most comfortable for you?"
+            offerMonThuSlots(
+              "<strong>Dr. Ela Askari</strong> can complete your 3D scan and custom <strong>CEREC porcelain crown in a single visit</strong>. Here are our earliest open <strong>Mon&ndash;Thu</strong> times:"
             );
             return;
           }
 
           // Free-text intelligent routing
           const lower = text.toLowerCase();
-          if (lower.includes("veneer") || lower.includes("durathin") || lower.includes("makeover") || lower.includes("porcelain")) {
+          if (lower.includes("veneer") || lower.includes("durathin") || lower.includes("porcelain")) {
             applyScenario("veneers", false);
-          } else if (lower.includes("invisalign") || lower.includes("aligner") || lower.includes("crooked") || lower.includes("crowding") || lower.includes("braces")) {
+          } else if (lower.includes("invisalign") || lower.includes("aligner") || lower.includes("implant") || lower.includes("makeover") || lower.includes("froehlich")) {
             applyScenario("invisalign", false);
-          } else if (lower.includes("sedat") || lower.includes("anxi") || lower.includes("nervous") || lower.includes("scared") || lower.includes("pain") || lower.includes("sleep")) {
+          } else if (lower.includes("sedat") || lower.includes("anxi") || lower.includes("nervous") || lower.includes("scared") || lower.includes("massage") || lower.includes("spa") || lower.includes("blanket")) {
             applyScenario("sedation", false);
-          } else if (lower.includes("whiten") || lower.includes("bleach") || lower.includes("bright")) {
-            leadState.status = "Qualifying";
-            leadState.statusClass = "qualifying";
-            leadState.score = "78 / 100";
-            leadState.scoreSub = "Cosmetic whitening inquiry";
-            leadState.service = "Professional Teeth Whitening";
-            leadState.estValue = "$650 – $1,200 (Upsell potential)";
-            leadState.timeline = "Exploring";
-            leadState.summary = "After-hours visitor inquiring about professional teeth whitening. Shared in-office spa whitening overview and offered consult slots.";
-            renderCRM(["fieldService", "fieldValue", "fieldSummary"]);
-            offerSlots(
-              "Our in-office <strong>Teeth Whitening</strong> lifts deep stains in a single relaxing spa visit (typically <strong>$550–$950</strong> depending on the whitening tier, with sensitivity protection included).<br><br>Would you like to reserve an upcoming appointment window?"
-            );
-          } else if (lower.includes("book") || lower.includes("tomorrow") || lower.includes("thursday") || lower.includes("friday") || lower.includes("slot") || lower.includes("consult")) {
-            offerSlots("I'd be happy to lock in a consultation with Dr. Mark Sweeney's team. Here are our next three openings:");
+          } else if (lower.includes("cerec") || lower.includes("crown") || lower.includes("3d") || lower.includes("scan") || lower.includes("chip") || lower.includes("askari") || lower.includes("trudenta")) {
+            applyScenario("cerec", false);
+          } else if (lower.includes("book") || lower.includes("monday") || lower.includes("tuesday") || lower.includes("thursday") || lower.includes("slot") || lower.includes("consult")) {
+            offerMonThuSlots("I&rsquo;d be glad to hold one of our open <strong>Mon&ndash;Thu</strong> consultation slots (Mon&ndash;Wed 8 AM&ndash;5 PM, Thu 7 AM&ndash;2 PM):");
           } else {
             leadState.status = "Qualifying";
             leadState.statusClass = "qualifying";
-            leadState.score = "76 / 100";
-            leadState.scoreSub = "Custom cosmetic inquiry captured";
-            leadState.service = leadState.service === "Not yet identified" ? "General Cosmetic Consultation" : leadState.service;
+            leadState.score = "78 / 100";
+            leadState.scoreSub = "Weekend inquiry captured & routed";
+            leadState.doctor = leadState.doctor.includes("Auto-routing") ? "Dr. Mark Sweeney, DDS (Triage Default)" : leadState.doctor;
+            leadState.service = leadState.service === "Not yet identified" ? "Cosmetic / Comprehensive Consultation" : leadState.service;
             leadState.estValue = leadState.estValue === "Pending triage" ? "$3,500+ (Est. cosmetic avg)" : leadState.estValue;
-            leadState.summary = `Custom after-hours inquiry captured: "${text.slice(0, 90)}". Concierge guiding patient toward consultation booking.`;
-            renderCRM(["fieldService", "fieldValue", "fieldSummary"]);
-            offerSlots(
-              "Thanks for sharing that! Dr. Mark Sweeney’s team specializes in <strong>DURAthin veneers, smile makeovers, Invisalign, sedation dentistry, and whitening</strong>—and we can tailor a transparent treatment plan at a quick consultation.<br><br>Would you like to reserve one of these upcoming times?"
+            leadState.summary = `Weekend inquiry captured: "${text.slice(0, 90)}". Ready to book Mon–Thu slot.`;
+            renderCRM(["fieldDoctor", "fieldService", "fieldValue", "fieldSummary"]);
+            offerMonThuSlots(
+              "Thanks for reaching out! Our team—<strong>Dr. Mark Sweeney</strong> (DURAthin&reg; veneers &amp; sedation), <strong>Dr. Krista Froehlich</strong> (Invisalign, veneers &amp; implants), and <strong>Dr. Ela Askari</strong> (CEREC crowns &amp; 3D scanning)—would love to help, complete with complimentary spa massages and warm blankets.<br><br>Would you like to hold one of these <strong>Mon&ndash;Thu</strong> slots?"
             );
           }
         });
@@ -1476,14 +1577,16 @@
         const payload = JSON.stringify(
           {
             practice: leadState.practice,
+            phone: "(512) 452-9296",
             status: leadState.status,
             lead_score: leadState.score,
-            channel: leadState.channel,
-            service_interest: leadState.service,
+            assigned_doctor: leadState.doctor,
+            treatment_interest: leadState.service,
+            comfort_preference_spa_sedation: leadState.comfort,
+            preferred_slot_mon_thu: leadState.slot,
             estimated_case_value: leadState.estValue,
+            captured_during: leadState.channel,
             timeline: leadState.timeline,
-            comfort_flag: leadState.comfort,
-            booked_slot: leadState.slot,
             handoff_summary: leadState.summary
           },
           null,

@@ -1,14 +1,14 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>L'Atelier Aesthetics (101 Harley Street) — 24/7 AI Skin Concierge Preview</title>
+  <title>L'Atelier Aesthetics · 101 Harley Street, London — 24/7 AI Skin &amp; Practitioner Triage Concierge</title>
   <style>
     :root {
       --bg: #FAF7F2;
       --surface: #FFFFFF;
-      --surface-soft: #F3ECE2;
+      --surface-soft: #F4EDE3;
       --surface-tint: #EFE6D8;
       --ink: #1C1917;
       --ink-muted: #5C554E;
@@ -16,8 +16,8 @@
       --gold: #A88652;
       --gold-dark: #8B6C3D;
       --gold-soft: rgba(168, 134, 82, 0.14);
-      --sage: #3D6354;
-      --sage-soft: rgba(61, 99, 84, 0.12);
+      --sage: #355E4F;
+      --sage-soft: rgba(53, 94, 79, 0.11);
       --border: rgba(28, 25, 23, 0.10);
       --border-strong: rgba(28, 25, 23, 0.18);
       --shadow-sm: 0 2px 10px rgba(28, 25, 23, 0.04);
@@ -37,7 +37,7 @@
       -webkit-font-smoothing: antialiased;
     }
 
-    /* Subtle top prototype banner */
+    /* Top prototype banner */
     .proto-banner {
       background: var(--ink);
       color: #EFE9DF;
@@ -78,7 +78,7 @@
     .wrap {
       max-width: 1180px;
       margin: 0 auto;
-      padding: 36px 24px 72px;
+      padding: 34px 22px 72px;
     }
 
     /* Editorial Header */
@@ -95,7 +95,7 @@
     .brand-eyebrow {
       font-size: 11px;
       text-transform: uppercase;
-      letter-spacing: 0.22em;
+      letter-spacing: 0.20em;
       color: var(--gold-dark);
       font-weight: 600;
       margin-bottom: 8px;
@@ -110,20 +110,32 @@
     }
     .brand-sub {
       color: var(--ink-muted);
-      font-size: 15px;
+      font-size: 14.5px;
       margin-top: 8px;
-      max-width: 620px;
+      max-width: 650px;
     }
     .clinic-meta {
       text-align: right;
-      font-size: 13px;
+      font-size: 12.5px;
       color: var(--ink-muted);
+      line-height: 1.6;
     }
     .clinic-meta strong {
       display: block;
       color: var(--ink);
       font-weight: 600;
       font-size: 13.5px;
+      margin-bottom: 2px;
+    }
+    .hours-chip {
+      display: inline-block;
+      margin-top: 6px;
+      font-size: 11px;
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      color: var(--ink-muted);
+      padding: 4px 10px;
+      border-radius: 999px;
     }
     .service-pills {
       display: flex;
@@ -139,6 +151,18 @@
       padding: 5px 11px;
       border-radius: 999px;
       letter-spacing: 0.01em;
+    }
+    .service-pill.doctor {
+      background: rgba(168, 134, 82, 0.12);
+      border-color: rgba(168, 134, 82, 0.35);
+      color: #6B5027;
+      font-weight: 500;
+    }
+    .service-pill.aesthetician {
+      background: var(--sage-soft);
+      border-color: rgba(53, 94, 79, 0.28);
+      color: var(--sage);
+      font-weight: 500;
     }
 
     /* Section Header */
@@ -172,12 +196,12 @@
     /* Module 1 Grid: Concierge + Triage Card */
     .concierge-grid {
       display: grid;
-      grid-template-columns: minmax(0, 1.35fr) minmax(300px, 0.9fr);
+      grid-template-columns: minmax(0, 1.32fr) minmax(320px, 0.92fr);
       gap: 22px;
       align-items: start;
       margin-bottom: 52px;
     }
-    @media (max-width: 920px) {
+    @media (max-width: 940px) {
       .concierge-grid { grid-template-columns: 1fr; }
       .clinic-meta { text-align: left; }
     }
@@ -216,6 +240,7 @@
       display: grid;
       place-items: center;
       border: 1px solid var(--gold);
+      flex-shrink: 0;
     }
     .concierge-name {
       font-weight: 600;
@@ -246,6 +271,7 @@
       border-radius: 999px;
       cursor: pointer;
       transition: all 0.18s;
+      white-space: nowrap;
     }
     .btn-ghost:hover {
       border-color: var(--ink);
@@ -291,7 +317,7 @@
 
     /* Chat Messages */
     .chat-feed {
-      height: 410px;
+      height: 430px;
       overflow-y: auto;
       padding: 20px;
       display: flex;
@@ -300,11 +326,11 @@
       background: #FFFFFF;
     }
     .msg {
-      max-width: 86%;
+      max-width: 88%;
       padding: 12px 15px;
       border-radius: 14px;
       font-size: 14px;
-      line-height: 1.5;
+      line-height: 1.52;
       animation: fadeUp 0.22s ease;
     }
     @keyframes fadeUp {
@@ -323,11 +349,6 @@
       background: var(--ink);
       color: #FAF7F2;
       border-bottom-right-radius: 4px;
-    }
-    .msg-meta {
-      font-size: 11px;
-      opacity: 0.65;
-      margin-top: 6px;
     }
     .quick-replies {
       display: flex;
@@ -388,6 +409,7 @@
       background: var(--surface);
       color: var(--ink);
       outline: none;
+      min-width: 0;
     }
     .chat-input-bar input:focus {
       border-color: var(--gold);
@@ -403,10 +425,11 @@
       font-weight: 500;
       cursor: pointer;
       transition: background 0.18s;
+      flex-shrink: 0;
     }
     .btn-send:hover { background: var(--gold-dark); }
 
-    /* Coordinator Triage Card */
+    /* Medical Secretary Triage Card (for Sarah Libberton) */
     .triage-head {
       padding: 16px 20px;
       background: var(--ink);
@@ -418,15 +441,17 @@
     }
     .triage-head-title {
       font-family: var(--serif);
-      font-size: 19px;
+      font-size: 18.5px;
       font-weight: 400;
+      line-height: 1.2;
     }
     .triage-sub {
       font-size: 11.5px;
       color: #C7BEB3;
+      margin-top: 2px;
     }
     .status-badge {
-      font-size: 11px;
+      font-size: 10.5px;
       font-weight: 600;
       letter-spacing: 0.06em;
       text-transform: uppercase;
@@ -438,23 +463,63 @@
       white-space: nowrap;
     }
     .status-badge.booked {
-      background: rgba(61, 99, 84, 0.35);
+      background: rgba(53, 94, 79, 0.42);
       color: #B4E2CE;
       border-color: rgba(180, 226, 206, 0.45);
     }
     .triage-body {
-      padding: 18px 20px 20px;
+      padding: 16px 20px 20px;
       display: flex;
       flex-direction: column;
-      gap: 14px;
+      gap: 12px;
     }
+
+    /* Highlighted Practitioner Routing Box */
+    .route-box {
+      border-radius: 11px;
+      padding: 12px 14px;
+      border: 1px solid var(--border);
+      background: var(--surface-soft);
+      transition: all 0.2s ease;
+    }
+    .route-box.doctor-track {
+      background: linear-gradient(135deg, rgba(168, 134, 82, 0.14) 0%, rgba(28, 25, 23, 0.04) 100%);
+      border-color: rgba(168, 134, 82, 0.45);
+    }
+    .route-box.aesthetician-track {
+      background: linear-gradient(135deg, rgba(53, 94, 79, 0.12) 0%, rgba(53, 94, 79, 0.03) 100%);
+      border-color: rgba(53, 94, 79, 0.38);
+    }
+    .route-kicker {
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      font-weight: 700;
+      color: var(--ink-soft);
+      margin-bottom: 3px;
+    }
+    .route-box.doctor-track .route-kicker { color: var(--gold-dark); }
+    .route-box.aesthetician-track .route-kicker { color: var(--sage); }
+    .route-name {
+      font-family: var(--serif);
+      font-size: 17px;
+      color: var(--ink);
+      font-weight: 600;
+      line-height: 1.25;
+    }
+    .route-role {
+      font-size: 12px;
+      color: var(--ink-muted);
+      margin-top: 2px;
+    }
+
     .triage-row {
       display: flex;
       justify-content: space-between;
       gap: 12px;
-      padding-bottom: 10px;
+      padding-bottom: 9px;
       border-bottom: 1px solid var(--border);
-      font-size: 13px;
+      font-size: 12.8px;
     }
     .triage-label {
       color: var(--ink-soft);
@@ -477,7 +542,7 @@
     .triage-note-box strong {
       display: block;
       color: var(--ink);
-      font-size: 11px;
+      font-size: 10.5px;
       text-transform: uppercase;
       letter-spacing: 0.12em;
       margin-bottom: 5px;
@@ -489,21 +554,24 @@
     }
     .btn-gold {
       flex: 1;
-      background: var(--gold);
+      background: var(--gold-dark);
       color: #FFFFFF;
       border: none;
       border-radius: 10px;
-      padding: 10px 14px;
+      padding: 11px 14px;
       font-size: 13px;
-      font-weight: 500;
+      font-weight: 600;
       cursor: pointer;
       transition: background 0.18s;
     }
-    .btn-gold:hover { background: var(--gold-dark); }
+    .btn-gold:hover { background: var(--ink); }
 
     /* Module 2: ROI Calculator */
     .roi-card {
       padding: 28px;
+    }
+    @media (max-width: 600px) {
+      .roi-card { padding: 20px; }
     }
     .roi-grid {
       display: grid;
@@ -522,6 +590,7 @@
       display: flex;
       justify-content: space-between;
       align-items: baseline;
+      gap: 10px;
       margin-bottom: 8px;
       font-size: 13.5px;
     }
@@ -531,9 +600,10 @@
     }
     .slider-val {
       font-family: var(--serif);
-      font-size: 20px;
+      font-size: 19px;
       color: var(--gold-dark);
       font-weight: 600;
+      white-space: nowrap;
     }
     input[type="range"] {
       width: 100%;
@@ -563,13 +633,19 @@
     }
     .roi-big {
       font-family: var(--serif);
-      font-size: clamp(36px, 4.5vw, 48px);
+      font-size: clamp(32px, 4vw, 44px);
       font-weight: 400;
-      line-height: 1.08;
+      line-height: 1.1;
       color: #FFFFFF;
     }
+    .roi-big-usd {
+      font-size: 15px;
+      color: #E2C593;
+      font-weight: 500;
+      margin-top: 4px;
+    }
     .roi-big-sub {
-      font-size: 13px;
+      font-size: 12.5px;
       color: #C7BEB3;
       margin-top: 6px;
       margin-bottom: 20px;
@@ -587,16 +663,21 @@
       padding: 12px 14px;
     }
     .roi-mini-label {
-      font-size: 11px;
+      font-size: 10.5px;
       color: #C7BEB3;
       text-transform: uppercase;
       letter-spacing: 0.08em;
     }
     .roi-mini-val {
       font-family: var(--serif);
-      font-size: 22px;
+      font-size: 20px;
       color: #F4E6CE;
       margin-top: 2px;
+    }
+    .roi-mini-sub {
+      font-size: 11px;
+      color: #B4AAA0;
+      margin-top: 1px;
     }
 
     .bar-wrap {
@@ -611,6 +692,7 @@
       font-size: 12px;
       color: #D8CFC4;
       margin-bottom: 5px;
+      gap: 8px;
     }
     .bar-track {
       height: 8px;
@@ -657,7 +739,7 @@
   <div class="proto-banner">
     <div class="proto-banner-left">
       <span class="live-dot"></span>
-      <span>Interactive Prototype Prepared for <strong>L'Atelier Aesthetics (Harley Street)</strong> — 24/7 AI Skin Concierge Preview</span>
+      <span>Bespoke Prototype for <strong>L'Atelier Aesthetics · 101 Harley Street, London W1G 6AH · 020 7637 3208</strong></span>
     </div>
     <a href="./audit.html">View 1-Page Executive ROI Audit →</a>
   </div>
@@ -665,33 +747,33 @@
   <main class="wrap">
     <header class="clinic-header">
       <div>
-        <div class="brand-eyebrow">101 Harley Street · Marylebone, London</div>
+        <div class="brand-eyebrow">L'Atelier Aesthetics · 101 Harley Street, London W1G 6AH · 020 7637 3208</div>
         <h1 class="brand-title">L'Atelier Aesthetics</h1>
         <p class="brand-sub">
-          A bespoke 24/7 AI Skin &amp; Treatment Concierge designed to unify web, email, and Instagram DM enquiries, guide undecided first-time patients to the right consultation, and deliver instant pre-consultation briefs to clinic coordinators.
+          A 24/7 AI Skin &amp; Practitioner Triage Concierge built to unify Phone, WhatsApp, Email (<code>info@latelieraesthetics.co.uk</code>), and Portal enquiries — automatically routing medical cases to <strong>Dr. Duncan Brennand</strong> and VISIA / skin plans to <strong>Emma Appleby, Bronte Bell &amp; Kate Varga</strong>, with instant handoff briefs for <strong>Sarah Libberton</strong>.
         </p>
         <div class="service-pills">
-          <span class="service-pill">Dermal Fillers &amp; Anti-Wrinkle Injectables</span>
-          <span class="service-pill">Medical-Grade Laser &amp; Skin Resurfacing</span>
-          <span class="service-pill">Bespoke Skin Consultations</span>
-          <span class="service-pill">Profhilo &amp; Biostimulators</span>
-          <span class="service-pill">HydraFacial &amp; Medical Facials</span>
+          <span class="service-pill doctor">Dr. Duncan Brennand · Injectables, Sculptra, Julaine &amp; Thread Lifts</span>
+          <span class="service-pill doctor">Dr. Duncan Brennand · Sofwave &amp; Morpheus8</span>
+          <span class="service-pill aesthetician">Emma Appleby, Bronte Bell &amp; Kate Varga · VISIA Facial Skin Analysis</span>
+          <span class="service-pill aesthetician">Medical Facials, Microneedling &amp; Peels</span>
         </div>
       </div>
       <div class="clinic-meta">
-        <strong>Unified Patient Intake Preview</strong>
-        <span>info@latelieraesthetics.co.uk</span><br />
-        <span>Web · Instagram DM · Booking Sync</span>
+        <strong>101 Harley St, London, W1G 6AH</strong>
+        <span>020 7637 3208 · info@latelieraesthetics.co.uk</span><br />
+        <span>WhatsApp · Email · Web Portal Unified</span><br />
+        <span class="hours-chip">Mon/Wed/Fri 9–5 · Tue/Thu 9–7 · Sat 10–3 · Closed Sun</span>
       </div>
     </header>
 
     <!-- MODULE 1 -->
     <div class="section-head">
       <div>
-        <div class="section-kicker">Module 01 · Interactive Patient Triage</div>
+        <div class="section-kicker">Module 01 · Automatic Practitioner Triage &amp; After-Hours Capture</div>
         <h2 class="section-title">24/7 AI Skin &amp; Treatment Concierge</h2>
       </div>
-      <div class="section-note">Select a Harley Street patient scenario or type any enquiry below</div>
+      <div class="section-note">Select a real Harley Street enquiry or type your own question below</div>
     </div>
 
     <section class="concierge-grid">
@@ -701,19 +783,19 @@
           <div class="concierge-id">
             <div class="avatar">L</div>
             <div>
-              <div class="concierge-name">L'Atelier Skin Concierge</div>
-              <div class="concierge-status">Online 24/7 · Clinical Tone Verified</div>
+              <div class="concierge-name">L'Atelier Harley Street Concierge</div>
+              <div class="concierge-status">Online 24/7 · Covers Evenings &amp; Sundays</div>
             </div>
           </div>
           <button class="btn-ghost" id="resetBtn" type="button">Reset Conversation</button>
         </div>
 
         <div class="scenarios-bar">
-          <div class="scenarios-label">Try a realistic patient scenario</div>
+          <div class="scenarios-label">Test a realistic L'Atelier Aesthetics enquiry</div>
           <div class="scenario-list">
-            <button class="scenario-btn" data-scenario="profhilo" type="button">First-Time Profhilo vs Fillers Advice</button>
-            <button class="scenario-btn" data-scenario="laser" type="button">Evening Inquiry for Laser Skin Resurfacing</button>
-            <button class="scenario-btn" data-scenario="event" type="button">Downtime &amp; Pricing Before an Event</button>
+            <button class="scenario-btn" data-scenario="biostim" type="button">Profhilo vs. Sculptra / Julaine for natural lift</button>
+            <button class="scenario-btn" data-scenario="sofwave" type="button">Sofwave / Morpheus8 downtime before an event</button>
+            <button class="scenario-btn" data-scenario="visia" type="button">First-time VISIA Facial Skin Analysis on Sunday evening</button>
           </div>
         </div>
 
@@ -723,27 +805,33 @@
           <input
             type="text"
             id="chatInput"
-            placeholder="Ask about Profhilo, laser pigmentation, downtime, pricing, or booking..."
+            placeholder="Ask about Sculptra, Julaine, Sofwave, Morpheus8, Thread Lifts, VISIA, or Sunday bookings..."
             autocomplete="off"
           />
           <button class="btn-send" type="submit">Send</button>
         </form>
       </div>
 
-      <!-- Live Coordinator Triage Card -->
-      <aside class="card" aria-label="Coordinator Triage Card">
+      <!-- Live Medical Secretary Triage Card (for Sarah Libberton) -->
+      <aside class="card" aria-label="Medical Secretary Triage Card for Sarah Libberton">
         <div class="triage-head">
           <div>
-            <div class="triage-head-title">Coordinator Triage Card</div>
-            <div class="triage-sub">Auto-pushed to clinic inbox / CRM before consult</div>
+            <div class="triage-head-title">Medical Secretary Triage Card</div>
+            <div class="triage-sub">Prepared for Sarah Libberton · WhatsApp / CRM Ready</div>
           </div>
           <span class="status-badge" id="triageStatus">Awaiting Enquiry</span>
         </div>
 
         <div class="triage-body">
+          <div class="route-box" id="routeBox">
+            <div class="route-kicker" id="tRouteKicker">Automatic Practitioner Routing</div>
+            <div class="route-name" id="tPractitioner">Pending Triage</div>
+            <div class="route-role" id="tPractitionerRole">Routes to Dr. Duncan Brennand or Aestheticians (Emma / Bronte / Kate)</div>
+          </div>
+
           <div class="triage-row">
             <span class="triage-label">Source Channel</span>
-            <span class="triage-val" id="tChannel">Website / IG DM Unified</span>
+            <span class="triage-val" id="tChannel">WhatsApp / Email / Portal</span>
           </div>
           <div class="triage-row">
             <span class="triage-label">Primary Skin Concern</span>
@@ -766,19 +854,19 @@
             <span class="triage-val" id="tValue">—</span>
           </div>
           <div class="triage-row">
-            <span class="triage-label">Reserved Slot</span>
+            <span class="triage-label">Provisional Slot Hold</span>
             <span class="triage-val" id="tSlot">Not booked yet</span>
           </div>
 
           <div class="triage-note-box">
-            <strong>Coordinator Pre-Consultation Summary</strong>
+            <strong>Handoff Brief for Sarah Libberton (Medical Secretary)</strong>
             <div id="tSummary">
-              Start a scenario or send a patient message on the left to watch the AI qualify skin goals, advise on downtime, recommend the right consultation, and populate this brief in real time.
+              Select a scenario or type a patient message on the left to watch the AI route between Dr. Duncan Brennand and the aesthetician team (Emma Appleby, Bronte Bell, Kate Varga) and populate Sarah's WhatsApp/CRM handoff card live.
             </div>
           </div>
 
           <div class="triage-actions">
-            <button class="btn-gold" id="copyTriageBtn" type="button">Copy Triage Brief for CRM</button>
+            <button class="btn-gold" id="copyTriageBtn" type="button">Copy Brief for Sarah (WhatsApp / CRM)</button>
           </div>
         </div>
       </aside>
@@ -787,10 +875,10 @@
     <!-- MODULE 2 -->
     <div class="section-head">
       <div>
-        <div class="section-kicker">Module 02 · Conservative Clinic Economics</div>
+        <div class="section-kicker">Module 02 · Conservative Harley Street Economics</div>
         <h2 class="section-title">Missed-Lead Revenue Recovery Calculator</h2>
       </div>
-      <div class="section-note">Adjust sliders to model L'Atelier Aesthetics' monthly &amp; annual recovery vs. $2,000/mo retainer</div>
+      <div class="section-note">Dual £ GBP &amp; $ USD view · Model after-hours &amp; Sunday recovery vs. £1,560 ($2,000)/mo retainer</div>
     </div>
 
     <section class="card roi-card">
@@ -798,29 +886,29 @@
         <div>
           <div class="slider-group">
             <div class="slider-top">
-              <label for="sInquiries">Monthly New Enquiries (Web + Email + IG DMs)</label>
+              <label for="sInquiries">Monthly New Enquiries (Phone, WhatsApp, Email &amp; Portal)</label>
               <span class="slider-val" id="vInquiries">60</span>
             </div>
             <input type="range" id="sInquiries" min="20" max="200" step="5" value="60" />
-            <div class="slider-hint">Combined inbound enquiries across info@latelieraesthetics.co.uk, Instagram DMs, and booking portal</div>
+            <div class="slider-hint">Combined inbound volume across 020 7637 3208, WhatsApp, info@latelieraesthetics.co.uk, and portal</div>
           </div>
 
           <div class="slider-group">
             <div class="slider-top">
-              <label for="sDropoff">After-Hours / Slow-Reply Drop-Off Rate</label>
+              <label for="sDropoff">After-Hours / Sunday Drop-Off Rate</label>
               <span class="slider-val" id="vDropoff">25%</span>
             </div>
             <input type="range" id="sDropoff" min="10" max="50" step="1" value="25" />
-            <div class="slider-hint">Evening &amp; weekend enquiries or undecided first-time patients who enquire elsewhere before a reply</div>
+            <div class="slider-hint">Enquiries arriving after 5pm (Mon/Wed/Fri), after 3pm Sat, or on Sunday who book elsewhere before Monday</div>
           </div>
 
           <div class="slider-group">
             <div class="slider-top">
-              <label for="sValue">Average Treatment Plan Value (USD)</label>
-              <span class="slider-val" id="vValue">$2,000</span>
+              <label for="sValue">Average Treatment Plan Value (£ GBP / $ USD)</label>
+              <span class="slider-val" id="vValue">£1,560 ($2,000)</span>
             </div>
-            <input type="range" id="sValue" min="800" max="4500" step="100" value="2000" />
-            <div class="slider-hint">Multi-session Profhilo, laser resurfacing, or bespoke injectable plans (~£1,570 at $2,000)</div>
+            <input type="range" id="sValue" min="600" max="3500" step="60" value="1560" />
+            <div class="slider-hint">Sofwave, Morpheus8, Sculptra/Julaine courses, or VISIA-led multi-session skin programmes</div>
           </div>
 
           <div class="slider-group">
@@ -829,31 +917,36 @@
               <span class="slider-val" id="vCapture">20%</span>
             </div>
             <input type="range" id="sCapture" min="10" max="40" step="2" value="20" />
-            <div class="slider-hint">Percentage of previously lost enquiries converted into completed treatment plans via 24/7 triage</div>
+            <div class="slider-hint">Share of stalled evening/Sunday enquiries converted into completed plans via instant triage &amp; slot holds</div>
           </div>
         </div>
 
         <div class="roi-output">
           <div class="roi-output-kicker">Conservative Recovered Revenue</div>
-          <div class="roi-big" id="outMonthly">$6,000 / mo</div>
-          <div class="roi-big-sub" id="outAnnual">$72,000 projected annual recovery · 3.0x return on $2,000/mo retainer</div>
+          <div class="roi-big" id="outMonthly">£4,680 / mo</div>
+          <div class="roi-big-usd" id="outMonthlyUsd">≈ $6,000 USD / mo</div>
+          <div class="roi-big-sub" id="outAnnual">£56,160 ($72,000) projected annual recovery · 3.0x return on retainer</div>
 
           <div class="roi-metrics">
             <div class="roi-mini">
               <div class="roi-mini-label">Missed Enquiries / Mo</div>
               <div class="roi-mini-val" id="outMissed">15</div>
+              <div class="roi-mini-sub">After-hours &amp; Sundays</div>
             </div>
             <div class="roi-mini">
-              <div class="roi-mini-label">Recovered Patients / Mo</div>
+              <div class="roi-mini-label">Recovered Plans / Mo</div>
               <div class="roi-mini-val" id="outPatients">3.0</div>
+              <div class="roi-mini-sub">Booked &amp; triaged</div>
             </div>
             <div class="roi-mini">
               <div class="roi-mini-label">Net Monthly Gain</div>
-              <div class="roi-mini-val" id="outNet">+$4,000</div>
+              <div class="roi-mini-val" id="outNet">+£3,120</div>
+              <div class="roi-mini-sub" id="outNetUsd">+$4,000 USD net</div>
             </div>
             <div class="roi-mini">
               <div class="roi-mini-label">Managed Retainer</div>
-              <div class="roi-mini-val">$2,000/mo</div>
+              <div class="roi-mini-val">£1,560/mo</div>
+              <div class="roi-mini-sub">$2,000 USD/mo</div>
             </div>
           </div>
 
@@ -861,14 +954,14 @@
             <div class="bar-row">
               <div class="bar-row-label">
                 <span>Monthly Recovered Revenue</span>
-                <strong id="barRecLabel">$6,000</strong>
+                <strong id="barRecLabel">£4,680 ($6,000)</strong>
               </div>
               <div class="bar-track"><div class="bar-fill-gold" id="barRec" style="width: 100%;"></div></div>
             </div>
             <div class="bar-row" style="margin-bottom: 0;">
               <div class="bar-row-label">
                 <span>AI Concierge Retainer</span>
-                <strong>$2,000</strong>
+                <strong>£1,560 ($2,000)</strong>
               </div>
               <div class="bar-track"><div class="bar-fill-muted" id="barCost" style="width: 33%;"></div></div>
             </div>
@@ -878,8 +971,8 @@
     </section>
 
     <footer class="footer">
-      <span>Prepared exclusively for L'Atelier Aesthetics · 101 Harley Street, Marylebone, London</span>
-      <a href="./audit.html">Open 1-Page Executive ROI Audit &amp; 14-Day Roadmap →</a>
+      <span>Prepared for Dr. Duncan Brennand &amp; Sarah Libberton · L'Atelier Aesthetics · 101 Harley St, London, W1G 6AH · 020 7637 3208</span>
+      <a href="./audit.html">Open 1-Page Executive ROI Audit &amp; Routing Architecture →</a>
     </footer>
   </main>
 
@@ -894,6 +987,10 @@
 
       const el = {
         status: document.getElementById("triageStatus"),
+        routeBox: document.getElementById("routeBox"),
+        routeKicker: document.getElementById("tRouteKicker"),
+        practitioner: document.getElementById("tPractitioner"),
+        practitionerRole: document.getElementById("tPractitionerRole"),
         channel: document.getElementById("tChannel"),
         concern: document.getElementById("tConcern"),
         track: document.getElementById("tTrack"),
@@ -907,73 +1004,83 @@
       let triageState = {};
 
       const SCENARIOS = {
-        profhilo: {
-          channel: "Instagram DM → Unified Concierge",
-          userText: "Hi! It's my first time visiting a Harley Street clinic. My skin looks a bit tired and dehydrated around my cheeks — I'm not sure whether I need Profhilo or dermal fillers?",
+        biostim: {
+          channel: "WhatsApp · 18:45 (After-Hours)",
+          userText: "Hi, I'm looking for a subtle, natural lift around my lower face and cheeks without looking 'filled'. Should I be looking at Profhilo, Sculptra, or Julaine?",
           aiReply:
-            "Welcome to L'Atelier Aesthetics. That is one of the most common questions our first-time patients ask.<br><br>" +
-            "In brief: <strong>Profhilo &amp; Biostimulators</strong> deeply hydrate and tighten skin quality without adding volume (2 sessions, 4 weeks apart), whereas <strong>Dermal Fillers</strong> gently restore structural volume or contour.<br><br>" +
-            "To guide you to the right consultation, are you hoping for a subtle overall glow/firmness, or do you feel you've lost structure in the mid-face?",
+            "Good evening — welcome to <strong>L'Atelier Aesthetics</strong> at 101 Harley Street. That is an excellent question, and it falls squarely under our doctor-led regenerative protocols with <strong>Dr. Duncan Brennand (FRCR, MBBS, BSc Hons)</strong>.<br><br>" +
+            "In brief: <strong>Profhilo</strong> intensely hydrates and improves superficial skin bounce, whereas <strong>Sculptra</strong> and <strong>Julaine</strong> are collagen biostimulators designed to rebuild deeper structural support for a gradual, completely natural lift over 6–12 weeks.<br><br>" +
+            "Are you aiming mainly for firmer skin quality, or gentle structural lifting along the jawline and cheeks? I can hold a medical consultation slot with Dr. Brennand right now.",
           quickReplies: [
-            "Mostly glow & firmness — natural look",
-            "A bit of volume loss around cheeks",
-            "Book Bespoke Skin Consultation"
+            "Gradual natural lift (Sculptra / Julaine)",
+            "Tue 18:00 · Dr. Duncan Brennand",
+            "Thu 18:15 · Dr. Duncan Brennand"
           ],
           triage: {
-            status: "Qualifying",
-            concern: "Skin laxity, dullness & dehydration (first-time patient)",
-            track: "Profhilo & Biostimulators vs. Dermal Fillers",
-            consult: "Bespoke Skin & Injectable Consultation (45 min)",
-            downtime: "Minimal (24–48 hrs mild bumps/redness)",
-            value: "£950 – £1,800 (~$1,200 – $2,300)",
+            status: "Routed · Doctor Track",
+            routeType: "doctor",
+            practitioner: "Dr. Duncan Brennand",
+            practitionerRole: "Aesthetic Physician (FRCR, MBBS, BSc Hons) · Medical Biostimulators",
+            concern: "Lower-face / cheek laxity — seeking natural, undetectable lift",
+            track: "Sculptra / Julaine Biostimulator vs. Profhilo",
+            consult: "Doctor-Led Injectable & Biostimulator Consultation",
+            downtime: "Minimal (24–48 hrs mild swelling/tenderness)",
+            value: "£1,200 – £2,400 (~$1,540 – $3,070)",
             slot: "Pending selection",
-            summary: "First-time Harley Street enquiry via IG DM. Undecided between Profhilo and dermal fillers for tired cheek skin. Educated on hydration vs. structural volume; awaiting preference to lock consultation."
+            summary: "After-hours WhatsApp enquiry (18:45). Comparing Profhilo vs. Sculptra/Julaine for natural structural lift. Routed to Dr. Duncan Brennand (not aesthetician list). Ready for Sarah Libberton to confirm consultation."
           }
         },
-        laser: {
-          channel: "Website Chat (21:14 After-Hours)",
-          userText: "Hello, I'm enquiring in the evening about Medical-Grade Laser & Skin Resurfacing for sun pigmentation and uneven texture. How many sessions does it usually take and can I book next week?",
+        sofwave: {
+          channel: "Email (info@) → Unified Concierge",
+          userText: "I have a major gala in 3 weeks and want tighter skin along my jawline and neck. I'm torn between Sofwave and Morpheus8 — which has less downtime before an event?",
           aiReply:
-            "Good evening — thank you for reaching out to L'Atelier Aesthetics at 101 Harley Street.<br><br>" +
-            "For sun pigmentation and texture, our practitioners typically recommend a tailored course of <strong>2 to 3 Medical-Grade Laser Resurfacing sessions</strong> spaced 4 weeks apart, starting with a diagnostic <strong>Bespoke Skin Consultation</strong> and patch test.<br><br>" +
-            "Have you had recent sun exposure or used prescription retinoids in the last two weeks? I can also hold an evening or Saturday consultation slot for you right now.",
+            "How exciting — with three weeks before your gala, choosing the right energy-based device is key, and <strong>Dr. Duncan Brennand</strong> assesses both <strong>Sofwave</strong> and <strong>Morpheus8</strong> in clinic.<br><br>" +
+            "• <strong>Sofwave</strong> (ultrasound lifting) delivers virtually <strong>zero social downtime</strong> — you can return to dinner the same evening, with lifting building over the following weeks.<br>" +
+            "• <strong>Morpheus8</strong> (RF microneedling) excels for deeper tightening and texture, though it typically involves <strong>2–4 days of mild redness</strong> and pinpoint marks.<br><br>" +
+            "Both are safely within a 3-week window, with Sofwave being the lowest-downtime choice. Would you like to reserve an assessment with Dr. Brennand this week?",
           quickReplies: [
-            "No recent sun/retinoids — show slots",
-            "Thu 18:15 · Harley Street",
-            "Sat 10:00 · Harley Street"
+            "Prefer Sofwave (zero downtime)",
+            "Thu 18:15 · Dr. Duncan Brennand",
+            "Fri 14:30 · Dr. Duncan Brennand"
           ],
           triage: {
-            status: "Qualified · High Intent",
-            concern: "Sun pigmentation & uneven skin texture",
-            track: "Medical-Grade Laser & Skin Resurfacing (2–3 sessions)",
-            consult: "Laser Skin Assessment + Patch Test",
-            downtime: "3–5 days mild redness / flaking",
-            value: "£1,400 – £2,400 (~$1,800 – $3,000)",
+            status: "Routed · Time-Sensitive",
+            routeType: "doctor",
+            practitioner: "Dr. Duncan Brennand",
+            practitionerRole: "Aesthetic Physician (FRCR, MBBS, BSc Hons) · Sofwave / Morpheus8",
+            concern: "Jawline & neck tightening ahead of gala in 3 weeks",
+            track: "Sofwave (Zero Downtime) vs. Morpheus8 Assessment",
+            consult: "Doctor-Led Energy Device Consultation",
+            downtime: "Strict low downtime — Event in 21 days",
+            value: "£1,800 – £3,200 (~$2,300 – $4,100)",
             slot: "Pending selection",
-            summary: "After-hours (21:14) high-intent enquiry for medical-grade laser resurfacing for pigmentation. Advised on 2–3 session plan & patch test. Ready for immediate consultation reservation."
+            summary: "Time-sensitive pre-gala enquiry (3 weeks out) comparing Sofwave vs. Morpheus8 downtime. Educated on Sofwave zero social downtime vs. Morpheus8 2–4 day recovery. Routed to Dr. Duncan Brennand; priority slot offered."
           }
         },
-        event: {
-          channel: "Email / Web Concierge",
-          userText: "I have a wedding in 3 weeks and want to look refreshed without obvious downtime. What treatments do you recommend and what's the ballpark cost?",
+        visia: {
+          channel: "WhatsApp · Sunday 19:40 (Clinic Closed)",
+          userText: "Hi! I know you're closed on Sundays, but I've never been to a Harley Street clinic before and want a proper skin scan for redness and uneven texture before deciding on facials or peels.",
           aiReply:
-            "How lovely — three weeks is an ideal window for a refreshed, camera-ready result with zero stress.<br><br>" +
-            "With 21 days to go, we typically pair a <strong>HydraFacial &amp; Medical Facial</strong> (instant radiance, zero downtime) with either gentle <strong>Anti-Wrinkle Injectables</strong> (2 weeks to peak result) or a single <strong>Profhilo</strong> boost.<br><br>" +
-            "Indicative investment ranges from <strong>£350 for a bespoke medical facial</strong> up to <strong>£950–£1,450 for a combined pre-event plan</strong>. Would you like to reserve a priority consultation this week?",
+            "Good Sunday evening — thank you for messaging <strong>L'Atelier Aesthetics</strong>! While 101 Harley Street is closed on Sundays, I can take care of your booking right now so nothing waits until Monday.<br><br>" +
+            "For a first-time visit focused on redness and texture, the ideal starting point is a <strong>VISIA Facial Skin Analysis</strong> with one of our specialist aestheticians — <strong>Emma Appleby (BHSc MI), Bronte Bell, or Kate Varga</strong>. VISIA captures high-resolution subsurface imaging (redness, UV damage, pores, and texture) so they can build a tailored plan of medical facials, microneedling, or gentle peels.<br><br>" +
+            "Would you like me to provisionally hold one of this week's clinic-hours slots for your VISIA analysis?",
           quickReplies: [
-            "Fri 11:30 · Harley Street",
-            "Thu 18:15 · Harley Street",
-            "Combined Facial + Injectables Plan"
+            "Mon 10:30 · VISIA (Emma / Bronte / Kate)",
+            "Tue 17:45 · VISIA (Late Clinic)",
+            "Sat 11:00 · VISIA (Weekend Slot)"
           ],
           triage: {
-            status: "Qualified · Time-Sensitive",
-            concern: "Pre-wedding radiance & subtle refresh",
-            track: "HydraFacial + Anti-Wrinkle / Profhilo Pre-Event Plan",
-            consult: "Priority Bespoke Skin Consultation",
-            downtime: "Strict zero/minimal downtime (Event in 3 weeks)",
-            value: "£950 – £1,450 (~$1,200 – $1,850)",
+            status: "Captured · Sunday After-Hours",
+            routeType: "aesthetician",
+            practitioner: "Emma Appleby (BHSc MI) / Bronte Bell / Kate Varga",
+            practitionerRole: "Aesthetician Team · VISIA Facial Skin Analysis & Skin Plans",
+            concern: "First-time patient — redness, uneven texture & diagnostic baseline",
+            track: "VISIA Facial Skin Analysis → Medical Facials / Microneedling / Peels",
+            consult: "VISIA Facial Skin Analysis & Bespoke Skin Plan",
+            downtime: "Zero downtime for VISIA diagnostic scan",
+            value: "£750 – £1,450 (~$960 – $1,850) course value",
             slot: "Pending selection",
-            summary: "Time-sensitive pre-event patient (wedding in 3 weeks). Needs zero-downtime refresh. Educated on HydraFacial + 2-week anti-wrinkle timing and transparent fee range. Priority slot offered."
+            summary: "Sunday evening (19:40) first-time Harley Street enquiry captured while clinic closed. Correctly routed to Aesthetician team (Emma Appleby, Bronte Bell, or Kate Varga) for VISIA Skin Analysis — preserving Dr. Brennand's medical diary."
           }
         }
       };
@@ -982,7 +1089,23 @@
         triageState = Object.assign({}, triageState, patch);
         el.status.textContent = triageState.status || "Awaiting Enquiry";
         el.status.classList.toggle("booked", (triageState.status || "").includes("Reserved"));
-        el.channel.textContent = triageState.channel || "Website / IG DM Unified";
+
+        el.routeBox.classList.remove("doctor-track", "aesthetician-track");
+        if (triageState.routeType === "doctor") {
+          el.routeBox.classList.add("doctor-track");
+          el.routeKicker.textContent = "Routed · Doctor-Led Medical Track";
+        } else if (triageState.routeType === "aesthetician") {
+          el.routeBox.classList.add("aesthetician-track");
+          el.routeKicker.textContent = "Routed · Aesthetician & VISIA Track";
+        } else {
+          el.routeKicker.textContent = "Automatic Practitioner Routing";
+        }
+
+        el.practitioner.textContent = triageState.practitioner || "Pending Triage";
+        el.practitionerRole.textContent =
+          triageState.practitionerRole ||
+          "Routes to Dr. Duncan Brennand or Aestheticians (Emma / Bronte / Kate)";
+        el.channel.textContent = triageState.channel || "WhatsApp / Email / Portal";
         el.concern.textContent = triageState.concern || "—";
         el.track.textContent = triageState.track || "—";
         el.consult.textContent = triageState.consult || "—";
@@ -1032,111 +1155,165 @@
       function classifyFreeText(text) {
         const lower = text.toLowerCase();
 
-        // Slot reservation detection
-        if (lower.includes("thu 18:15") || lower.includes("fri 11:30") || lower.includes("sat 10:00")) {
-          const chosen = text.includes("Thu") ? "Thu 18:15 · 101 Harley Street"
-            : text.includes("Fri") ? "Fri 11:30 · 101 Harley Street"
-            : "Sat 10:00 · 101 Harley Street";
+        // Slot reservation detection (aligned to real clinic hours)
+        if (
+          lower.includes("tue 18:00") ||
+          lower.includes("thu 18:15") ||
+          lower.includes("fri 14:30") ||
+          lower.includes("mon 10:30") ||
+          lower.includes("tue 17:45") ||
+          lower.includes("sat 11:00")
+        ) {
+          let chosen = "Thu 18:15 · 101 Harley Street";
+          if (lower.includes("tue 18:00")) chosen = "Tue 18:00 · Dr. Duncan Brennand (Late Clinic)";
+          else if (lower.includes("thu 18:15")) chosen = "Thu 18:15 · Dr. Duncan Brennand (Late Clinic)";
+          else if (lower.includes("fri 14:30")) chosen = "Fri 14:30 · Dr. Duncan Brennand";
+          else if (lower.includes("mon 10:30")) chosen = "Mon 10:30 · VISIA (Emma / Bronte / Kate)";
+          else if (lower.includes("tue 17:45")) chosen = "Tue 17:45 · VISIA (Late Clinic)";
+          else if (lower.includes("sat 11:00")) chosen = "Sat 11:00 · VISIA (Saturday Clinic)";
+
+          const isVisiaSlot = lower.includes("visia") || lower.includes("mon 10:30") || lower.includes("tue 17:45") || lower.includes("sat 11:00");
+          const practitionerLine = isVisiaSlot
+            ? "with our aesthetician team (<strong>Emma Appleby, Bronte Bell, or Kate Varga</strong>)"
+            : "with <strong>Dr. Duncan Brennand</strong>";
+
           return {
             reply:
-              "Wonderful — I have provisionally reserved <strong>" + chosen + "</strong> for your consultation at L'Atelier Aesthetics.<br><br>" +
-              "Your pre-consultation summary has been sent straight to our Harley Street clinic coordinator so you won't need to repeat your skin goals on arrival. You'll receive an SMS &amp; email confirmation shortly.",
+              "Wonderful — I have provisionally held <strong>" + chosen + "</strong> " + practitionerLine + " at 101 Harley Street.<br><br>" +
+              "Your pre-consultation brief has been queued straight to our Medical Secretary, <strong>Sarah Libberton</strong>, so she can confirm your appointment and send your Harley Street arrival details without you repeating your goals.",
             quickReplies: [],
             triage: {
               status: "Consultation Reserved",
               slot: chosen,
               summary:
                 (triageState.summary || "Patient qualified via 24/7 AI Concierge.") +
-                " Slot reserved for " + chosen + ". Ready for coordinator confirmation & pre-visit prep email."
+                " Provisional slot held: " + chosen + ". Ready for Sarah Libberton to confirm via WhatsApp/email."
             }
           };
         }
 
-        if (lower.includes("glow") || lower.includes("natural") || lower.includes("profhilo") || lower.includes("biostim")) {
+        // Sofwave / Morpheus8 / Energy devices -> Dr. Duncan Brennand
+        if (lower.includes("sofwave") || lower.includes("morpheus") || lower.includes("tighten") || lower.includes("jawline") || lower.includes("gala") || lower.includes("wedding") || lower.includes("event")) {
           return {
             reply:
-              "For a natural, hydrated glow without changing facial contours, <strong>Profhilo &amp; Biostimulators</strong> are usually our practitioners' first recommendation (indicative course: <strong>£750–£1,200</strong> across 2 sessions).<br><br>" +
-              "Would you like to hold one of our upcoming Harley Street consultation slots so a clinician can assess your skin in person?",
-            quickReplies: ["Thu 18:15 · Harley Street", "Fri 11:30 · Harley Street", "Sat 10:00 · Harley Street"],
+              "<strong>Sofwave</strong> is our lowest-downtime ultrasound lifting option (virtually zero social downtime), while <strong>Morpheus8</strong> combines radiofrequency microneedling for deeper tightening with 2–4 days of mild redness.<br><br>" +
+              "Because both are medical energy-based protocols, I've routed your enquiry directly to <strong>Dr. Duncan Brennand</strong>. Which of our upcoming 101 Harley Street slots suits you best?",
+            quickReplies: [
+              "Thu 18:15 · Dr. Duncan Brennand",
+              "Fri 14:30 · Dr. Duncan Brennand",
+              "Tue 18:00 · Dr. Duncan Brennand"
+            ],
             triage: {
-              status: "Qualified · Ready to Book",
-              concern: "Subtle glow, hydration & skin firmness",
-              track: "Profhilo & Biostimulators (2-session protocol)",
-              consult: "Bespoke Skin Consultation (45 min)",
-              downtime: "Minimal (24–48 hrs)",
-              value: "£950 – £1,500 (~$1,200 – $1,900)",
-              summary: "Patient prefers natural glow & firmness over structural volume. Matched to Profhilo & Biostimulators protocol. Offered live Harley Street consultation slots."
+              status: "Routed · Doctor Track",
+              routeType: "doctor",
+              practitioner: "Dr. Duncan Brennand",
+              practitionerRole: "Aesthetic Physician (FRCR, MBBS, BSc Hons) · Sofwave / Morpheus8",
+              concern: "Non-surgical skin tightening & event-safe lifting",
+              track: "Sofwave (Zero Downtime) / Morpheus8 Protocol",
+              consult: "Doctor-Led Energy Device Consultation",
+              downtime: "Sofwave: zero downtime · Morpheus8: 2–4 days redness",
+              value: "£1,800 – £3,200 (~$2,300 – $4,100)",
+              summary: "Patient selected Sofwave / Morpheus8 tightening track. Routed to Dr. Duncan Brennand's diary and presented live clinic-hours slots for Sarah Libberton to confirm."
             }
           };
         }
 
-        if (lower.includes("volume") || lower.includes("filler") || lower.includes("cheek") || lower.includes("lip") || lower.includes("wrinkle") || lower.includes("botox")) {
+        // Sculptra / Julaine / Profhilo / Thread Lifts / Injectables -> Dr. Duncan Brennand
+        if (
+          lower.includes("sculptra") ||
+          lower.includes("julaine") ||
+          lower.includes("profhilo") ||
+          lower.includes("thread") ||
+          lower.includes("lift") ||
+          lower.includes("filler") ||
+          lower.includes("botox") ||
+          lower.includes("inject") ||
+          lower.includes("biostim")
+        ) {
           return {
             reply:
-              "Thank you for sharing that. Our Harley Street doctors specialise in conservative, undetectable <strong>Dermal Fillers &amp; Anti-Wrinkle Injectables</strong> tailored to your facial proportions.<br><br>" +
-              "Indicative treatment plans typically range from <strong>£650 to £1,800</strong> depending on areas treated. Shall I reserve a <strong>Bespoke Injectable Consultation</strong> for you?",
-            quickReplies: ["Thu 18:15 · Harley Street", "Fri 11:30 · Harley Street", "Sat 10:00 · Harley Street"],
+              "For gradual, undetectable lifting and collagen regeneration, <strong>Dr. Duncan Brennand (FRCR, MBBS, BSc Hons)</strong> tailors plans across <strong>Sculptra, Julaine, Profhilo, medical injectables, and Thread Lifts</strong>.<br><br>" +
+              "Indicative biostimulator and lifting programmes typically range from <strong>£1,200 to £2,400</strong>. Shall I provisionally hold a consultation with Dr. Brennand at 101 Harley Street?",
+            quickReplies: [
+              "Tue 18:00 · Dr. Duncan Brennand",
+              "Thu 18:15 · Dr. Duncan Brennand",
+              "Fri 14:30 · Dr. Duncan Brennand"
+            ],
             triage: {
-              status: "Qualified · Ready to Book",
-              concern: "Volume restoration / facial balancing",
-              track: "Dermal Fillers & Anti-Wrinkle Injectables",
-              consult: "Bespoke Injectable Consultation (45 min)",
-              downtime: "24–72 hrs mild swelling/bruising possible",
-              value: "£1,200 – £2,000 (~$1,500 – $2,500)",
-              summary: "Patient interested in subtle volume restoration / injectables. Educated on conservative Harley Street approach & fee range. Awaiting slot confirmation."
+              status: "Routed · Doctor Track",
+              routeType: "doctor",
+              practitioner: "Dr. Duncan Brennand",
+              practitionerRole: "Aesthetic Physician (FRCR, MBBS, BSc Hons) · Injectables & Biostimulators",
+              concern: "Natural lifting, collagen biostimulation & facial harmony",
+              track: "Sculptra / Julaine / Profhilo / Thread Lifts",
+              consult: "Doctor-Led Medical Injectable Consultation",
+              downtime: "Minimal (24–72 hrs mild swelling/bruising possible)",
+              value: "£1,200 – £2,400 (~$1,540 – $3,070)",
+              summary: "Patient expressed interest in doctor-led biostimulators/injectables (Sculptra, Julaine, Profhilo, or Thread Lifts). Routed directly to Dr. Duncan Brennand with live Tue/Thu evening & Fri slots."
             }
           };
         }
 
-        if (lower.includes("laser") || lower.includes("pigment") || lower.includes("resurfac") || lower.includes("scar") || lower.includes("retinoid") || lower.includes("show slots")) {
+        // VISIA / Facials / Microneedling / Peels / Redness / Texture / Sunday -> Emma Appleby, Bronte Bell, Kate Varga
+        if (
+          lower.includes("visia") ||
+          lower.includes("facial") ||
+          lower.includes("microneedl") ||
+          lower.includes("peel") ||
+          lower.includes("redness") ||
+          lower.includes("pore") ||
+          lower.includes("acne") ||
+          lower.includes("pigment") ||
+          lower.includes("sunday") ||
+          lower.includes("scan")
+        ) {
           return {
             reply:
-              "Perfect — no recent sun exposure or retinoids means you're ready for a patch test at your initial <strong>Laser &amp; Skin Resurfacing Consultation</strong>.<br><br>" +
-              "Here are our next available Harley Street slots with our senior laser clinician:",
-            quickReplies: ["Thu 18:15 · Harley Street", "Fri 11:30 · Harley Street", "Sat 10:00 · Harley Street"],
+              "A <strong>VISIA Facial Skin Analysis</strong> with our aesthetician team — <strong>Emma Appleby (BHSc MI), Bronte Bell, or Kate Varga</strong> — is the ideal first step. It maps subsurface UV damage, redness, pores, and texture so your medical facial, microneedling, or peel plan is completely data-led.<br><br>" +
+              "Here are our next available clinic-hours slots (including Tuesday late clinic until 7pm and Saturday 10am–3pm):",
+            quickReplies: [
+              "Mon 10:30 · VISIA (Emma / Bronte / Kate)",
+              "Tue 17:45 · VISIA (Late Clinic)",
+              "Sat 11:00 · VISIA (Weekend Slot)"
+            ],
             triage: {
-              status: "Qualified · Ready to Book",
-              concern: "Pigmentation & skin texture resurfacing",
-              track: "Medical-Grade Laser & Skin Resurfacing",
-              consult: "Laser Assessment + Patch Test",
-              downtime: "3–5 days mild redness",
-              value: "£1,400 – £2,400 (~$1,800 – $3,000)",
-              summary: "Cleared pre-screening (no recent sun/retinoids). Ready for Laser Consultation + Patch Test at 101 Harley Street."
+              status: "Routed · Aesthetician Track",
+              routeType: "aesthetician",
+              practitioner: "Emma Appleby (BHSc MI) / Bronte Bell / Kate Varga",
+              practitionerRole: "Aesthetician Team · VISIA Skin Analysis, Facials, Microneedling & Peels",
+              concern: "Diagnostic skin assessment, redness, texture & bespoke skin health",
+              track: "VISIA Facial Skin Analysis + Bespoke Medical Facial / Peel Plan",
+              consult: "VISIA Facial Skin Analysis (45 min)",
+              downtime: "Zero downtime for VISIA scan",
+              value: "£750 – £1,450 (~$960 – $1,850) course value",
+              summary: "Matched to Aesthetician team (Emma Appleby, Bronte Bell, or Kate Varga) for VISIA Facial Skin Analysis & bespoke skin plan. Clinic-hours slots offered for Sarah Libberton to confirm."
             }
           };
         }
 
-        if (lower.includes("facial") || lower.includes("hydra") || lower.includes("event") || lower.includes("wedding") || lower.includes("combined")) {
-          return {
-            reply:
-              "A <strong>Combined Medical Facial &amp; Injectable Refresh</strong> is one of our most popular pre-event plans — giving immediate luminosity while keeping downtime minimal.<br><br>" +
-              "Select a consultation time below and I'll brief our coordinator on your event date right away:",
-            quickReplies: ["Fri 11:30 · Harley Street", "Thu 18:15 · Harley Street", "Sat 10:00 · Harley Street"],
-            triage: {
-              status: "Qualified · Ready to Book",
-              concern: "Pre-event radiance & subtle rejuvenation",
-              track: "HydraFacial + Medical Facial / Anti-Wrinkle Plan",
-              consult: "Priority Bespoke Skin Consultation",
-              downtime: "Zero to minimal (event-safe)",
-              value: "£950 – £1,600 (~$1,200 – $2,050)",
-              summary: "Patient selected combined pre-event facial + injectable refresh track. Priority Harley Street consultation slots presented."
-            }
-          };
-        }
-
+        // Default intelligent triage
         return {
           reply:
-            "Thank you for sharing those details. At L'Atelier Aesthetics (101 Harley Street), every new patient starts with a <strong>Bespoke Skin Consultation</strong> so our medical team can match your goals to the safest, most effective protocol — whether that's Profhilo, medical-grade laser, injectables, or HydraFacial.<br><br>" +
-            "Would you like to hold one of our next available consultation times, or let me know if you have an upcoming event date?",
-          quickReplies: ["Thu 18:15 · Harley Street", "Fri 11:30 · Harley Street", "Sat 10:00 · Harley Street"],
+            "Thank you for sharing that with <strong>L'Atelier Aesthetics</strong> (101 Harley Street). To make sure Sarah books you with the right specialist:<br><br>" +
+            "• For <strong>medical injectables, Sculptra, Julaine, Thread Lifts, Sofwave, or Morpheus8</strong>, we route you to <strong>Dr. Duncan Brennand</strong>.<br>" +
+            "• For a diagnostic <strong>VISIA Facial Skin Analysis, medical facials, microneedling, or peels</strong>, we route you to <strong>Emma Appleby, Bronte Bell, or Kate Varga</strong>.<br><br>" +
+            "Which track feels closest to your goals — or would you like to hold a slot now?",
+          quickReplies: [
+            "Gradual natural lift (Sculptra / Julaine)",
+            "Prefer Sofwave (zero downtime)",
+            "Mon 10:30 · VISIA (Emma / Bronte / Kate)"
+          ],
           triage: {
             status: "Qualifying",
+            routeType: "",
+            practitioner: "Awaiting Track Confirmation",
+            practitionerRole: "Clarifying Dr. Duncan Brennand vs. Aesthetician (VISIA) Track",
             concern: text.length > 64 ? text.slice(0, 61) + "..." : text,
-            track: "Bespoke Multi-Modality Skin Plan",
-            consult: "Bespoke Skin Consultation (45 min)",
-            downtime: "To be confirmed in consult",
-            value: "£1,200 – £2,200 (~$1,500 – $2,800)",
-            summary: "Custom patient enquiry received: \"" + text + "\". Guided toward Bespoke Skin Consultation at 101 Harley Street and offered live booking slots."
+            track: "Pending Doctor vs. Aesthetician Selection",
+            consult: "To be matched (Medical vs. VISIA)",
+            downtime: "To be confirmed",
+            value: "£950 – £2,400 (~$1,220 – $3,070)",
+            summary: "Custom enquiry received: \"" + text + "\". Clarifying whether patient needs Dr. Duncan Brennand's medical consultation or a VISIA Facial Skin Analysis with Emma/Bronte/Kate."
           }
         };
       }
@@ -1154,7 +1331,10 @@
         scenarioBtns.forEach((b) => b.classList.remove("active"));
         triageState = {
           status: "Awaiting Enquiry",
-          channel: "Website / IG DM Unified",
+          routeType: "",
+          practitioner: "Pending Triage",
+          practitionerRole: "Routes to Dr. Duncan Brennand or Aestheticians (Emma / Bronte / Kate)",
+          channel: "WhatsApp / Email / Portal",
           concern: "—",
           track: "—",
           consult: "—",
@@ -1162,12 +1342,12 @@
           value: "—",
           slot: "Not booked yet",
           summary:
-            "Start a scenario or send a patient message on the left to watch the AI qualify skin goals, advise on downtime, recommend the right consultation, and populate this brief in real time."
+            "Select a scenario or type a patient message on the left to watch the AI route between Dr. Duncan Brennand and the aesthetician team (Emma Appleby, Bronte Bell, Kate Varga) and populate Sarah's WhatsApp/CRM handoff card live."
         };
         updateTriage(triageState);
         appendMessage(
           "ai",
-          "Welcome to <strong>L'Atelier Aesthetics</strong> at 101 Harley Street. I can help you compare treatments, check downtime before an event, or reserve a bespoke skin consultation.<br><br>Choose a patient scenario above or type any question below.",
+          "Welcome to <strong>L'Atelier Aesthetics</strong> (101 Harley Street, London W1G 6AH). I'm available 24/7 — including evenings after 5pm and Sundays — to compare treatments, check downtime, and route you to <strong>Dr. Duncan Brennand</strong> or our aesthetician team (<strong>Emma Appleby, Bronte Bell &amp; Kate Varga</strong>).<br><br>Try one of the Harley Street scenarios above or type any enquiry below.",
           []
         );
       }
@@ -1195,34 +1375,41 @@
 
       copyTriageBtn.addEventListener("click", () => {
         const brief = [
-          "L'ATELIER AESTHETICS — COORDINATOR TRIAGE BRIEF",
+          "L'ATELIER AESTHETICS (101 HARLEY ST) — MEDICAL SECRETARY TRIAGE CARD",
+          "For: Sarah Libberton (Medical Secretary)",
           "Status: " + (triageState.status || "—"),
+          "Routed Practitioner: " + (triageState.practitioner || "—"),
           "Channel: " + (triageState.channel || "—"),
-          "Skin Concern: " + (triageState.concern || "—"),
+          "Primary Skin Concern: " + (triageState.concern || "—"),
           "Recommended Track: " + (triageState.track || "—"),
           "Consultation Type: " + (triageState.consult || "—"),
-          "Downtime / Window: " + (triageState.downtime || "—"),
+          "Event / Downtime Window: " + (triageState.downtime || "—"),
           "Indicative Plan Value: " + (triageState.value || "—"),
-          "Reserved Slot: " + (triageState.slot || "—"),
-          "Summary: " + (triageState.summary || "—")
+          "Provisional Slot Hold: " + (triageState.slot || "—"),
+          "Handoff Summary: " + (triageState.summary || "—")
         ].join("\n");
 
         if (navigator.clipboard && navigator.clipboard.writeText) {
           navigator.clipboard.writeText(brief).catch(() => {});
         }
         const orig = copyTriageBtn.textContent;
-        copyTriageBtn.textContent = "Copied to Clipboard ✓";
+        copyTriageBtn.textContent = "Copied WhatsApp / CRM Brief ✓";
         setTimeout(() => { copyTriageBtn.textContent = orig; }, 1800);
       });
 
-      // ROI Calculator Logic
+      // ROI Calculator Logic (Dual GBP & USD)
       const sInquiries = document.getElementById("sInquiries");
       const sDropoff = document.getElementById("sDropoff");
       const sValue = document.getElementById("sValue");
       const sCapture = document.getElementById("sCapture");
 
-      const RETAINER = 2000;
+      const USD_PER_GBP = 2000 / 1560; // ~1.2821 so £1,560 = $2,000 cleanly
+      const RETAINER_GBP = 1560;
+      const RETAINER_USD = 2000;
 
+      function fmtGBP(n) {
+        return "£" + Math.round(n).toLocaleString("en-GB");
+      }
       function fmtUSD(n) {
         return "$" + Math.round(n).toLocaleString("en-US");
       }
@@ -1230,32 +1417,38 @@
       function recalcROI() {
         const inq = Number(sInquiries.value);
         const drop = Number(sDropoff.value) / 100;
-        const val = Number(sValue.value);
+        const valGbp = Number(sValue.value);
+        const valUsd = valGbp * USD_PER_GBP;
         const cap = Number(sCapture.value) / 100;
 
         const missed = inq * drop;
         const recoveredPatients = missed * cap;
-        const monthlyRev = recoveredPatients * val;
-        const annualRev = monthlyRev * 12;
-        const netMonthly = monthlyRev - RETAINER;
-        const roiMultiple = monthlyRev / RETAINER;
+        const monthlyGbp = recoveredPatients * valGbp;
+        const monthlyUsd = monthlyGbp * USD_PER_GBP;
+        const annualGbp = monthlyGbp * 12;
+        const annualUsd = monthlyUsd * 12;
+        const netGbp = monthlyGbp - RETAINER_GBP;
+        const netUsd = monthlyUsd - RETAINER_USD;
+        const roiMultiple = monthlyGbp / RETAINER_GBP;
 
         document.getElementById("vInquiries").textContent = inq;
         document.getElementById("vDropoff").textContent = Math.round(drop * 100) + "%";
-        document.getElementById("vValue").textContent = fmtUSD(val);
+        document.getElementById("vValue").textContent = fmtGBP(valGbp) + " (" + fmtUSD(valUsd) + ")";
         document.getElementById("vCapture").textContent = Math.round(cap * 100) + "%";
 
-        document.getElementById("outMonthly").textContent = fmtUSD(monthlyRev) + " / mo";
+        document.getElementById("outMonthly").textContent = fmtGBP(monthlyGbp) + " / mo";
+        document.getElementById("outMonthlyUsd").textContent = "≈ " + fmtUSD(monthlyUsd) + " USD / mo";
         document.getElementById("outAnnual").textContent =
-          fmtUSD(annualRev) + " projected annual recovery · " + roiMultiple.toFixed(1) + "x return on $2,000/mo retainer";
+          fmtGBP(annualGbp) + " (" + fmtUSD(annualUsd) + ") projected annual recovery · " + roiMultiple.toFixed(1) + "x return on retainer";
         document.getElementById("outMissed").textContent = Math.round(missed);
         document.getElementById("outPatients").textContent = recoveredPatients.toFixed(1);
-        document.getElementById("outNet").textContent = (netMonthly >= 0 ? "+" : "-") + fmtUSD(Math.abs(netMonthly));
+        document.getElementById("outNet").textContent = (netGbp >= 0 ? "+" : "-") + fmtGBP(Math.abs(netGbp));
+        document.getElementById("outNetUsd").textContent = (netUsd >= 0 ? "+" : "-") + fmtUSD(Math.abs(netUsd)) + " USD net";
 
-        document.getElementById("barRecLabel").textContent = fmtUSD(monthlyRev);
-        const maxBar = Math.max(monthlyRev, RETAINER, 1);
-        document.getElementById("barRec").style.width = Math.min(100, (monthlyRev / maxBar) * 100) + "%";
-        document.getElementById("barCost").style.width = Math.min(100, (RETAINER / maxBar) * 100) + "%";
+        document.getElementById("barRecLabel").textContent = fmtGBP(monthlyGbp) + " (" + fmtUSD(monthlyUsd) + ")";
+        const maxBar = Math.max(monthlyGbp, RETAINER_GBP, 1);
+        document.getElementById("barRec").style.width = Math.min(100, (monthlyGbp / maxBar) * 100) + "%";
+        document.getElementById("barCost").style.width = Math.min(100, (RETAINER_GBP / maxBar) * 100) + "%";
       }
 
       [sInquiries, sDropoff, sValue, sCapture].forEach((input) => {

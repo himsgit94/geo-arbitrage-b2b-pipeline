@@ -2,25 +2,91 @@
   "slug": "latelier-aesthetics-london",
   "company_name": "L'Atelier Aesthetics",
   "website": "https://latelieraesthetics.co.uk",
-  "location": "101 Harley Street, Marylebone, London",
+  "location": "101 Harley St, London, W1G 6AH",
   "country": "United Kingdom",
+  "opening_hours": {
+    "mon_wed_fri": "9:00am - 5:00pm",
+    "tue_thu": "9:00am - 7:00pm",
+    "sat": "10:00am - 3:00pm",
+    "sun": "Closed"
+  },
+  "team": [
+    {
+      "name": "Dr. Duncan Brennand",
+      "credentials": "FRCR, MBBS, BSc Hons",
+      "role": "Aesthetic Physician",
+      "specialties": [
+        "Medical Injectables",
+        "Profhilo & Biostimulators",
+        "Sculptra",
+        "Julaine",
+        "Thread Lifts",
+        "Sofwave",
+        "Morpheus8"
+      ]
+    },
+    {
+      "name": "Emma Appleby",
+      "credentials": "BHSc MI",
+      "role": "Aesthetician",
+      "specialties": [
+        "VISIA Facial Skin Analysis",
+        "Medical Facials",
+        "Microneedling",
+        "Chemical Peels"
+      ]
+    },
+    {
+      "name": "Bronte Bell",
+      "credentials": null,
+      "role": "Aesthetician",
+      "specialties": [
+        "VISIA Facial Skin Analysis",
+        "Medical Facials",
+        "Microneedling",
+        "Chemical Peels"
+      ]
+    },
+    {
+      "name": "Kate Varga",
+      "credentials": null,
+      "role": "Aesthetician",
+      "specialties": [
+        "VISIA Facial Skin Analysis",
+        "Medical Facials",
+        "Microneedling",
+        "Chemical Peels"
+      ]
+    },
+    {
+      "name": "Sarah Libberton",
+      "credentials": null,
+      "role": "Medical Secretary",
+      "specialties": [
+        "Patient Enquiry Triage",
+        "Booking Coordination",
+        "WhatsApp, Email & Phone Intake"
+      ]
+    }
+  ],
   "services": [
-    "Dermal Fillers & Anti-Wrinkle Injectables",
-    "Medical-Grade Laser & Skin Resurfacing",
-    "Bespoke Skin Consultations",
-    "Profhilo & Biostimulators",
-    "HydraFacial & Medical Facials"
+    "Medical Injectables, Sculptra & Julaine Biostimulators",
+    "Sofwave & Morpheus8 Skin Tightening",
+    "Thread Lifts",
+    "VISIA Facial Skin Analysis",
+    "Medical Facials, Microneedling & Peels"
   ],
   "contact_channels": {
     "email": "info@latelieraesthetics.co.uk",
+    "phone": "020 7637 3208",
+    "whatsapp": true,
     "contact_page": "https://latelieraesthetics.co.uk/contact/",
-    "phone": null,
-    "decision_maker": null
+    "decision_maker": "Dr. Duncan Brennand (Aesthetic Physician) & Sarah Libberton (Medical Secretary)"
   },
   "observable_gaps": [
-    "New patient inquiries are split across email (info@latelieraesthetics.co.uk), Instagram DMs, and a standard booking portal without a unified 24/7 AI skin & treatment triage concierge.",
-    "First-time Harley Street patients unsure which treatment matches their skin concern (e.g., pigmentation vs. volume loss) face friction before booking a paid consultation.",
-    "No automated instant FAQ + pre-consultation qualification summary pushed to clinic coordinators before the appointment."
+    "Enquiries arrive across Phone (020 7637 3208), Email (info@latelieraesthetics.co.uk), WhatsApp, and the online booking portal without a unified 24/7 AI triage layer.",
+    "Medical Secretary Sarah Libberton must manually triage whether a first-time Harley Street patient needs a VISIA Facial Skin Analysis with Emma Appleby, Bronte Bell, or Kate Varga, or a medical injectable / Sofwave / Morpheus8 / Sculptra / Julaine consultation with Dr. Duncan Brennand.",
+    "Clinic closes at 5pm on Mon/Wed/Fri, 7pm on Tue/Thu, 3pm on Saturday, and all day Sunday — leaving evening and Sunday WhatsApp, email, and web enquiries uncaptured until the next working day."
   ],
-  "evidence_notes": "Boutique aesthetics clinic at 101 Harley Street, London; high-ticket medical aesthetics treatments with public email info@latelieraesthetics.co.uk and manual DM/email inquiries."
+  "evidence_notes": "Verified from latelieraesthetics.co.uk: Boutique doctor-led clinic at 101 Harley St, London, W1G 6AH (020 7637 3208 | info@latelieraesthetics.co.uk). Clear practitioner split between Dr. Duncan Brennand (FRCR, MBBS, BSc Hons) for medical injectables, Sculptra, Julaine, Thread Lifts, Sofwave, and Morpheus8 vs. Aestheticians Emma Appleby (BHSc MI), Bronte Bell, and Kate Varga for VISIA Facial Skin Analysis, medical facials, microneedling, and peels, coordinated by Medical Secretary Sarah Libberton."
 }

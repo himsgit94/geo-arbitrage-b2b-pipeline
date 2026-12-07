@@ -2,25 +2,52 @@
   "slug": "victoria-clinic-manchester",
   "company_name": "Victoria Clinic Manchester",
   "website": "https://victoriaclinic.uk",
-  "location": "Manchester City Centre",
+  "address": "109 Corporation Street, Manchester, M4 4DX",
+  "location": "109 Corporation Street, Manchester, M4 4DX (Next to Manchester Victoria Railway Station)",
   "country": "United Kingdom",
+  "opening_hours": {
+    "summary": "Open 7 days a week with extended late-evening hours until 22:00",
+    "mon_tue": "11:00–18:00",
+    "wed_fri": "11:00–22:00",
+    "thu": "11:00–21:00",
+    "sat": "09:00–22:00",
+    "sun": "11:00–22:00"
+  },
+  "clinicians": [
+    "Dr. Piotr",
+    "Dr. Orla Mannion"
+  ],
   "services": [
     "Dental Implants",
-    "Invisalign Orthodontics",
-    "Composite Bonding",
-    "Cosmetic Dentistry",
-    "Emergency Dental Care"
+    "Invisalign & Orthodontics",
+    "Composite Bonding & Cosmetic Dentistry",
+    "Microscopic Endodontics (Root Canal Re-treatment)",
+    "Periodontics",
+    "Painless Local Anaesthesia (WAND) & Dental Sedation",
+    "Evening & Weekend Emergency Dental Care"
   ],
+  "published_fees_gbp": {
+    "new_patient_consultation": "£60",
+    "routine_checkup": "£40",
+    "implant_placement_consultation": "£100",
+    "dental_implants": "from £1,000",
+    "composite_bonding": "from £250",
+    "periodontal_consultation": "£150",
+    "sedation_consultation": "£95",
+    "painless_local_anaesthesia_wand": "£30",
+    "microscopic_root_canal_retreatment": "£350–£550+"
+  },
   "contact_channels": {
     "email": "info@victoriaclinic.uk",
     "contact_page": "https://victoriaclinic.uk/contact/",
     "phone": "0161 832 4153",
-    "decision_maker": null
+    "mobile": "074 5026 6440",
+    "decision_maker": "Practice Management / Clinical Leads (incl. Dr. Piotr & Dr. Orla Mannion)"
   },
   "observable_gaps": [
-    "High-value implant and Invisalign inquiries rely heavily on phone calls (0161 832 4153) and email (info@victoriaclinic.uk), creating missed-call and slow-response leakage during busy clinic hours and evenings.",
-    "No interactive treatment & finance/monthly-payment estimator on the site to pre-qualify implant and orthodontic leads before reception calls back.",
-    "Multidisciplinary clinic inquiries (dental vs. orthodontics vs. implants) require manual reception routing instead of automated instant triage."
+    "Operating 7 days a week until 22:00 right next to Manchester Victoria Station drives high-volume commuter, evening, and weekend enquiries that overload reception across 0161 832 4153, 074 5026 6440, and info@victoriaclinic.uk.",
+    "Reception fields repetitive published-fee questions ('How much is an implant consult?', 'Do you offer painless WAND?', 'Can I book tonight before 10 PM?') manually instead of receiving pre-qualified, fee-informed bookings.",
+    "No interactive fee-grounded triage concierge on victoriaclinic.uk to quote exact published fees (£60 new patient, £100 implant consult / implants from £1,000, £250+ bonding, £95 sedation / £30 WAND, £350–£550+ microscopic endo) and route patients cleanly to Implantology, Orthodontics & Cosmetic, or Emergency & Endo."
   ],
-  "evidence_notes": "Modern multidisciplinary private clinic next to Manchester Victoria Station offering dental implants and Invisalign; public email info@victoriaclinic.uk and phone intake."
+  "evidence_notes": "Verified from victoriaclinic.uk: 109 Corporation Street, Manchester, M4 4DX (next to Manchester Victoria Railway Station); phones 0161 832 4153 & 074 5026 6440; email info@victoriaclinic.uk; 7-day late-evening hours (Wed/Fri/Sat/Sun until 22:00, Thu until 21:00); multidisciplinary clinicians including Dr. Piotr and Dr. Orla Mannion; transparent published fee schedule including £1,000+ implants, £100 implant consult, £250+ composite bonding, £30 WAND painless anaesthesia, £95 sedation consult, and £350–£550+ microscopic root canal re-treatment."
 }

@@ -28,13 +28,13 @@
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
       background: var(--bg);
       color: var(--text);
-      line-height: 1.48;
-      padding: 28px 16px 48px;
+      line-height: 1.46;
+      padding: 24px 16px 44px;
       -webkit-font-smoothing: antialiased;
     }
 
     .page {
-      max-width: 920px;
+      max-width: 940px;
       margin: 0 auto;
       background: var(--paper);
       border: 1px solid var(--border);
@@ -47,7 +47,7 @@
     .header {
       background: linear-gradient(135deg, #133337 0%, #1C484D 100%);
       color: #FFFFFF;
-      padding: 28px 34px;
+      padding: 26px 32px;
       border-bottom: 3px solid var(--accent);
       display: flex;
       justify-content: space-between;
@@ -69,13 +69,19 @@
       font-family: Georgia, "Times New Roman", serif;
       font-size: 28px;
       font-weight: 400;
-      line-height: 1.18;
+      line-height: 1.16;
     }
 
     .meta-line {
-      margin-top: 8px;
-      font-size: 13.5px;
+      margin-top: 7px;
+      font-size: 13px;
       color: #D4E4E3;
+    }
+
+    .meta-line-sub {
+      margin-top: 3px;
+      font-size: 12px;
+      color: #B9D3D1;
     }
 
     .score-box {
@@ -84,7 +90,7 @@
       border-radius: 12px;
       padding: 12px 18px;
       text-align: right;
-      min-width: 170px;
+      min-width: 175px;
     }
 
     .score-label {
@@ -112,7 +118,7 @@
     .cta-strip {
       background: var(--accent-soft);
       border-bottom: 1px solid var(--border);
-      padding: 16px 34px;
+      padding: 14px 32px;
       display: flex;
       justify-content: space-between;
       align-items: center;
@@ -121,7 +127,7 @@
     }
 
     .cta-text {
-      font-size: 14px;
+      font-size: 13.8px;
       color: var(--primary);
     }
 
@@ -132,9 +138,9 @@
       background: var(--primary);
       color: #FFFFFF;
       text-decoration: none;
-      padding: 11px 20px;
+      padding: 10px 19px;
       border-radius: 10px;
-      font-size: 14px;
+      font-size: 13.5px;
       font-weight: 700;
       box-shadow: 0 4px 12px rgba(19, 51, 55, 0.18);
       transition: background 0.15s, transform 0.15s;
@@ -147,18 +153,18 @@
 
     /* Body Content */
     .content {
-      padding: 26px 34px 30px;
+      padding: 24px 32px 28px;
     }
 
     .kpi-row {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 14px;
-      margin-bottom: 24px;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+      margin-bottom: 22px;
     }
 
-    @media (max-width: 720px) {
-      .kpi-row, .two-col {
+    @media (max-width: 780px) {
+      .kpi-row, .two-col, .routing-grid {
         grid-template-columns: 1fr !important;
       }
     }
@@ -167,7 +173,7 @@
       background: #FAF8F5;
       border: 1px solid var(--border);
       border-radius: 11px;
-      padding: 15px 16px;
+      padding: 13px 14px;
     }
 
     .kpi-card.accent {
@@ -175,8 +181,13 @@
       border-color: #C7DCDC;
     }
 
+    .kpi-card.warn {
+      background: #FDF5E6;
+      border-color: #E7CFA0;
+    }
+
     .kpi-label {
-      font-size: 11px;
+      font-size: 10.5px;
       text-transform: uppercase;
       letter-spacing: 0.08em;
       color: var(--muted);
@@ -184,21 +195,22 @@
     }
 
     .kpi-num {
-      font-size: 24px;
+      font-size: 22px;
       font-weight: 800;
       color: var(--primary);
       margin-top: 3px;
     }
 
     .kpi-note {
-      font-size: 12px;
+      font-size: 11.5px;
       color: var(--muted);
       margin-top: 3px;
+      line-height: 1.35;
     }
 
     h2 {
       font-family: Georgia, "Times New Roman", serif;
-      font-size: 18px;
+      font-size: 17.5px;
       font-weight: 400;
       color: var(--primary);
       padding-bottom: 6px;
@@ -207,40 +219,95 @@
     }
 
     .section {
-      margin-bottom: 22px;
+      margin-bottom: 20px;
     }
 
-    .gap-list {
-      list-style: none;
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-    }
-
-    .gap-list li {
-      display: flex;
-      gap: 11px;
-      align-items: flex-start;
-      font-size: 13.8px;
+    /* Gap Math Banner */
+    .gap-math {
       background: #FCFBF9;
       border: 1px solid var(--border);
-      border-left: 3px solid var(--accent);
-      border-radius: 8px;
-      padding: 10px 13px;
+      border-left: 4px solid var(--accent);
+      border-radius: 9px;
+      padding: 12px 15px;
+      font-size: 13.5px;
+      margin-bottom: 12px;
     }
 
-    .gap-num {
-      font-weight: 800;
+    .gap-math strong {
+      color: var(--primary);
+    }
+
+    .hours-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      margin-top: 9px;
+    }
+
+    .day-pill {
+      font-size: 11.5px;
+      font-weight: 600;
+      padding: 4px 9px;
+      border-radius: 6px;
+      background: var(--primary-soft);
+      color: var(--primary);
+    }
+
+    .day-pill.closed {
+      background: #FDECEC;
+      color: #9B2219;
+    }
+
+    /* Doctor Routing Grid */
+    .routing-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+    }
+
+    .doc-card {
+      background: #FAF8F5;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 13px 14px;
+    }
+
+    .doc-name {
+      font-weight: 700;
+      font-size: 14px;
+      color: var(--primary);
+    }
+
+    .doc-role {
+      font-size: 11.5px;
       color: var(--accent);
-      font-size: 13px;
-      flex-shrink: 0;
-      margin-top: 1px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-top: 2px;
+    }
+
+    .doc-focus {
+      font-size: 12.5px;
+      color: var(--text);
+      margin-top: 7px;
+      line-height: 1.42;
+    }
+
+    .spa-note {
+      margin-top: 10px;
+      font-size: 12.8px;
+      color: var(--primary);
+      background: var(--primary-soft);
+      border: 1px solid #CBE0DF;
+      border-radius: 8px;
+      padding: 9px 13px;
     }
 
     .two-col {
       display: grid;
-      grid-template-columns: 1.15fr 0.85fr;
-      gap: 20px;
+      grid-template-columns: 1.18fr 0.82fr;
+      gap: 18px;
       align-items: start;
     }
 
@@ -248,11 +315,11 @@
       background: #FAF8F5;
       border: 1px solid var(--border);
       border-radius: 11px;
-      padding: 15px 16px;
+      padding: 14px 16px;
     }
 
     .week-block {
-      margin-bottom: 12px;
+      margin-bottom: 11px;
     }
 
     .week-block:last-child {
@@ -261,7 +328,7 @@
 
     .week-tag {
       display: inline-block;
-      font-size: 11px;
+      font-size: 10.5px;
       font-weight: 700;
       text-transform: uppercase;
       letter-spacing: 0.06em;
@@ -269,12 +336,12 @@
       color: #FFFFFF;
       padding: 3px 8px;
       border-radius: 5px;
-      margin-bottom: 6px;
+      margin-bottom: 5px;
     }
 
     .week-block ul {
-      padding-left: 18px;
-      font-size: 13.2px;
+      padding-left: 17px;
+      font-size: 12.8px;
       color: var(--text);
     }
 
@@ -286,42 +353,42 @@
       background: var(--primary);
       color: #FFFFFF;
       border-radius: 11px;
-      padding: 18px 20px;
+      padding: 16px 18px;
     }
 
     .pricing-title {
-      font-size: 11.5px;
+      font-size: 11px;
       text-transform: uppercase;
       letter-spacing: 0.1em;
       color: #E3C798;
       font-weight: 700;
-      margin-bottom: 10px;
+      margin-bottom: 9px;
     }
 
     .price-row {
       display: flex;
       justify-content: space-between;
       align-items: baseline;
-      padding: 8px 0;
+      padding: 7px 0;
       border-bottom: 1px solid rgba(255, 255, 255, 0.14);
-      font-size: 13.5px;
+      font-size: 13px;
     }
 
     .price-row strong {
-      font-size: 18px;
+      font-size: 17.5px;
       color: #FFFFFF;
     }
 
     .pricing-footnote {
-      font-size: 12.2px;
+      font-size: 12px;
       color: #D2E3E2;
-      margin-top: 12px;
-      line-height: 1.45;
+      margin-top: 11px;
+      line-height: 1.44;
     }
 
     .footer-bar {
-      margin-top: 18px;
-      padding-top: 14px;
+      margin-top: 16px;
+      padding-top: 12px;
       border-top: 1px solid var(--border);
       display: flex;
       justify-content: space-between;
@@ -375,90 +442,128 @@
         <div class="eyebrow">Executive ROI Audit &amp; 14-Day Automation Brief</div>
         <h1>Austin Dental Spa</h1>
         <div class="meta-line">
-          Prepared for <strong>Dr. Mark Sweeney (Founder)</strong> • Austin, TX • austindentalspa.com
+          Prepared for <strong>Dr. Mark Sweeney, DDS &amp; the Austin Dental Spa Team</strong>
+        </div>
+        <div class="meta-line-sub">
+          3305 Northland Dr, Suite #515, Austin, TX 78731 &bull; (512) 452-9296 &bull; austindentalspa.com
         </div>
       </div>
       <div class="score-box">
         <div class="score-label">Automation Fit Score</div>
-        <div class="score-val">88 / 100</div>
-        <div class="score-sub">High-Ticket Cosmetic Tier</div>
+        <div class="score-val">92 / 100</div>
+        <div class="score-sub">High-Ticket Cosmetic &amp; Spa Tier</div>
       </div>
     </div>
 
     <!-- Interactive Demo CTA Strip -->
     <div class="cta-strip">
       <div class="cta-text">
-        <strong>Working Preview Ready:</strong> Test the branded 24/7 AI Smile Concierge &amp; Revenue Calculator built for Austin Dental Spa.
+        <strong>Interactive Prototype Ready:</strong> Test the Thu 2 PM–Mon 8 AM Weekend Coverage Simulator &amp; Multi-Doctor AI Smile Concierge.
       </div>
-      <a class="cta-btn" href="./demo.html">Launch Interactive AI Concierge Demo →</a>
+      <a class="cta-btn" href="./demo.html">Launch Interactive AI Concierge Demo &rarr;</a>
     </div>
 
     <!-- Main Body -->
     <div class="content">
       <!-- Top KPIs -->
       <div class="kpi-row">
+        <div class="kpi-card warn">
+          <div class="kpi-label">Weekend Coverage Gap</div>
+          <div class="kpi-num">89+ Hours</div>
+          <div class="kpi-note">Every Thu 2:00 PM &rarr; Mon 8:00 AM</div>
+        </div>
         <div class="kpi-card accent">
           <div class="kpi-label">Conservative Monthly Leak</div>
           <div class="kpi-num">$7,200 / mo</div>
-          <div class="kpi-note">~2 missed cosmetic cases/mo @ $3,500+ avg</div>
+          <div class="kpi-note">~2 weekend cosmetic cases @ $3,500+</div>
         </div>
         <div class="kpi-card">
           <div class="kpi-label">Annual Recoverable Upside</div>
           <div class="kpi-num">$86,400 / yr</div>
-          <div class="kpi-note">DURAthin veneers, Invisalign &amp; sedation leads</div>
+          <div class="kpi-note">DURAthin&reg; veneers, Invisalign &amp; sedation</div>
         </div>
         <div class="kpi-card">
           <div class="kpi-label">Estimated Retainer ROI</div>
           <div class="kpi-num">2.9x ROI</div>
-          <div class="kpi-note">Pays for itself with 1 booked cosmetic case</div>
+          <div class="kpi-note">1 booked veneer case pays for the month</div>
         </div>
       </div>
 
-      <!-- Verified Gaps -->
+      <!-- Section 1: Exact Weekend Gap Math -->
       <div class="section">
-        <h2>1. Verified Intake &amp; Conversion Friction (austindentalspa.com)</h2>
-        <ul class="gap-list">
-          <li>
-            <span class="gap-num">01</span>
-            <span><strong>Static High-Ticket Intake:</strong> Prospective DURAthin porcelain veneer and smile makeover patients land on a static consultation request form with no instant 24/7 AI triage or transparent ballpark investment guide.</span>
-          </li>
-          <li>
-            <span class="gap-num">02</span>
-            <span><strong>After-Hours Callback Lag:</strong> Evening/weekend website visitors and unanswered front-desk calls wait until the next business day for a callback—creating high drop-off risk to competing Austin cosmetic practices.</span>
-          </li>
-          <li>
-            <span class="gap-num">03</span>
-            <span><strong>No Automated Qualification or Booking:</strong> Lack of interactive smile-goal qualification, dental-anxiety/sedation flagging, and instant SMS/calendar booking forces staff into manual phone tag.</span>
-          </li>
-        </ul>
+        <h2>1. The 89+ Hour Weekend Conversion Gap (Thu 2:00 PM &rarr; Mon 8:00 AM)</h2>
+        <div class="gap-math">
+          <strong>Exact Schedule Math:</strong> Austin Dental Spa is open <strong>34 hours/week</strong> (Mon–Wed 8 AM–5 PM, Thu 7 AM–2 PM) and closed <strong>134 hours/week</strong> (79.8% of the week)—including an uninterrupted <strong>90-hour (89+ hr) weekend window from Thursday 2:00 PM to Monday 8:00 AM</strong>. High-intent patients researching DURAthin&reg; porcelain veneers, smile makeovers, or sedation dentistry on Friday, Saturday, or Sunday hit voicemail on <strong>(512) 452-9296</strong> or a static contact form, giving competing Austin cosmetic practices a 3-day head start.
+          <div class="hours-strip">
+            <span class="day-pill">Mon 8am–5pm</span>
+            <span class="day-pill">Tue 8am–5pm</span>
+            <span class="day-pill">Wed 8am–5pm</span>
+            <span class="day-pill">Thu 7am–2pm</span>
+            <span class="day-pill closed">Thu 2pm+ Closed</span>
+            <span class="day-pill closed">Fri Closed</span>
+            <span class="day-pill closed">Sat Closed</span>
+            <span class="day-pill closed">Sun Closed</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Section 2: Multi-Doctor Routing Workflow -->
+      <div class="section">
+        <h2>2. Automated Multi-Doctor Triage &amp; Spa-Comfort Intake</h2>
+        <div class="routing-grid">
+          <div class="doc-card">
+            <div class="doc-name">Dr. Mark Sweeney, DDS</div>
+            <div class="doc-role">Founder &bull; Practicing Since 1979</div>
+            <div class="doc-focus">
+              <strong>Auto-Routed Cases:</strong> DURAthin&reg; minimal-prep porcelain veneers, full smile makeovers, and IV/oral sedation dentistry for high-anxiety cosmetic patients.
+            </div>
+          </div>
+          <div class="doc-card">
+            <div class="doc-name">Dr. Krista Froehlich, DDS</div>
+            <div class="doc-role">Cosmetic &amp; Implant Dentistry</div>
+            <div class="doc-focus">
+              <strong>Auto-Routed Cases:</strong> Invisalign clear aligners, porcelain veneers, smile makeovers, and dental implant consultations.
+            </div>
+          </div>
+          <div class="doc-card">
+            <div class="doc-name">Dr. Elaheh &ldquo;Ela&rdquo; Askari, DMD</div>
+            <div class="doc-role">Comprehensive &amp; Digital Care</div>
+            <div class="doc-focus">
+              <strong>Auto-Routed Cases:</strong> CEREC single-visit crowns, 3D digital scanning, TruDenta evaluations, and comprehensive restorative care.
+            </div>
+          </div>
+        </div>
+        <div class="spa-note">
+          <strong>Signature Spa Differentiators Built Into Every Chat:</strong> Whenever a patient mentions dental fear or discomfort, the AI Smile Concierge immediately reassures them with Austin Dental Spa&rsquo;s <strong>complimentary hand, arm, and foot massages by a licensed massage therapist, warm blankets, aromatherapy, and full sedation options</strong>—then books directly into open <strong>Mon–Thu</strong> consultation windows.
+        </div>
       </div>
 
       <!-- Roadmap + Pricing -->
       <div class="two-col">
         <div>
-          <h2>2. Turnkey 14-Day Deployment Roadmap</h2>
+          <h2>3. Turnkey 14-Day Deployment Roadmap</h2>
           <div class="roadmap-box">
             <div class="week-block">
-              <span class="week-tag">Week 1 • Build &amp; Integration (Days 1–7)</span>
+              <span class="week-tag">Week 1 &bull; Build &amp; Doctor Routing (Days 1–7)</span>
               <ul>
-                <li>Train custom 24/7 AI Smile Concierge on Austin Dental Spa’s services (DURAthin veneers, smile makeovers, Invisalign, sedation dentistry, whitening) and clinical tone.</li>
-                <li>Configure Missed-Call Text-Back (engages unanswered calls via SMS within 15 seconds).</li>
-                <li>Connect consultation calendar &amp; front-desk CRM/PMS handoff summaries.</li>
+                <li>Train 24/7 AI Smile Concierge on Austin Dental Spa&rsquo;s clinical voice, DURAthin&reg; veneers, CEREC, Invisalign, TruDenta, sedation, and spa amenities.</li>
+                <li>Configure multi-doctor routing (Dr. Sweeney, Dr. Froehlich, Dr. Askari) and Mon–Thu slot booking.</li>
+                <li>Enable Missed-Call Text-Back on <strong>(512) 452-9296</strong> to capture Thu 2 PM–Mon 8 AM callers within 15 seconds.</li>
               </ul>
             </div>
             <div class="week-block">
-              <span class="week-tag">Week 2 • QA &amp; Go-Live (Days 8–14)</span>
+              <span class="week-tag">Week 2 &bull; QA &amp; Go-Live (Days 8–14)</span>
               <ul>
-                <li>Run edge-case testing (pricing guardrails, anxious-patient empathy, sedation triage).</li>
-                <li>15-minute front-desk walkthrough &amp; live launch on austindentalspa.com.</li>
-                <li>Activate weekly lead-recovery &amp; booked-consultation reporting.</li>
+                <li>Stress-test pricing guardrails, anxious-patient empathy, and CRM Triage Card handoff for Monday 8 AM front-desk readiness.</li>
+                <li>15-minute team walkthrough &amp; live deployment on austindentalspa.com.</li>
+                <li>Activate weekly weekend-lead recovery &amp; booked-consult reporting.</li>
               </ul>
             </div>
           </div>
         </div>
 
         <div>
-          <h2>3. Transparent Pilot Investment</h2>
+          <h2>4. Transparent Pilot Investment</h2>
           <div class="pricing-box">
             <div class="pricing-title">Managed AI Concierge Pilot</div>
             <div class="price-row">
@@ -470,14 +575,14 @@
               <strong>$2,500 / mo</strong>
             </div>
             <div class="pricing-footnote">
-              Includes 24/7 web Smile Concierge, missed-call SMS text-back, calendar/CRM routing, ongoing prompt tuning, and monthly ROI reporting. Month-to-month after 30-day pilot—recovering a single veneer or Invisalign case covers the entire monthly investment.
+              Includes 24/7 web Smile Concierge, Thu 2 PM–Mon 8 AM missed-call SMS text-back, 3-doctor routing, Mon–Thu calendar sync, and monthly ROI reporting. Month-to-month after 30-day pilot—recovering a single weekend DURAthin&reg; veneer or Invisalign case covers the entire monthly investment.
             </div>
           </div>
         </div>
       </div>
 
       <div class="footer-bar">
-        <span>Prepared exclusively for Austin Dental Spa • Validated against live website intake flow</span>
+        <span>Prepared exclusively for Austin Dental Spa &bull; 3305 Northland Dr, Suite #515, Austin, TX 78731</span>
         <button class="print-btn" type="button" onclick="window.print()">Print / Save as PDF</button>
       </div>
     </div>
