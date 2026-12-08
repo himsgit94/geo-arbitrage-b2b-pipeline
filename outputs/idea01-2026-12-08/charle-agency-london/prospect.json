@@ -1,0 +1,31 @@
+{
+  "niche_id": "shopify-plus-cro-retention-agencies-uk",
+  "prospects": [
+    {
+      "slug": "charle-agency-london",
+      "company_name": "Charle Agency",
+      "website": "https://www.charleagency.com",
+      "location": "London",
+      "country": "United Kingdom",
+      "services": [
+        "Shopify and Shopify Plus bespoke store design",
+        "Shopify Plus migrations and custom development",
+        "Conversion rate optimisation (CRO) and UX audits",
+        "Klaviyo email and SMS retention marketing",
+        "Ongoing Shopify retainer support and growth programmes"
+      ],
+      "contact_channels": {
+        "email": "hello@charleagency.com",
+        "contact_page": "https://www.charleagency.com/contact/",
+        "phone": null,
+        "decision_maker": "Nicholas (Nic) Dunn, Founder & CEO; Andre De Gaye, Sales Director"
+      },
+      "observable_gaps": [
+        "High-value retainers in UK beauty, skincare, wellness and fashion require consistent outbound pipeline beyond inbound enquiries and referrals",
+        "Manual prospecting for independent UK Shopify brands with specific CRO, bundle, subscription and Klaviyo gaps consumes senior sales bandwidth",
+        "Generic ecommerce databases lack tailored storefront observations and ready-to-send pitch angles aligned with Charle's 111SKIN, CleanCo and Cambridge Satchel case studies"
+      ],
+      "evidence_notes": "Confirmed via charleagency.com: London-based Shopify and Shopify Plus partner led by Founder & CEO Nicholas (Nic) Dunn and Sales Director Andre De Gaye, reachable at hello@charleagency.com. Portfolio includes 111SKIN (+46% conversion rate), CleanCo (+44% LTV), Candy Kittens (+182% conversion rate), and Cambridge Satchel (+52% organic traffic). Ideal buyer for weekly pre-researched UK/US DTC brand lead sheets."
+    }
+  ]
+}

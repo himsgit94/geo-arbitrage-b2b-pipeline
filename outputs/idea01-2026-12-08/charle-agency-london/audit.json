@@ -1,0 +1,27 @@
+{
+  "slug": "charle-agency-london",
+  "company_name": "Charle Agency",
+  "icp_score": 91,
+  "qualified": true,
+  "score_breakdown": {
+    "geo_ticket_fit": 28,
+    "automation_gap": 26,
+    "reachability": 18,
+    "demo_wow_factor": 19
+  },
+  "top_pain_points": [
+    "Sales Director and founder time spent manually hunting qualified UK beauty, skincare, wellness and fashion Shopify brands instead of closing retainers",
+    "Unfiltered lead lists lack store-level CRO, subscription, and Klaviyo observations needed to earn replies from busy DTC founders",
+    "Irregular outbound cadence between major Shopify Plus builds creates avoidable pipeline valleys"
+  ],
+  "estimated_monthly_leak_usd": 10000,
+  "recommended_retainer_usd": 1500,
+  "recommended_setup_fee_usd": 0,
+  "micro_demo_concept": "Live interactive sample lead sheet of 10 real, verified independent UK beauty, skincare, wellness and fashion DTC brands on Shopify, complete with clickable URLs, observed CRO/subscription/Klaviyo opportunities, public contact channels, tailored pitch angles, and 1-click CSV export.",
+  "deliverable_scope_14_days": [
+    "Deliver 10-brand bespoke UK DTC sample lead sheet immediately for zero-friction evaluation",
+    "Align on Charle's exact ICP filters (revenue band, Shopify vs Shopify Plus, vertical mix, UK/US split, exclusion list)",
+    "Ship first full Monday batch of 25-50 verified DTC brands with store-level CRO/Klaviyo notes and 1-sentence outreach hooks",
+    "Refine scoring criteria and contact channels based on Andre and Nic's first-week reply feedback"
+  ]
+}

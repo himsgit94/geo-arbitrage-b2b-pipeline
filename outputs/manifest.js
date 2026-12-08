@@ -2,10 +2,259 @@ window.PIPELINE_MANIFEST = {
     "usd_to_inr":  84,
     "runs":  [
                  {
+                     "run_id":  "idea01-2026-12-08",
+                     "created_at":  "2026-12-08T14:08:00",
+                     "niche_id":  "idea_01_agency_lead_engine",
+                     "niche_label":  "Idea #1: Done-For-You Agency Lead Engine (30 Real Leads)",
+                     "deliverable_type":  "10 Real Verified Leads + CSV per Agency",
+                     "engine":  "dynamic-playbook-01",
+                     "scouted_count":  3,
+                     "qualified_count":  3,
+                     "items":  [
+                                   {
+                                       "slug":  "the-food-brand-guys-london",
+                                       "prospect":  {
+                                                        "slug":  "the-food-brand-guys-london",
+                                                        "company_name":  "The Food Brand Guys",
+                                                        "website":  "https://thefoodbrandguys.com",
+                                                        "location":  "London",
+                                                        "country":  "United Kingdom",
+                                                        "services":  [
+                                                                         "Food and drink brand strategy",
+                                                                         "Brand identity design",
+                                                                         "Retail-ready packaging design",
+                                                                         "Brand positioning (Your Brand Platform)"
+                                                                     ],
+                                                        "contact_channels":  {
+                                                                                 "email":  "hello@thefoodbrandguys.com",
+                                                                                 "contact_page":  "https://thefoodbrandguys.com",
+                                                                                 "phone":  null,
+                                                                                 "decision_maker":  "Paul and Andy (Co-Founders)"
+                                                                             },
+                                                        "observable_gaps":  [
+                                                                                "Boutique founder-led studio relies heavily on inbound enquiries and referrals rather than a repeatable weekly outbound pipeline of emerging UK challenger brands",
+                                                                                "Manual discovery of small-batch UK food and drink startups transitioning from D2C and farm shops to national retail takes hours of founder time every week",
+                                                                                "High-fit independent UK producers (kombucha, artisan condiments, craft chocolate, granola, specialty coffee) are fragmented across local directories and social channels with no consolidated weekly brief"
+                                                                            ],
+                                                        "evidence_notes":  "Certified B Corp independent creative studio based at Somerset House in London, led by co-founders Paul and Andy with 20+ years of experience. Specialises exclusively in positioning, identity, and retail-ready packaging for ambitious UK food and drink challenger brands through their Your Brand Platform process."
+                                                    },
+                                       "audit":  {
+                                                     "slug":  "the-food-brand-guys-london",
+                                                     "company_name":  "The Food Brand Guys",
+                                                     "icp_score":  92,
+                                                     "qualified":  true,
+                                                     "score_breakdown":  {
+                                                                             "geo_ticket_fit":  29,
+                                                                             "automation_gap":  26,
+                                                                             "reachability":  19,
+                                                                             "demo_wow_factor":  18
+                                                                         },
+                                                     "top_pain_points":  [
+                                                                             "Founders Paul and Andy spend senior creative hours hunting for emerging UK food and drink brands ready to invest in retail packaging instead of pitching and delivering client work",
+                                                                             "Feast-or-famine referral flow makes it harder to keep their Your Brand Platform sprint calendar consistently booked with high-fit UK challengers",
+                                                                             "Generic B2B lead lists miss the nuance of packaging readiness, B Corp alignment, and whether a small-batch producer is actively scaling into UK grocers"
+                                                                         ],
+                                                     "estimated_monthly_leak_usd":  8000,
+                                                     "recommended_retainer_usd":  1200,
+                                                     "recommended_setup_fee_usd":  0,
+                                                     "micro_demo_concept":  "Live Sample Lead Sheet containing 10 real, verified independent UK food and drink challenger brands across kombucha, artisan sauces, bean-to-bar chocolate, granola, and specialty coffee, complete with observed packaging opportunities, public contacts, and ready-to-send pitch angles plus 1-click CSV export.",
+                                                     "deliverable_scope_14_days":  [
+                                                                                       "Deliver the free 10-brand UK food and drink challenger sample sheet for immediate founder review",
+                                                                                       "Align on exact ideal client filters (category priorities, UK regions, B Corp/sustainability ethos, and retail stage)",
+                                                                                       "Launch weekly Monday delivery of 25-50 researched UK challenger brands with verified websites, packaging observations, public contacts, and tailored pitch openers",
+                                                                                       "Provide clean CSV and searchable web sheet format ready for immediate outreach by Paul and Andy"
+                                                                                   ]
+                                                 },
+                                       "outreach":  {
+                                                        "slug":  "the-food-brand-guys-london",
+                                                        "company_name":  "The Food Brand Guys",
+                                                        "email_1":  {
+                                                                        "subject":  "10 UK food \u0026 drink brands for The Food Brand Guys",
+                                                                        "body":  "Hi Paul and Andy,\n\nI was looking at The Food Brand Guys\u0027 work with UK food and drink challengers and ran a small research pipeline tailored to your niche.\n\nI pulled 10 real independent UK brands (kombucha, hot sauces, bean-to-bar chocolate, granola, and specialty coffee) that look ready for a packaging or brand refresh, along with public contacts and a quick pitch angle for each.\n\nHappy to send the sheet over, completely free to use either way. Worth a look?\n\nBest,\nHimanshu"
+                                                                    },
+                                                        "followup_1":  {
+                                                                           "subject":  "Re: 10 UK food \u0026 drink brands for The Food Brand Guys",
+                                                                           "body":  "Hi Paul and Andy,\n\nJust floating this back up in case it got buried in the inbox.\n\nThe 10-brand sheet includes London and regional UK challengers like Twisted Kombucha, Husk \u0026 Honey, Dormouse Chocolates, and Life Blood, with each brand\u0027s website, public contact, and a short packaging angle.\n\nNo strings attached at all. Would you like me to send the link and CSV over?\n\nBest,\nHimanshu"
+                                                                       },
+                                                        "followup_2":  {
+                                                                           "subject":  "Closing the loop on the UK challenger brand list",
+                                                                           "body":  "Hi Paul and Andy,\n\nLast quick note from me so I do not crowd your inbox.\n\nIf you ever want a fresh weekly sheet of 25 to 50 researched UK food and drink challenger brands delivered every Monday (to save you both hours of prospecting), feel free to reply any time and I will send the sample over.\n\nWishing you both a great week at Somerset House.\n\nBest,\nHimanshu"
+                                                                       },
+                                                        "dm_short":  "Hi Paul and Andy, loved your work with UK food and drink challenger brands. I ran a quick research pipeline for your niche and pulled 10 real independent UK brands (kombucha, craft chocolate, granola, hot sauces) with packaging angles and public contacts. Happy to share the sheet free to use either way if helpful? - Himanshu",
+                                                        "loom_script_60s":  "Hi Paul and Andy, Himanshu here. I took a look at The Food Brand Guys and your focus on helping UK food and drink challengers stand out on shelf. Instead of pitching you anything cold, I ran a small research workflow tailored to your exact niche and put together a live sample sheet of 10 real independent UK brands, including London makers like Twisted Kombucha and Husk \u0026 Honey alongside regional challengers like Dormouse Chocolates and Life Blood. On screen here you can filter by category, click straight through to each brand\u0027s site, see the specific packaging or retail-readiness angle we spotted, grab the public contact, and download the whole thing as a CSV in one click. You are welcome to use these 10 leads completely free. If getting a fresh sheet of 25 to 50 researched UK challenger brands like this every Monday would save you both hours of prospecting, just reply and we can tailor the filters to your ideal brief. Cheers!"
+                                                    },
+                                       "files":  {
+                                                     "sample_html":  "../outputs/idea01-2026-12-08/the-food-brand-guys-london/sample.html",
+                                                     "leads_csv":  "../outputs/idea01-2026-12-08/the-food-brand-guys-london/leads.csv"
+                                                 },
+                                       "status":  "pending"
+                                   },
+                                   {
+                                       "slug":  "charle-agency-london",
+                                       "prospect":  {
+                                                        "slug":  "charle-agency-london",
+                                                        "company_name":  "Charle Agency",
+                                                        "website":  "https://www.charleagency.com",
+                                                        "location":  "London",
+                                                        "country":  "United Kingdom",
+                                                        "services":  [
+                                                                         "Shopify and Shopify Plus bespoke store design",
+                                                                         "Shopify Plus migrations and custom development",
+                                                                         "Conversion rate optimisation (CRO) and UX audits",
+                                                                         "Klaviyo email and SMS retention marketing",
+                                                                         "Ongoing Shopify retainer support and growth programmes"
+                                                                     ],
+                                                        "contact_channels":  {
+                                                                                 "email":  "hello@charleagency.com",
+                                                                                 "contact_page":  "https://www.charleagency.com/contact/",
+                                                                                 "phone":  null,
+                                                                                 "decision_maker":  "Nicholas (Nic) Dunn, Founder \u0026 CEO; Andre De Gaye, Sales Director"
+                                                                             },
+                                                        "observable_gaps":  [
+                                                                                "High-value retainers in UK beauty, skincare, wellness and fashion require consistent outbound pipeline beyond inbound enquiries and referrals",
+                                                                                "Manual prospecting for independent UK Shopify brands with specific CRO, bundle, subscription and Klaviyo gaps consumes senior sales bandwidth",
+                                                                                "Generic ecommerce databases lack tailored storefront observations and ready-to-send pitch angles aligned with Charle\u0027s 111SKIN, CleanCo and Cambridge Satchel case studies"
+                                                                            ],
+                                                        "evidence_notes":  "Confirmed via charleagency.com: London-based Shopify and Shopify Plus partner led by Founder \u0026 CEO Nicholas (Nic) Dunn and Sales Director Andre De Gaye, reachable at hello@charleagency.com. Portfolio includes 111SKIN (+46% conversion rate), CleanCo (+44% LTV), Candy Kittens (+182% conversion rate), and Cambridge Satchel (+52% organic traffic). Ideal buyer for weekly pre-researched UK/US DTC brand lead sheets."
+                                                    },
+                                       "audit":  {
+                                                     "slug":  "charle-agency-london",
+                                                     "company_name":  "Charle Agency",
+                                                     "icp_score":  91,
+                                                     "qualified":  true,
+                                                     "score_breakdown":  {
+                                                                             "geo_ticket_fit":  28,
+                                                                             "automation_gap":  26,
+                                                                             "reachability":  18,
+                                                                             "demo_wow_factor":  19
+                                                                         },
+                                                     "top_pain_points":  [
+                                                                             "Sales Director and founder time spent manually hunting qualified UK beauty, skincare, wellness and fashion Shopify brands instead of closing retainers",
+                                                                             "Unfiltered lead lists lack store-level CRO, subscription, and Klaviyo observations needed to earn replies from busy DTC founders",
+                                                                             "Irregular outbound cadence between major Shopify Plus builds creates avoidable pipeline valleys"
+                                                                         ],
+                                                     "estimated_monthly_leak_usd":  10000,
+                                                     "recommended_retainer_usd":  1500,
+                                                     "recommended_setup_fee_usd":  0,
+                                                     "micro_demo_concept":  "Live interactive sample lead sheet of 10 real, verified independent UK beauty, skincare, wellness and fashion DTC brands on Shopify, complete with clickable URLs, observed CRO/subscription/Klaviyo opportunities, public contact channels, tailored pitch angles, and 1-click CSV export.",
+                                                     "deliverable_scope_14_days":  [
+                                                                                       "Deliver 10-brand bespoke UK DTC sample lead sheet immediately for zero-friction evaluation",
+                                                                                       "Align on Charle\u0027s exact ICP filters (revenue band, Shopify vs Shopify Plus, vertical mix, UK/US split, exclusion list)",
+                                                                                       "Ship first full Monday batch of 25-50 verified DTC brands with store-level CRO/Klaviyo notes and 1-sentence outreach hooks",
+                                                                                       "Refine scoring criteria and contact channels based on Andre and Nic\u0027s first-week reply feedback"
+                                                                                   ]
+                                                 },
+                                       "outreach":  {
+                                                        "slug":  "charle-agency-london",
+                                                        "company_name":  "Charle Agency",
+                                                        "email_1":  {
+                                                                        "subject":  "10 UK skincare, wellness \u0026 fashion Shopify brands for Charle",
+                                                                        "body":  "Hi Nic,\n\nBig fan of the Shopify Plus work Charle did for 111SKIN and CleanCo.\n\nI put together a quick sheet of 10 independent UK skincare, wellness and fashion Shopify brands (including By Sarah London, Bare Biology and UpCircle Beauty) with a specific CRO, subscription or Klaviyo angle for each.\n\nHappy to send the CSV over for Andre and the team to use either way, no strings attached. Want me to drop the link?\n\nCheers,\nHimanshu"
+                                                                    },
+                                                        "followup_1":  {
+                                                                           "subject":  "Re: 10 UK skincare, wellness \u0026 fashion Shopify brands for Charle",
+                                                                           "body":  "Hi Nic,\n\nJust floating this back up in case it got buried. The 10-brand sheet is ready to download as a CSV (brands like Ancient + Brave, Deviant Skincare and Minga London) with public contacts and a one-line pitch angle tied to your case studies.\n\nShould I send it over here or forward it straight to Andre?\n\nBest,\nHimanshu"
+                                                                       },
+                                                        "followup_2":  {
+                                                                           "subject":  "Closing the loop on the UK DTC brand sheet",
+                                                                           "body":  "Hi Nic,\n\nLast quick note on this. If your team is already heads-down on client builds, no worries at all. I will leave the 10-brand UK Shopify list here if you ever want a few warm CRO or Klaviyo outreach targets for a quiet week.\n\nAll the best with the rest of the quarter,\nHimanshu"
+                                                                       },
+                                                        "dm_short":  "Hi Nic - put together a free 10-brand CSV of independent UK skincare, wellness \u0026 fashion Shopify stores (e.g. Bare Biology, UpCircle Beauty, Minga London) with CRO/Klaviyo pitch notes tailored for Charle. Happy to send it over for Andre \u0026 the team to use either way if helpful?",
+                                                        "loom_script_60s":  "Hi Nic and Andre, Himanshu here. I took a look at Charle\u0027s work on 111SKIN, CleanCo and Billionaire Boys Club, and put together a live 10-brand sample sheet of independent UK Shopify brands that fit your exact sweet spot. On screen you can filter by skincare, wellness or fashion, click straight into stores like By Sarah London, Bare Biology, Ancient + Brave and Minga London, and see the specific CRO, subscription or Klaviyo retention angle plus a public contact for each. You can also export the whole sheet to CSV in one click. Feel free to hand these 10 straight to your outbound team. If you want a fresh batch of 25 to 50 researched UK or US DTC brands every Monday morning, it is GBP 795 a month, cancel anytime. Just reply and I will send the sheet link."
+                                                    },
+                                       "files":  {
+                                                     "sample_html":  "../outputs/idea01-2026-12-08/charle-agency-london/sample.html",
+                                                     "leads_csv":  "../outputs/idea01-2026-12-08/charle-agency-london/leads.csv"
+                                                 },
+                                       "status":  "pending"
+                                   },
+                                   {
+                                       "slug":  "groie-austin",
+                                       "prospect":  {
+                                                        "slug":  "groie-austin",
+                                                        "company_name":  "Groie",
+                                                        "website":  "https://groie.io",
+                                                        "location":  "Austin, TX",
+                                                        "country":  "United States",
+                                                        "services":  [
+                                                                         "B2B SaaS product marketing and messaging",
+                                                                         "Founder-led GTM positioning and strategy",
+                                                                         "Bottom-of-funnel AI SEO and AEO",
+                                                                         "Demand generation and paid marketing",
+                                                                         "SaaS website design and conversion optimization"
+                                                                     ],
+                                                        "contact_channels":  {
+                                                                                 "email":  "aabha@groie.io",
+                                                                                 "contact_page":  "https://www.groie.io",
+                                                                                 "phone":  null,
+                                                                                 "decision_maker":  "Aabha Tiwari (Founder) \u0026 Anwesha Roy (Co-Founder)"
+                                                                             },
+                                                        "observable_gaps":  [
+                                                                                "Boutique 2-founder studio launched in 2025 with high-touch embedded client work, leaving limited founder bandwidth for weekly outbound prospecting",
+                                                                                "Ideal clients (Seed and Series A B2B SaaS startups) raise rounds continuously across Austin, SF, and NYC, requiring structured weekly tracking to catch positioning and SEO gaps early",
+                                                                                "High-value retainers depend on timely, product-specific outreach angles rather than generic agency cold emails"
+                                                                            ],
+                                                        "evidence_notes":  "Verified via site:groie.io, Clutch, The Org, and press coverage: Groie is an Austin, TX B2B SaaS product marketing studio founded in 2025 by Aabha Tiwari (aabha@groie.io) and Anwesha Roy, focusing on pre-seed to Series A positioning, GTM strategy, AI SEO/AEO, and demand generation."
+                                                    },
+                                       "audit":  {
+                                                     "slug":  "groie-austin",
+                                                     "company_name":  "Groie",
+                                                     "icp_score":  90,
+                                                     "qualified":  true,
+                                                     "score_breakdown":  {
+                                                                             "geo_ticket_fit":  28,
+                                                                             "automation_gap":  26,
+                                                                             "reachability":  18,
+                                                                             "demo_wow_factor":  18
+                                                                         },
+                                                     "top_pain_points":  [
+                                                                             "Founder-led boutique studio model means Aabha and Anwesha split time between embedded client delivery and building their own sales pipeline",
+                                                                             "Finding newly funded Seed and Series A B2B SaaS startups with clear homepage positioning or bottom-of-funnel SEO/AEO gaps takes 8-12 hours of manual research every week",
+                                                                             "Generic lead lists lack observable product-marketing angles, causing low reply rates when pitching technical SaaS founders"
+                                                                         ],
+                                                     "estimated_monthly_leak_usd":  12000,
+                                                     "recommended_retainer_usd":  1500,
+                                                     "recommended_setup_fee_usd":  0,
+                                                     "micro_demo_concept":  "A clean, interactive Live Sample Lead Sheet featuring 10 real, verified Seed and Series A US B2B SaaS startups (including 2 in Austin, TX) with clickable URLs, observed positioning/SEO/AEO opportunities, public founder contacts, tailored 1-sentence pitch angles, and 1-click CSV export.",
+                                                     "deliverable_scope_14_days":  [
+                                                                                       "Calibrate exact ICP filters with Aabha and Anwesha (stage, funding recency, SaaS vertical, and target buyer persona)",
+                                                                                       "Deliver first weekly researched batch of 25-50 verified Seed and Series A US B2B SaaS prospects every Monday with observed positioning, AEO/SEO, and conversion gaps",
+                                                                                       "Include founder/GTM contact channels and ready-to-send 1-sentence pitch angles tailored to Groie\u0027s embedded product marketing offer",
+                                                                                       "Provide clean CSV export and hosted filterable web sheet ready for immediate outreach or CRM import"
+                                                                                   ]
+                                                 },
+                                       "outreach":  {
+                                                        "slug":  "groie-austin",
+                                                        "company_name":  "Groie",
+                                                        "email_1":  {
+                                                                        "subject":  "10 funded US B2B SaaS leads for Groie (2 in Austin)",
+                                                                        "body":  "Hi Aabha,\n\nI saw Groie\u0027s work helping Seed and Series A B2B SaaS teams fix positioning and bottom-of-funnel AEO.\n\nI put together a quick sheet of 10 recently funded US SaaS startups (including Bruno and Gyde right in Austin) with specific positioning or comparison-page angles you can use right away. No strings attached, happy to send the link over if you want to look.\n\nWorth sharing?\n\nBest,\nHimanshu"
+                                                                    },
+                                                        "followup_1":  {
+                                                                           "subject":  "Re: 10 funded US B2B SaaS leads for Groie (2 in Austin)",
+                                                                           "body":  "Hi Aabha,\n\nQuick bump in case this got buried. The sheet has 10 verified Seed and Series A SaaS startups (Bruno, Gyde, Zip Security, PointFive, Taxwire, and 5 others) with founder contacts and 1-line pitch angles tailored to Groie\u0027s product marketing and AEO work.\n\nFeel free to keep and use the list either way. Want me to drop the link here?\n\nBest,\nHimanshu"
+                                                                       },
+                                                        "followup_2":  {
+                                                                           "subject":  "Closing the loop on the Austin + US SaaS sheet",
+                                                                           "body":  "Hi Aabha,\n\nLast note from me so I do not clutter your inbox. If you and Anwesha ever want 25-50 freshly researched Seed/Series A SaaS prospects with positioning and SEO angles delivered every Monday, I run that for boutique B2B agencies starting at $1,000/mo (cancel anytime).\n\nHappy to send the free 10-startup sample whenever it is useful. Wishing you both a strong quarter at Groie.\n\nBest,\nHimanshu"
+                                                                       },
+                                                        "dm_short":  "Hi Aabha, saw Groie\u0027s focus on Seed/Series A SaaS positioning and AEO. I researched 10 recently funded US SaaS startups (including Bruno and Gyde in Austin) with specific comparison-page and positioning angles Groie could pitch. Happy to share the sheet free to use either way if helpful.",
+                                                        "loom_script_60s":  "Hey Aabha and Anwesha, Himanshu here. I looked at Groie\u0027s focus on embedded product marketing, positioning, and AI SEO for Seed and Series A B2B SaaS teams, so I put together a live sample sheet of 10 real US startups that fit your exact sweet spot. Two are right in Austin, Bruno and Gyde, plus recent Seed and Series A teams like Zip Security, PointFive, Taxwire, and Inscope. For each one I included their live URL, founder contact channel, the specific positioning or bottom-of-funnel comparison SEO gap I noticed, and a one-sentence pitch angle you can send today. You can search, filter by city, or export the CSV in one click. It is yours to use either way. If you ever want 25 to 50 freshly researched prospects like this every Monday, just reply and we can set up your filters."
+                                                    },
+                                       "files":  {
+                                                     "sample_html":  "../outputs/idea01-2026-12-08/groie-austin/sample.html",
+                                                     "leads_csv":  "../outputs/idea01-2026-12-08/groie-austin/leads.csv"
+                                                 },
+                                       "status":  "pending"
+                                   }
+                               ]
+                 },
+                 {
                      "run_id":  "batch-2026-12-08",
                      "created_at":  "2026-12-08T12:25:00",
                      "niche_id":  "us_uk_medspa_dental",
-                     "niche_label":  "Batch #2 - Growth-Intent UK Clinics (£595 / $750 mo)",
+                     "niche_label":  "Legacy Batch #2 - UK Clinics",
+                     "deliverable_type":  "Interactive Preview + 1-Page Brief",
                      "engine":  "antigravity-v2-agent05-reviewed",
                      "scouted_count":  3,
                      "qualified_count":  3,
@@ -474,7 +723,8 @@ window.PIPELINE_MANIFEST = {
                      "run_id":  "pilot-2026-12-07",
                      "created_at":  "2026-12-07T23:06:00",
                      "niche_id":  "us_uk_medspa_dental",
-                     "niche_label":  "Batch #1 - US/UK Pilot Clinics",
+                     "niche_label":  "Legacy Batch #1 - US/UK Pilot Clinics",
+                     "deliverable_type":  "Interactive Preview + 1-Page Brief",
                      "engine":  "antigravity-hybrid-personalized",
                      "scouted_count":  3,
                      "qualified_count":  3,

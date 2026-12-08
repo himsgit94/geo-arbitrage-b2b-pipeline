@@ -1,0 +1,27 @@
+{
+  "slug": "the-food-brand-guys-london",
+  "company_name": "The Food Brand Guys",
+  "icp_score": 92,
+  "qualified": true,
+  "score_breakdown": {
+    "geo_ticket_fit": 29,
+    "automation_gap": 26,
+    "reachability": 19,
+    "demo_wow_factor": 18
+  },
+  "top_pain_points": [
+    "Founders Paul and Andy spend senior creative hours hunting for emerging UK food and drink brands ready to invest in retail packaging instead of pitching and delivering client work",
+    "Feast-or-famine referral flow makes it harder to keep their Your Brand Platform sprint calendar consistently booked with high-fit UK challengers",
+    "Generic B2B lead lists miss the nuance of packaging readiness, B Corp alignment, and whether a small-batch producer is actively scaling into UK grocers"
+  ],
+  "estimated_monthly_leak_usd": 8000,
+  "recommended_retainer_usd": 1200,
+  "recommended_setup_fee_usd": 0,
+  "micro_demo_concept": "Live Sample Lead Sheet containing 10 real, verified independent UK food and drink challenger brands across kombucha, artisan sauces, bean-to-bar chocolate, granola, and specialty coffee, complete with observed packaging opportunities, public contacts, and ready-to-send pitch angles plus 1-click CSV export.",
+  "deliverable_scope_14_days": [
+    "Deliver the free 10-brand UK food and drink challenger sample sheet for immediate founder review",
+    "Align on exact ideal client filters (category priorities, UK regions, B Corp/sustainability ethos, and retail stage)",
+    "Launch weekly Monday delivery of 25-50 researched UK challenger brands with verified websites, packaging observations, public contacts, and tailored pitch openers",
+    "Provide clean CSV and searchable web sheet format ready for immediate outreach by Paul and Andy"
+  ]
+}

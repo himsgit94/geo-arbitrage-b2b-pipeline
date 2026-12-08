@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>10 Real UK Food &amp; Drink Challenger Brands | Prepared for The Food Brand Guys</title>
+  <style>
+    :root {
+      --bg: #f8f7f4;
+      --surface: #ffffff;
+      --ink: #18181b;
+      --muted: #52525b;
+      --border: #e4e4e7;
+      --accent: #0f766e;
+      --accent-hover: #115e59;
+      --tag-bg: #f0fdfa;
+      --tag-ink: #115e59;
+      --radius: 12px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 32px 20px 56px;
+    }
+
+    header {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px;
+      margin-bottom: 20px;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: var(--tag-bg);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+
+    h1 {
+      margin: 0 0 10px;
+      font-size: clamp(22px, 3vw, 30px);
+      line-height: 1.25;
+      letter-spacing: -0.02em;
+    }
+
+    .subtitle {
+      margin: 0;
+      color: var(--muted);
+      font-size: 15px;
+      max-width: 760px;
+    }
+
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 18px;
+    }
+
+    .search-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      flex: 1 1 320px;
+    }
+
+    input[type="search"],
+    select {
+      padding: 10px 14px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      background: var(--surface);
+      color: var(--ink);
+      font-size: 14px;
+      outline: none;
+    }
+
+    input[type="search"] {
+      flex: 1 1 240px;
+      min-width: 200px;
+    }
+
+    input[type="search"]:focus,
+    select:focus {
+      border-color: var(--accent);
+    }
+
+    .actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .count-label {
+      font-size: 13px;
+      color: var(--muted);
+      font-weight: 500;
+    }
+
+    .btn-download {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 16px;
+      background: var(--accent);
+      color: #ffffff;
+      border: none;
+      border-radius: 8px;
+      font-size: 14px;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      transition: background 0.15s ease;
+    }
+
+    .btn-download:hover {
+      background: var(--accent-hover);
+    }
+
+    .table-wrap {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow-x: auto;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+      font-size: 14px;
+    }
+
+    thead th {
+      background: #f4f4f5;
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--border);
+      white-space: nowrap;
+    }
+
+    tbody td {
+      padding: 16px 14px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    tbody tr:last-child td {
+      border-bottom: none;
+    }
+
+    tbody tr:hover {
+      background: #fafafa;
+    }
+
+    .brand-name {
+      font-weight: 700;
+      color: var(--ink);
+      display: block;
+      margin-bottom: 4px;
+    }
+
+    .brand-link {
+      color: var(--accent);
+      text-decoration: none;
+      font-size: 13px;
+      word-break: break-word;
+    }
+
+    .brand-link:hover {
+      text-decoration: underline;
+    }
+
+    .location-text {
+      display: block;
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 4px;
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--tag-ink);
+      background: var(--tag-bg);
+      padding: 4px 8px;
+      border-radius: 6px;
+      white-space: nowrap;
+    }
+
+    .contact-cell {
+      font-size: 13px;
+      word-break: break-word;
+    }
+
+    .empty-state {
+      padding: 36px 20px;
+      text-align: center;
+      color: var(--muted);
+      display: none;
+    }
+
+    footer {
+      margin-top: 24px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px 24px;
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    footer strong {
+      color: var(--ink);
+    }
+
+    @media (max-width: 860px) {
+      .table-wrap {
+        background: transparent;
+        border: none;
+        overflow: visible;
+      }
+
+      table, thead, tbody, th, td, tr {
+        display: block;
+      }
+
+      thead {
+        display: none;
+      }
+
+      tbody tr {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: var(--radius);
+        padding: 16px;
+        margin-bottom: 14px;
+      }
+
+      tbody tr:hover {
+        background: var(--surface);
+      }
+
+      tbody td {
+        border: none;
+        padding: 6px 0;
+      }
+
+      tbody td::before {
+        content: attr(data-label);
+        display: block;
+        font-size: 11px;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.04em;
+        color: var(--muted);
+        margin-bottom: 2px;
+      }
+
+      tbody td[data-label="Brand"]::before {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <span class="eyebrow">Live Sample Lead Sheet</span>
+      <h1>10 Real UK Food &amp; Drink Challenger Brands Researched for The Food Brand Guys</h1>
+      <p class="subtitle">
+        Prepared for Paul and Andy (Somerset House, London). Every brand below is an active, independent UK producer with a verified website, public contact channel, an observed packaging or retail-readiness opportunity, and a ready-to-use pitch angle.
+      </p>
+    </header>
+
+    <div class="toolbar">
+      <div class="search-group">
+        <input type="search" id="searchInput" placeholder="Filter by brand, city, category, or pitch keyword..." aria-label="Filter brands" />
+        <select id="categoryFilter" aria-label="Filter by category">
+          <option value="">All Categories</option>
+        </select>
+      </div>
+      <div class="actions">
+        <span class="count-label" id="resultCount">Showing 10 of 10 brands</span>
+        <a href="./leads.csv" download="the-food-brand-guys-10-uk-challenger-brands.csv" id="downloadCsvBtn" class="btn-download">
+          Download CSV
+        </a>
+      </div>
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th style="width: 17%;">Brand &amp; Location</th>
+            <th style="width: 14%;">Category</th>
+            <th style="width: 27%;">Observed Packaging / Brand Opportunity</th>
+            <th style="width: 16%;">Public Contact</th>
+            <th style="width: 26%;">Tailored Pitch Angle</th>
+          </tr>
+        </thead>
+        <tbody id="leadsBody"></tbody>
+      </table>
+      <div class="empty-state" id="emptyState">No matching brands found. Try clearing your search filter.</div>
+    </div>
+
+    <footer>
+      Prepared by <strong>Himanshu</strong>. If a weekly sheet like this (25-50 researched UK challenger brands every Monday) saves you and Andy hours of prospecting, plans start at <strong>&pound;795/mo ($1,000/mo)</strong> - cancel anytime.
+    </footer>
+  </div>
+
+  <script>
+    const LEADS = [
+      {
+        company: "Twisted Kombucha",
+        website: "https://twistedkombucha.co.uk",
+        location: "London, UK",
+        category: "Functional Drinks / Raw Kombucha",
+        opportunity: "Nutritionist-founded London microbrewery with strong gut-health credentials using classic small-batch glass bottle styling that could gain stronger 2-second chiller standout and flavour hierarchy for specialty grocers.",
+        contact: "lou@twistedkombucha.co.uk",
+        pitch: "Offer a retail-readiness packaging refresh that turns Lou's nutritionist credentials into instant shelf standout without losing the authentic London microbrewery feel."
+      },
+      {
+        company: "Life Blood",
+        website: "https://www.drinklifeblood.com",
+        location: "Aberdeen, Scotland",
+        category: "Craft Kombucha",
+        opportunity: "Hop-infused craft kombucha in 330ml cans with a bold zero-shortcut ethos; well placed to bridge D2C multipacks into UK retail with tighter range architecture and clearer functional cues on pack.",
+        contact: "support@drinklifeblood.com / IG @drinklifeblood",
+        pitch: "Pitch a brand platform and can-range architecture review to help Life Blood move smoothly from craft-beer-style D2C packs into national UK specialty grocers."
+      },
+      {
+        company: "Lazy Scientist Sauces",
+        website: "https://www.lazyscientistsauces.co.uk",
+        location: "Croydon, Greater London",
+        category: "Artisan Hot Sauces & Seasonings",
+        opportunity: "Small-batch producer spanning chilli sauces, BBQ rubs, and chilli salts with a playful name; clear opportunity to unify SKU labels into a cohesive, supermarket-ready condiment range.",
+        contact: "lazyscientistltd@gmail.com",
+        pitch: "Propose a unified packaging system across sauces, rubs, and salts that gives the Lazy Scientist name sharp shelf blocking in UK delis and food halls."
+      },
+      {
+        company: "Legendary Sauce Co.",
+        website: "https://legendarysaucecompany.co.uk",
+        location: "Cumbria (Lake District), UK",
+        category: "Small-Batch Hot Sauces",
+        opportunity: "Award-winning Lake District handmade hot sauce maker with fruit-infused scotch bonnet and habanero lines; festival-proven flavours ready for elevated typography, clearer heat signalling, and retail gift-pack presentation.",
+        contact: "sauce@legendarykitchen.co.uk",
+        pitch: "Pitch a retail-tier packaging elevation that puts Lake District provenance and clear flavour-and-heat cues front and centre for farm shops and national specialty grocers."
+      },
+      {
+        company: "The Condiments Kitchen",
+        website: "https://condimentskitchen.co.uk",
+        location: "West London (Ealing), UK",
+        category: "Artisan Condiments & Jams",
+        opportunity: "Family-run West London maker of savoury jams, olive jams, chutneys, and hot sauces stocked in farm shops and delis; clear glass jars with artisan labels could adopt a bolder challenger identity to stand apart from traditional farm-shop shelves.",
+        contact: "info@condimentskitchen.co.uk / 07921 525212",
+        pitch: "Offer a brand positioning and jar-label refresh that celebrates their distinctive savoury and olive jam range for upscale London delis."
+      },
+      {
+        company: "Juthan Chocolate",
+        website: "https://www.juthanchocolate.com",
+        location: "Woking, Surrey, UK",
+        category: "Bean-to-Bar Craft Chocolate",
+        opportunity: "Independent family-founded Surrey bean-to-bar startup making ethical single-origin chocolate; strong provenance and gifting appeal that can be scaled with a sharper visual brand world and unmistakable origin-led bar packaging.",
+        contact: "info@juthanchocolate.com",
+        pitch: "Pitch a brand identity and gifting-ready bar packaging upgrade that supports premium RRP in department stores and specialty stockists."
+      },
+      {
+        company: "Dormouse Chocolates",
+        website: "https://dormousechocolates.com",
+        location: "Manchester, UK",
+        category: "Bean-to-Bar Craft Chocolate",
+        opportunity: "Independent Manchester micro-lot bean-to-bar maker with minimalist single-origin paper wraps; as craft chocolate shelves grow more crowded, clearer flavour hierarchy and stronger brand recall can lift retail conversion while preserving sustainability.",
+        contact: "hello@dormousechocolates.co.uk",
+        pitch: "Propose a sustainable packaging evolution that amplifies Manchester craft heritage and makes single-origin tasting notes effortless to shop at shelf."
+      },
+      {
+        company: "Husk & Honey",
+        website: "https://huskandhoney.co.uk",
+        location: "Bermondsey, London, UK",
+        category: "Artisan Granola Bakery",
+        opportunity: "Bermondsey small-batch granola bakery with short supply chains and strong wholesale traction; ethical sourcing aligns naturally with a B Corp studio and could scale into wider UK retail with bolder front-of-pack propositioning.",
+        contact: "info@huskandhoney.co.uk / bakery@huskandhoney.co.uk",
+        pitch: "Reach out as fellow London B Corp-minded food brand builders offering a shelf-impact review to turn their Bermondsey bakery reputation into retail standout."
+      },
+      {
+        company: "Forthay Granola",
+        website: "https://forthaygranola.co.uk",
+        location: "Dursley, Gloucestershire, UK",
+        category: "Gluten-Free Artisan Granola",
+        opportunity: "Family-owned Cotswolds bakery hand-baking small-batch gluten-free granolas; the free-from breakfast aisle is heavily cluttered, creating room to reposition from local artisan staple to modern UK challenger breakfast brand.",
+        contact: "hello@forthaygranola.co.uk",
+        pitch: "Pitch a category-disrupting gluten-free pack refresh that moves Forthay beyond generic health-food cues and wins eye-level standout in UK grocers."
+      },
+      {
+        company: "Carnival Coffee Roasters",
+        website: "https://carnivalcoffee.co.uk",
+        location: "Penge, South East London, UK",
+        category: "Specialty Coffee Roaster",
+        opportunity: "Independent South East London roaster already investing in expressive illustrated bag artwork; as they expand beyond cafes and subscriptions, tighter roast and origin hierarchy can help convert first-time grocery shoppers.",
+        contact: "hey@carnivalcoffee.co.uk",
+        pitch: "Compliment their expressive mask artwork and offer a brand architecture and retail-readiness pass so their bags convert supermarket shoppers as well as cafe regulars."
+      }
+    ];
+
+    const leadsBody = document.getElementById("leadsBody");
+    const searchInput = document.getElementById("searchInput");
+    const categoryFilter = document.getElementById("categoryFilter");
+    const resultCount = document.getElementById("resultCount");
+    const emptyState = document.getElementById("emptyState");
+    const downloadCsvBtn = document.getElementById("downloadCsvBtn");
+
+    function escapeHtml(text) {
+      return String(text)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function populateCategories() {
+      const categories = Array.from(new Set(LEADS.map((item) => item.category))).sort();
+      categories.forEach((cat) => {
+        const opt = document.createElement("option");
+        opt.value = cat;
+        opt.textContent = cat;
+        categoryFilter.appendChild(opt);
+      });
+    }
+
+    function renderRows() {
+      const q = searchInput.value.trim().toLowerCase();
+      const cat = categoryFilter.value;
+
+      const filtered = LEADS.filter((item) => {
+        const matchesCat = !cat || item.category === cat;
+        const haystack = [
+          item.company,
+          item.website,
+          item.location,
+          item.category,
+          item.opportunity,
+          item.contact,
+          item.pitch
+        ].join(" ").toLowerCase();
+        return matchesCat && (!q || haystack.includes(q));
+      });
+
+      resultCount.textContent = "Showing " + filtered.length + " of " + LEADS.length + " brands";
+      emptyState.style.display = filtered.length === 0 ? "block" : "none";
+
+      leadsBody.innerHTML = filtered.map((item) => {
+        const cleanHost = item.website.replace(/^https?:\/\/(www\.)?/, "");
+        return (
+          "<tr>" +
+            '<td data-label="Brand">' +
+              '<span class="brand-name">' + escapeHtml(item.company) + "</span>" +
+              '<a class="brand-link" href="' + escapeHtml(item.website) + '" target="_blank" rel="noopener noreferrer">' + escapeHtml(cleanHost) + "</a>" +
+              '<span class="location-text">' + escapeHtml(item.location) + "</span>" +
+            "</td>" +
+            '<td data-label="Category"><span class="badge">' + escapeHtml(item.category) + "</span></td>" +
+            '<td data-label="Observed Opportunity">' + escapeHtml(item.opportunity) + "</td>" +
+            '<td data-label="Public Contact" class="contact-cell">' + escapeHtml(item.contact) + "</td>" +
+            '<td data-label="Tailored Pitch Angle">' + escapeHtml(item.pitch) + "</td>" +
+          "</tr>"
+        );
+      }).join("");
+    }
+
+    function csvEscape(value) {
+      const str = String(value);
+      if (str.includes(",") || str.includes('"') || str.includes("\n")) {
+        return '"' + str.replace(/"/g, '""') + '"';
+      }
+      return str;
+    }
+
+    function triggerBlobCsvDownload() {
+      const headers = [
+        "Company",
+        "Website",
+        "Location",
+        "Category",
+        "Observed_Opportunity",
+        "Contact_Channel",
+        "Tailored_Pitch_Angle"
+      ];
+      const rows = LEADS.map((item) => [
+        item.company,
+        item.website,
+        item.location,
+        item.category,
+        item.opportunity,
+        item.contact,
+        item.pitch
+      ].map(csvEscape).join(","));
+      const csvContent = headers.join(",") + "\n" + rows.join("\n") + "\n";
+      const blob = new Blob([csvContent], { type: "text/csv;charset=utf-8;" });
+      const url = URL.createObjectURL(blob);
+      const tempLink = document.createElement("a");
+      tempLink.href = url;
+      tempLink.download = "the-food-brand-guys-10-uk-challenger-brands.csv";
+      document.body.appendChild(tempLink);
+      tempLink.click();
+      document.body.removeChild(tempLink);
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+    }
+
+    downloadCsvBtn.addEventListener("click", function (event) {
+      event.preventDefault();
+      triggerBlobCsvDownload();
+    });
+
+    searchInput.addEventListener("input", renderRows);
+    categoryFilter.addEventListener("change", renderRows);
+
+    populateCategories();
+    renderRows();
+  </script>
+</body>
+</html>

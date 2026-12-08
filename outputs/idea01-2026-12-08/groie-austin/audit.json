@@ -1,0 +1,27 @@
+{
+  "slug": "groie-austin",
+  "company_name": "Groie",
+  "icp_score": 90,
+  "qualified": true,
+  "score_breakdown": {
+    "geo_ticket_fit": 28,
+    "automation_gap": 26,
+    "reachability": 18,
+    "demo_wow_factor": 18
+  },
+  "top_pain_points": [
+    "Founder-led boutique studio model means Aabha and Anwesha split time between embedded client delivery and building their own sales pipeline",
+    "Finding newly funded Seed and Series A B2B SaaS startups with clear homepage positioning or bottom-of-funnel SEO/AEO gaps takes 8-12 hours of manual research every week",
+    "Generic lead lists lack observable product-marketing angles, causing low reply rates when pitching technical SaaS founders"
+  ],
+  "estimated_monthly_leak_usd": 12000,
+  "recommended_retainer_usd": 1500,
+  "recommended_setup_fee_usd": 0,
+  "micro_demo_concept": "A clean, interactive Live Sample Lead Sheet featuring 10 real, verified Seed and Series A US B2B SaaS startups (including 2 in Austin, TX) with clickable URLs, observed positioning/SEO/AEO opportunities, public founder contacts, tailored 1-sentence pitch angles, and 1-click CSV export.",
+  "deliverable_scope_14_days": [
+    "Calibrate exact ICP filters with Aabha and Anwesha (stage, funding recency, SaaS vertical, and target buyer persona)",
+    "Deliver first weekly researched batch of 25-50 verified Seed and Series A US B2B SaaS prospects every Monday with observed positioning, AEO/SEO, and conversion gaps",
+    "Include founder/GTM contact channels and ready-to-send 1-sentence pitch angles tailored to Groie's embedded product marketing offer",
+    "Provide clean CSV export and hosted filterable web sheet ready for immediate outreach or CRM import"
+  ]
+}

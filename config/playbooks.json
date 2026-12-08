@@ -1,0 +1,70 @@
+{
+  "active_playbook": "idea_01_agency_lead_engine",
+  "usd_to_inr": 84,
+  "playbooks": {
+    "idea_01_agency_lead_engine": {
+      "id": "idea_01_agency_lead_engine",
+      "rank": 1,
+      "status": "active",
+      "name": "Idea #1: Done-For-You Client-Finding Engine for B2B Agencies",
+      "target_buyer": "Boutique US/UK/AU B2B Agencies (Shopify/E-com, Paid Ads, SEO, Web/App Dev, Branding)",
+      "real_problem": "Agency founders need 2-3 new $3k-$10k/mo retainer clients per quarter, hate manual prospecting, and cannot justify $5k/mo for a local SDR.",
+      "real_sample_deliverable": "10 REAL, verified target companies matching that agency's exact portfolio niche, with observable site/marketing gaps, contact channels, and custom pitch angles (live table + downloadable CSV).",
+      "pricing_tiers_usd": {
+        "starter_monthly": 1000,
+        "growth_monthly": 1500,
+        "setup_fee": 0
+      },
+      "fulfillment_model": "Run the automated multi-agent scout + enricher weekly and deliver 25-50 verified leads into their Google Sheet/CRM every Monday.",
+      "prompt_file": "prompts/playbook_01_agency_leads.md"
+    },
+    "idea_02_recruiter_hiring_radar": {
+      "id": "idea_02_recruiter_hiring_radar",
+      "rank": 2,
+      "status": "queued",
+      "name": "Idea #2: Live Hiring-Company Radar for Boutique Recruiting Firms",
+      "target_buyer": "US/UK/SG niche recruiting & executive search firms (Tech, Finance, Healthcare, Engineering)",
+      "real_problem": "Recruiters win placements by spotting companies struggling to fill hard roles first, before competing agencies call the hiring manager.",
+      "real_sample_deliverable": "10 REAL companies actively hiring hard-to-fill roles in the recruiter's exact vertical, with role links, urgency clues, and outreach angles (table + CSV).",
+      "pricing_tiers_usd": {
+        "starter_monthly": 1200,
+        "growth_monthly": 2000,
+        "setup_fee": 0
+      },
+      "fulfillment_model": "Weekly automated job-board + funding + hiring-signal radar delivered to Google Sheets/Slack.",
+      "prompt_file": "prompts/00_opportunity_scout.md"
+    },
+    "idea_03_ecom_competitor_intel": {
+      "id": "idea_03_ecom_competitor_intel",
+      "rank": 3,
+      "status": "queued",
+      "name": "Idea #3: Weekly Competitor Price, Bundle & Offer Tracker for DTC Brands",
+      "target_buyer": "US/UK/AU Shopify & DTC e-commerce brands ($1M-$20M/yr)",
+      "real_problem": "Founders and growth managers lose margin or conversion when competitors change pricing, launch bundles, or tweak free-shipping thresholds without them noticing.",
+      "real_sample_deliverable": "Live comparison sheet of 5 REAL direct competitors' SKU prices, bundles, promos, shipping thresholds, and positioning gaps (table + CSV).",
+      "pricing_tiers_usd": {
+        "starter_monthly": 800,
+        "growth_monthly": 1200,
+        "setup_fee": 300
+      },
+      "fulfillment_model": "Automated weekly competitor scrape + diff alert sent via email/Telegram/Google Sheet.",
+      "prompt_file": "prompts/00_opportunity_scout.md"
+    },
+    "idea_04_b2b_doc_ops_automation": {
+      "id": "idea_04_b2b_doc_ops_automation",
+      "rank": 4,
+      "status": "queued",
+      "name": "Idea #4: Back-Office PDF/Invoice/RFQ-to-Sheet Automation",
+      "target_buyer": "US/UK/EU freight forwarders, accounting firms, wholesale distributors & property managers",
+      "real_problem": "Teams spend 15-30 hours/week manually copying PDF invoices, Bills of Lading, RFQs, or client documents into Excel/ERP/accounting software.",
+      "real_sample_deliverable": "Working extraction showcase turning messy industry PDFs/emails into clean structured CSV/Excel rows with anomaly flags.",
+      "pricing_tiers_usd": {
+        "starter_monthly": 900,
+        "growth_monthly": 1500,
+        "setup_fee": 1000
+      },
+      "fulfillment_model": "Lightweight Python + Gemini structured extraction pipeline connected to their email/Drive/Sheets.",
+      "prompt_file": "prompts/00_opportunity_scout.md"
+    }
+  }
+}

@@ -134,9 +134,9 @@
         <div class="kpi-sub">${escapeHtml(run.engine)}</div>
       </div>
       <div class="kpi-card">
-        <div class="kpi-label">Demos Built</div>
+        <div class="kpi-label">Real Samples Built</div>
         <div class="kpi-value">${items.length}</div>
-        <div class="kpi-sub">Interactive HTML + 1-Page Audit</div>
+        <div class="kpi-sub">${escapeHtml(run.deliverable_type || "Interactive Sample + CSV / Brief")}</div>
       </div>
       <div class="kpi-card">
         <div class="kpi-label">Approved / Active</div>
@@ -212,6 +212,18 @@
     const o = item.outreach;
     const st = getItemStatus(item.slug, item.status);
 
+    const sampleUrl = item.files.sample_html || item.files.demo_html;
+    const sampleLabel = item.files.sample_html ? "Live Sample Sheet" : "Live Micro-Demo";
+    const csvBtn = item.files.leads_csv
+      ? `<a class="btn btn-green" href="${escapeHtml(item.files.leads_csv)}" download>Download CSV ↓</a>`
+      : "";
+    const auditBtn = item.files.audit_html
+      ? `<a class="btn" href="${escapeHtml(item.files.audit_html)}" target="_blank">Open Audit ↗</a>`
+      : "";
+    const auditTabBtn = item.files.audit_html
+      ? `<button class="tab-btn ${activeTab === "audit" ? "active" : ""}" data-tab="audit">1-Page Brief</button>`
+      : "";
+
     pane.innerHTML = `
       <div class="detail-header">
         <div>
@@ -222,8 +234,9 @@
           </div>
         </div>
         <div class="status-bar">
-          <a class="btn" href="${escapeHtml(item.files.demo_html)}" target="_blank">Open Demo ↗</a>
-          <a class="btn" href="${escapeHtml(item.files.audit_html)}" target="_blank">Open Audit ↗</a>
+          <a class="btn btn-primary" href="${escapeHtml(sampleUrl)}" target="_blank">Open ${sampleLabel} ↗</a>
+          ${csvBtn}
+          ${auditBtn}
           <button class="btn ${st === "pending" ? "btn-amber" : ""}" data-set-status="pending">Pending</button>
           <button class="btn ${st === "approved" ? "btn-green" : ""}" data-set-status="approved">Approve ✓</button>
           <button class="btn ${st === "sent" ? "btn-primary" : ""}" data-set-status="sent">Sent</button>
@@ -232,9 +245,9 @@
       </div>
 
       <div class="tabs">
-        <button class="tab-btn ${activeTab === "overview" ? "active" : ""}" data-tab="overview">Overview & ROI Audit</button>
-        <button class="tab-btn ${activeTab === "demo" ? "active" : ""}" data-tab="demo">Live Micro-Demo</button>
-        <button class="tab-btn ${activeTab === "audit" ? "active" : ""}" data-tab="audit">1-Page Audit Brief</button>
+        <button class="tab-btn ${activeTab === "overview" ? "active" : ""}" data-tab="overview">Overview & Fit</button>
+        <button class="tab-btn ${activeTab === "demo" ? "active" : ""}" data-tab="demo">${sampleLabel}</button>
+        ${auditTabBtn}
         <button class="tab-btn ${activeTab === "outreach" ? "active" : ""}" data-tab="outreach">Outreach & Loom Script</button>
       </div>
 
@@ -288,8 +301,8 @@
         ${intentHtml ? `<div style="margin-top:14px;">${intentHtml}</div>` : ""}
       `;
     } else if (activeTab === "demo") {
-      content.innerHTML = `<iframe class="preview-frame" src="${escapeHtml(item.files.demo_html)}" title="Interactive Micro-Demo"></iframe>`;
-    } else if (activeTab === "audit") {
+      content.innerHTML = `<iframe class="preview-frame" src="${escapeHtml(sampleUrl)}" title="${sampleLabel}"></iframe>`;
+    } else if (activeTab === "audit" && item.files.audit_html) {
       content.innerHTML = `<iframe class="preview-frame" src="${escapeHtml(item.files.audit_html)}" title="1-Page ROI Audit"></iframe>`;
     } else if (activeTab === "outreach") {
       const e1Sub = getDraftOverride(item.slug, "e1_sub", o.email_1.subject);

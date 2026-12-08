@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>10 Real US B2B SaaS Startups Researched for Groie</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --border: #e2e8f0;
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #2563eb;
+      --accent-hover: #1d4ed8;
+      --badge-bg: #eff6ff;
+      --badge-text: #1e40af;
+      --austin-bg: #ecfdf5;
+      --austin-text: #065f46;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+
+    .container {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 32px 20px 56px;
+    }
+
+    header {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 28px;
+      margin-bottom: 20px;
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+    }
+
+    .eyebrow {
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--accent);
+      margin-bottom: 8px;
+    }
+
+    h1 {
+      margin: 0 0 10px;
+      font-size: clamp(22px, 3vw, 30px);
+      line-height: 1.2;
+      color: var(--text);
+    }
+
+    .subtitle {
+      margin: 0;
+      color: var(--muted);
+      font-size: 15px;
+      max-width: 820px;
+    }
+
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 18px;
+    }
+
+    .search-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      flex: 1;
+      min-width: 260px;
+    }
+
+    input[type="search"],
+    select {
+      padding: 10px 14px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      background: var(--surface);
+      font-size: 14px;
+      color: var(--text);
+      outline: none;
+    }
+
+    input[type="search"] {
+      flex: 1;
+      min-width: 220px;
+    }
+
+    input[type="search"]:focus,
+    select:focus {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+    }
+
+    .actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .count-pill {
+      font-size: 13px;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .btn-download {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--accent);
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+      padding: 10px 16px;
+      border-radius: 10px;
+      border: none;
+      cursor: pointer;
+      transition: background 0.15s ease;
+    }
+
+    .btn-download:hover {
+      background: var(--accent-hover);
+    }
+
+    .table-wrap {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      overflow-x: auto;
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 960px;
+      font-size: 14px;
+    }
+
+    thead {
+      background: #f1f5f9;
+    }
+
+    th {
+      text-align: left;
+      padding: 13px 16px;
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+      border-bottom: 1px solid var(--border);
+    }
+
+    td {
+      padding: 16px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    tbody tr:last-child td {
+      border-bottom: none;
+    }
+
+    tbody tr:hover {
+      background: #f8fafc;
+    }
+
+    .company-name {
+      font-weight: 700;
+      font-size: 15px;
+      margin-bottom: 4px;
+    }
+
+    .website-link {
+      color: var(--accent);
+      text-decoration: none;
+      font-size: 13px;
+      word-break: break-all;
+    }
+
+    .website-link:hover {
+      text-decoration: underline;
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: var(--badge-bg);
+      color: var(--badge-text);
+      margin-top: 4px;
+    }
+
+    .badge-austin {
+      background: var(--austin-bg);
+      color: var(--austin-text);
+    }
+
+    .pitch-box {
+      background: #f8fafc;
+      border-left: 3px solid var(--accent);
+      padding: 8px 10px;
+      border-radius: 6px;
+      font-size: 13px;
+      color: #1e293b;
+    }
+
+    .cards {
+      display: none;
+      gap: 14px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px;
+      box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+    }
+
+    .card-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+
+    .card-field {
+      margin-top: 10px;
+      font-size: 14px;
+    }
+
+    .card-label {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--muted);
+      margin-bottom: 3px;
+    }
+
+    .empty-state {
+      text-align: center;
+      padding: 36px 20px;
+      color: var(--muted);
+      font-size: 15px;
+      display: none;
+    }
+
+    footer {
+      margin-top: 28px;
+      padding: 18px 22px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      font-size: 14px;
+      color: var(--muted);
+      text-align: center;
+    }
+
+    @media (max-width: 860px) {
+      .table-wrap {
+        display: none;
+      }
+      .cards {
+        display: grid;
+      }
+      .container {
+        padding: 20px 14px 40px;
+      }
+      header {
+        padding: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="eyebrow">Live Sample Lead Sheet - Prepared for Groie (Austin, TX)</div>
+      <h1>10 Real US B2B SaaS Startups Researched for Groie</h1>
+      <p class="subtitle">
+        Verified Seed and Series A US B2B SaaS companies (including 2 local Austin teams) with observable homepage positioning, bottom-of-funnel comparison SEO/AEO, and demand-gen opportunities tailored to Groie's embedded product marketing offer.
+      </p>
+    </header>
+
+    <div class="toolbar">
+      <div class="search-group">
+        <input type="search" id="searchInput" placeholder="Search by startup, city, category, or opportunity..." aria-label="Search startups" />
+        <select id="locationFilter" aria-label="Filter by city">
+          <option value="">All US Cities</option>
+          <option value="Austin, TX">Austin, TX</option>
+          <option value="New York, NY">New York, NY</option>
+          <option value="San Francisco, CA">San Francisco, CA</option>
+        </select>
+      </div>
+      <div class="actions">
+        <span class="count-pill" id="resultCount">Showing 10 of 10 startups</span>
+        <a id="downloadCsvBtn" class="btn-download" href="./leads.csv" download="groie-10-b2b-saas-leads.csv">
+          Download CSV
+        </a>
+      </div>
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th style="width: 17%;">Startup &amp; Website</th>
+            <th style="width: 14%;">City &amp; Category</th>
+            <th style="width: 26%;">Observed Positioning / SEO Opportunity</th>
+            <th style="width: 18%;">Public Contact / Channel</th>
+            <th style="width: 25%;">Tailored Pitch Angle for Groie</th>
+          </tr>
+        </thead>
+        <tbody id="tableBody"></tbody>
+      </table>
+    </div>
+
+    <div class="cards" id="cardsContainer"></div>
+    <div class="empty-state" id="emptyState">No matching startups found. Try clearing your search filter.</div>
+
+    <footer>
+      Prepared by Himanshu. Weekly researched SaaS lead sheets (25-50 verified Seed/Series A prospects every Monday) start at $1,000/mo - cancel anytime.
+    </footer>
+  </div>
+
+  <script>
+    const LEADS = [
+      {
+        company: "Bruno",
+        website: "https://www.usebruno.com",
+        location: "Austin, TX",
+        category: "DevTools / API Client",
+        opportunity: "Raised $3M Seed from Silverton Partners with strong open-source developer love, but enterprise team buyers need sharper bottom-of-funnel Postman and Insomnia comparison pages plus AEO coverage for enterprise API governance queries.",
+        contact: "Ryan Reynolds (Co-Founder & COO, Austin) / Anoop M D (CEO) via usebruno.com",
+        pitch: "Since you are both right here in Austin and backed by Silverton, Groie can turn Bruno's developer word-of-mouth into enterprise pipeline with high-intent Postman migration and AEO comparison pages."
+      },
+      {
+        company: "Gyde",
+        website: "https://www.gydehealth.ai",
+        location: "Austin, TX",
+        category: "Vertical SaaS / InsurTech",
+        opportunity: "Fresh off a $60M Seed led by Lightspeed for AI-native insurance brokerage workflows; huge opportunity to build category-defining homepage positioning and bottom-of-funnel SEO/AEO pages targeting agency principals evaluating AI broker platforms.",
+        contact: "Will Johnson (Co-Founder & CEO, will@gydehealth.ai) / gydehealth.ai/contact-us",
+        pitch: "With fresh Lightspeed capital and a fast-moving Austin team, Groie can sharpen Gyde's homepage narrative for agency principals and capture bottom-of-funnel AI brokerage search demand before competitors catch up."
+      },
+      {
+        company: "Zip Security",
+        website: "https://zipsec.com",
+        location: "New York, NY",
+        category: "Cybersecurity & IT Compliance",
+        opportunity: "Raised $13.5M Series A (Ballistic Ventures) targeting SMBs without security teams; high-intent opportunity to own 'Vanta/Drata vs all-in-one IT security' comparison SEO and AEO pages for resource-strapped IT leaders.",
+        contact: "Josh Zweig (Co-Founder & CEO, LinkedIn) / zipsec.com",
+        pitch: "Groie can help Zip Security stand out from crowded compliance checklists by pairing crisp SMB positioning with bottom-of-funnel comparison pages that convert IT and ops leaders searching for all-in-one security."
+      },
+      {
+        company: "PointFive",
+        website: "https://www.pointfive.co",
+        location: "New York, NY",
+        category: "Cloud FinOps SaaS",
+        opportunity: "Raised $20M Series A (Salesforce Ventures, Index) in a noisy cloud cost optimization category; strong upside in deep-efficiency positioning and bottom-of-funnel comparison AEO pages against legacy FinOps dashboards.",
+        contact: "Alon Arvatz (Co-Founder & CEO) / info@pointfive.co",
+        pitch: "In a crowded FinOps market, Groie can sharpen PointFive's deep-efficiency narrative and build high-intent comparison and AEO pages that win engineering and FinOps buyers evaluating cloud waste tools."
+      },
+      {
+        company: "Inscope",
+        website: "https://inscope.ai",
+        location: "San Francisco, CA",
+        category: "FinTech / AI Financial Reporting",
+        opportunity: "Raised $14.5M Series A (Norwest) serving CPA firms and corporate finance teams; clear opportunity to split buyer messaging between audit firms vs in-house controllers and build bottom-of-funnel financial reporting SEO/AEO hubs.",
+        contact: "Mary Antony (Co-Founder & CEO) / Kelsey Gootnick (COO) via inscope.ai",
+        pitch: "Now that Inscope is scaling post-Series A across both CPA firms and corporate finance, Groie can build persona-specific positioning and bottom-of-funnel reporting pages that drive qualified demos from both segments."
+      },
+      {
+        company: "Taxwire",
+        website: "https://www.taxwire.co",
+        location: "New York, NY",
+        category: "FinTech / Sales Tax Automation",
+        opportunity: "Raised $25M combined Seed and Series A (Headline, XYZ VC) taking on Avalara and Stripe Tax; prime candidate for aggressive bottom-of-funnel 'Avalara alternative' SEO/AEO pages and ERP integration landing pages.",
+        contact: "Andrew Rea (Co-Founder & CEO) / Steven Schmatz (CTO) via taxwire.co",
+        pitch: "Finance leaders searching for Avalara alternatives have sky-high buying intent, and Groie can build Taxwire's bottom-of-funnel comparison and NetSuite/Shopify integration pages to capture that demand."
+      },
+      {
+        company: "Reo.Dev",
+        website: "https://www.reo.dev",
+        location: "San Francisco, CA",
+        category: "DevTools / Developer GTM",
+        opportunity: "Raised $11.3M Series A (Elevation Capital) for developer-focused GTM intelligence; strong fit for sharper category positioning vs Common Room and Koala plus AEO content answering 'how to track developer buying intent'.",
+        contact: "Achintya Gupta (Co-Founder & CEO) via reo.dev",
+        pitch: "Groie can help Reo.Dev own the developer-intent category in both search and AI answer engines with crisp differentiation pages against horizontal GTM tools and conversion-focused product messaging."
+      },
+      {
+        company: "Aron",
+        website: "https://aronhq.com",
+        location: "San Francisco, CA",
+        category: "Ops / AI Procurement SaaS",
+        opportunity: "Emerged with $8M Seed (Storm Ventures, Menlo Ventures) after rebranding from NegotiateAI; needs clean post-rebrand homepage positioning and bottom-of-funnel RFQ and procurement automation SEO/AEO pages to build organic pipeline.",
+        contact: "Dominic Toselli (Founder & CEO) via aronhq.com",
+        pitch: "Coming out of your rebrand from NegotiateAI to Aron, Groie can lock in your new category narrative and build bottom-of-funnel procurement automation pages so enterprise buyers find Aron first."
+      },
+      {
+        company: "CandorIQ",
+        website: "https://www.candoriq.com",
+        location: "San Francisco, CA",
+        category: "HR Tech / Compensation SaaS",
+        opportunity: "YC-backed startup ($4.8M Seed led by Array Ventures) unifying headcount planning and comp management; strong opportunity to build bottom-of-funnel comparison pages against Pave and Carta Total Comp plus CFO/People-Ops landing pages.",
+        contact: "Haris Ikram (Co-Founder & CEO) via candoriq.com",
+        pitch: "Groie can help CandorIQ bridge HR and Finance buyers on the homepage while launching high-intent compensation and headcount planning comparison pages that feed your Series A pipeline."
+      },
+      {
+        company: "Pennant",
+        website: "https://getpennant.ai",
+        location: "New York, NY",
+        category: "LegalTech / Corporate Governance",
+        opportunity: "YC S26 startup with $5M Seed (Urban Innovation Fund) building a corporate governance and proxy-voting OS; early-stage website can benefit from clearer institutional buyer positioning and authority-building AEO content.",
+        contact: "Ryan Nowicki Stewart (Co-Founder & CEO) / Tomas Taylor (CTO) via getpennant.ai",
+        pitch: "As Pennant introduces an AI-native corporate governance OS to institutional teams, Groie can translate your technical vision into executive-ready positioning and targeted AEO pages that book early enterprise demos."
+      }
+    ];
+
+    const tableBody = document.getElementById("tableBody");
+    const cardsContainer = document.getElementById("cardsContainer");
+    const searchInput = document.getElementById("searchInput");
+    const locationFilter = document.getElementById("locationFilter");
+    const resultCount = document.getElementById("resultCount");
+    const emptyState = document.getElementById("emptyState");
+    const downloadBtn = document.getElementById("downloadCsvBtn");
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function render(items) {
+      resultCount.textContent = `Showing ${items.length} of ${LEADS.length} startups`;
+      emptyState.style.display = items.length ? "none" : "block";
+
+      tableBody.innerHTML = items.map(item => {
+        const cityClass = item.location === "Austin, TX" ? "badge badge-austin" : "badge";
+        return `
+          <tr>
+            <td>
+              <div class="company-name">${escapeHtml(item.company)}</div>
+              <a class="website-link" href="${escapeHtml(item.website)}" target="_blank" rel="noopener noreferrer">${escapeHtml(item.website.replace(/^https?:\/\//, ""))}</a>
+            </td>
+            <td>
+              <span class="${cityClass}">${escapeHtml(item.location)}</span>
+              <div style="margin-top:6px; font-size:13px; color:#334155;">${escapeHtml(item.category)}</div>
+            </td>
+            <td>${escapeHtml(item.opportunity)}</td>
+            <td style="font-size:13px; color:#334155;">${escapeHtml(item.contact)}</td>
+            <td><div class="pitch-box">${escapeHtml(item.pitch)}</div></td>
+          </tr>
+        `;
+      }).join("");
+
+      cardsContainer.innerHTML = items.map(item => {
+        const cityClass = item.location === "Austin, TX" ? "badge badge-austin" : "badge";
+        return `
+          <div class="card">
+            <div class="card-header">
+              <div>
+                <div class="company-name">${escapeHtml(item.company)}</div>
+                <a class="website-link" href="${escapeHtml(item.website)}" target="_blank" rel="noopener noreferrer">${escapeHtml(item.website.replace(/^https?:\/\//, ""))}</a>
+              </div>
+              <span class="${cityClass}">${escapeHtml(item.location)}</span>
+            </div>
+            <div style="font-size:13px; color:#334155; font-weight:600;">${escapeHtml(item.category)}</div>
+            <div class="card-field">
+              <div class="card-label">Observed Opportunity</div>
+              <div>${escapeHtml(item.opportunity)}</div>
+            </div>
+            <div class="card-field">
+              <div class="card-label">Public Contact / Channel</div>
+              <div>${escapeHtml(item.contact)}</div>
+            </div>
+            <div class="card-field">
+              <div class="card-label">Tailored Pitch Angle</div>
+              <div class="pitch-box">${escapeHtml(item.pitch)}</div>
+            </div>
+          </div>
+        `;
+      }).join("");
+    }
+
+    function applyFilters() {
+      const q = searchInput.value.trim().toLowerCase();
+      const loc = locationFilter.value;
+      const filtered = LEADS.filter(item => {
+        const matchesLoc = !loc || item.location === loc;
+        const haystack = [item.company, item.website, item.location, item.category, item.opportunity, item.contact, item.pitch].join(" ").toLowerCase();
+        const matchesQuery = !q || haystack.includes(q);
+        return matchesLoc && matchesQuery;
+      });
+      render(filtered);
+    }
+
+    function toCsvCell(val) {
+      const s = String(val).replace(/"/g, '""');
+      return `"${s}"`;
+    }
+
+    downloadBtn.addEventListener("click", function (e) {
+      if (window.location.protocol === "file:" || !navigator.onLine) {
+        e.preventDefault();
+        const header = ["Company", "Website", "Location", "Category", "Observed_Opportunity", "Contact_Channel", "Tailored_Pitch_Angle"];
+        const rows = LEADS.map(l => [l.company, l.website, l.location, l.category, l.opportunity, l.contact, l.pitch].map(toCsvCell).join(","));
+        const csvContent = [header.join(","), ...rows].join("\r\n");
+        const blob = new Blob([csvContent], { type: "text/csv;charset=utf-8;" });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement("a");
+        a.href = url;
+        a.download = "groie-10-b2b-saas-leads.csv";
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        URL.revokeObjectURL(url);
+      }
+    });
+
+    searchInput.addEventListener("input", applyFilters);
+    locationFilter.addEventListener("change", applyFilters);
+    render(LEADS);
+  </script>
+</body>
+</html>

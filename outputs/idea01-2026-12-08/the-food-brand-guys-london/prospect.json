@@ -1,0 +1,30 @@
+{
+  "niche_id": "uk-food-drink-branding-agencies",
+  "prospects": [
+    {
+      "slug": "the-food-brand-guys-london",
+      "company_name": "The Food Brand Guys",
+      "website": "https://thefoodbrandguys.com",
+      "location": "London",
+      "country": "United Kingdom",
+      "services": [
+        "Food and drink brand strategy",
+        "Brand identity design",
+        "Retail-ready packaging design",
+        "Brand positioning (Your Brand Platform)"
+      ],
+      "contact_channels": {
+        "email": "hello@thefoodbrandguys.com",
+        "contact_page": "https://thefoodbrandguys.com",
+        "phone": null,
+        "decision_maker": "Paul and Andy (Co-Founders)"
+      },
+      "observable_gaps": [
+        "Boutique founder-led studio relies heavily on inbound enquiries and referrals rather than a repeatable weekly outbound pipeline of emerging UK challenger brands",
+        "Manual discovery of small-batch UK food and drink startups transitioning from D2C and farm shops to national retail takes hours of founder time every week",
+        "High-fit independent UK producers (kombucha, artisan condiments, craft chocolate, granola, specialty coffee) are fragmented across local directories and social channels with no consolidated weekly brief"
+      ],
+      "evidence_notes": "Certified B Corp independent creative studio based at Somerset House in London, led by co-founders Paul and Andy with 20+ years of experience. Specialises exclusively in positioning, identity, and retail-ready packaging for ambitious UK food and drink challenger brands through their Your Brand Platform process."
+    }
+  ]
+}

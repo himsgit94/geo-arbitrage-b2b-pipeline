@@ -1,0 +1,31 @@
+{
+  "niche_id": "b2b-saas-marketing-agencies-us",
+  "prospects": [
+    {
+      "slug": "groie-austin",
+      "company_name": "Groie",
+      "website": "https://groie.io",
+      "location": "Austin, TX",
+      "country": "United States",
+      "services": [
+        "B2B SaaS product marketing and messaging",
+        "Founder-led GTM positioning and strategy",
+        "Bottom-of-funnel AI SEO and AEO",
+        "Demand generation and paid marketing",
+        "SaaS website design and conversion optimization"
+      ],
+      "contact_channels": {
+        "email": "aabha@groie.io",
+        "contact_page": "https://www.groie.io",
+        "phone": null,
+        "decision_maker": "Aabha Tiwari (Founder) & Anwesha Roy (Co-Founder)"
+      },
+      "observable_gaps": [
+        "Boutique 2-founder studio launched in 2025 with high-touch embedded client work, leaving limited founder bandwidth for weekly outbound prospecting",
+        "Ideal clients (Seed and Series A B2B SaaS startups) raise rounds continuously across Austin, SF, and NYC, requiring structured weekly tracking to catch positioning and SEO gaps early",
+        "High-value retainers depend on timely, product-specific outreach angles rather than generic agency cold emails"
+      ],
+      "evidence_notes": "Verified via site:groie.io, Clutch, The Org, and press coverage: Groie is an Austin, TX B2B SaaS product marketing studio founded in 2025 by Aabha Tiwari (aabha@groie.io) and Anwesha Roy, focusing on pre-seed to Series A positioning, GTM strategy, AI SEO/AEO, and demand generation."
+    }
+  ]
+}
