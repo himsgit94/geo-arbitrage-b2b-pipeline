@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Navlabs Client Status Tracker</title>
+  <style>
+    :root {
+      --bg: #0b0f17;
+      --surface: #121826;
+      --surface-2: #182133;
+      --border: #253149;
+      --text: #e6edf7;
+      --muted: #93a4bf;
+      --accent: #3b82f6;
+      --green: #10b981;
+      --amber: #f59e0b;
+      --purple: #8b5cf6;
+      --red: #ef4444;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, sans-serif; background: var(--bg); color: var(--text); line-height: 1.45; }
+    header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; padding: 16px 20px; background: var(--surface); border-bottom: 1px solid var(--border); }
+    header h1 { margin: 0; font-size: 18px; }
+    header p { margin: 2px 0 0; font-size: 12px; color: var(--muted); }
+    .actions { display: flex; flex-wrap: wrap; gap: 8px; }
+    .btn { background: var(--surface-2); color: var(--text); border: 1px solid var(--border); border-radius: 8px; padding: 8px 12px; font-size: 13px; font-weight: 600; cursor: pointer; text-decoration: none; }
+    .btn-primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+    .kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 10px; padding: 14px 20px; }
+    .kpi { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 12px 14px; }
+    .kpi-label { font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.04em; }
+    .kpi-val { font-size: 22px; font-weight: 700; margin-top: 4px; }
+    .wrap { padding: 0 20px 28px; overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; background: var(--surface); border: 1px solid var(--border); border-radius: 12px; overflow: hidden; min-width: 780px; }
+    th, td { padding: 12px 14px; text-align: left; border-bottom: 1px solid var(--border); font-size: 13px; vertical-align: middle; }
+    th { background: var(--surface-2); color: var(--muted); font-size: 11px; text-transform: uppercase; letter-spacing: 0.04em; }
+    .company { font-weight: 700; font-size: 14px; }
+    .sub { font-size: 12px; color: var(--muted); }
+    select.stage { background: var(--bg); color: var(--text); border: 1px solid var(--border); border-radius: 6px; padding: 6px 8px; font-size: 12.5px; font-weight: 600; }
+    input.note-input { width: 100%; min-width: 170px; background: var(--bg); color: var(--text); border: 1px solid var(--border); border-radius: 6px; padding: 6px 8px; font-size: 12.5px; }
+    .pill { display: inline-block; font-size: 11px; font-weight: 700; padding: 3px 8px; border-radius: 999px; }
+    .pill-ready { background: rgba(16, 185, 129, 0.2); color: #6ee7b7; }
+    .pill-wait { background: rgba(245, 158, 11, 0.16); color: #fcd34d; }
+    a.link { color: #60a5fa; text-decoration: none; }
+    a.link:hover { text-decoration: underline; }
+    @media (max-width: 760px) {
+      header, .kpis, .wrap { padding-left: 12px; padding-right: 12px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <h1>Navlabs Client Status Tracker</h1>
+      <p>Wave 1 (Top 10 US/UK SMBs) · Sender: Monika &lt;navlabs.global@gmail.com&gt;</p>
+    </div>
+    <div class="actions">
+      <a class="btn" href="../dashboard/index.html">← Review Portal</a>
+      <button class="btn btn-primary" id="exportBtn">Export CSV</button>
+    </div>
+  </header>
+
+  <section class="kpis" id="kpis"></section>
+
+  <main class="wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>Client & Contact</th>
+          <th>Market Rate</th>
+          <th>Preview</th>
+          <th>Stage</th>
+          <th>Sent At</th>
+          <th>Notes</th>
+        </tr>
+      </thead>
+      <tbody id="rows"></tbody>
+    </table>
+  </main>
+
+  <script src="../outputs/navlabs-wave1-top10/tracker_data.js"></script>
+  <script>
+    (() => {
+      const KEY = "navlabs_client_tracker_v1";
+      const STAGES = ["Queued", "Sent", "Replied", "Preview Sent", "Call Booked", "Closed Won", "No Response"];
+      const local = (() => { try { return JSON.parse(localStorage.getItem(KEY) || "{}"); } catch { return {}; } })();
+      const data = window.NAVLABS_TRACKER || { emails: [] };
+
+      function saveLocal() { localStorage.setItem(KEY, JSON.stringify(local)); }
+      function getStatus(item) { return local[item.id]?.status || item.status || "Queued"; }
+      function getNotes(item) { return local[item.id]?.notes ?? item.notes ?? ""; }
+
+      function render() {
+        const items = data.emails || [];
+        const counts = { total: items.length, sent: 0, replied: 0, won: 0 };
+        items.forEach(i => {
+          const st = getStatus(i);
+          if (["Sent", "Replied", "Preview Sent", "Call Booked", "Closed Won", "No Response"].includes(st)) counts.sent++;
+          if (["Replied", "Preview Sent", "Call Booked", "Closed Won"].includes(st)) counts.replied++;
+          if (st === "Closed Won") counts.won++;
+        });
+
+        document.getElementById("kpis").innerHTML = `
+          <div class="kpi"><div class="kpi-label">Total Clients</div><div class="kpi-val">${counts.total}</div></div>
+          <div class="kpi"><div class="kpi-label">Emails Sent</div><div class="kpi-val">${counts.sent}</div></div>
+          <div class="kpi"><div class="kpi-label">Replies / Active</div><div class="kpi-val" style="color:#6ee7b7">${counts.replied}</div></div>
+          <div class="kpi"><div class="kpi-label">Closed Won</div><div class="kpi-val" style="color:#93c5fd">${counts.won}</div></div>
+        `;
+
+        document.getElementById("rows").innerHTML = items.map(item => {
+          const st = getStatus(item);
+          const notes = getNotes(item);
+          const previewCell = item.preview_ready && item.preview_url
+            ? `<a class="link" href="${item.preview_url}" target="_blank"><span class="pill pill-ready">Ready ↗</span></a>`
+            : `<span class="pill pill-wait">Build on Reply</span>`;
+          const opts = STAGES.map(s => `<option value="${s}" ${s === st ? "selected" : ""}>${s}</option>`).join("");
+          return `
+            <tr>
+              <td>${item.id}</td>
+              <td>
+                <div class="company">${item.company}</div>
+                <div class="sub">${item.location} · ${item.to}</div>
+              </td>
+              <td><strong>${item.market_rate}</strong></td>
+              <td>${previewCell}</td>
+              <td><select class="stage" data-id="${item.id}">${opts}</select></td>
+              <td class="sub">${item.sent_at || "-"}</td>
+              <td><input class="note-input" data-note-id="${item.id}" value="${notes.replace(/"/g, '&quot;')}" /></td>
+            </tr>
+          `;
+        }).join("");
+
+        document.querySelectorAll("select.stage").forEach(sel => {
+          sel.addEventListener("change", () => {
+            const id = sel.dataset.id;
+            local[id] = { ...(local[id] || {}), status: sel.value };
+            saveLocal();
+            render();
+          });
+        });
+        document.querySelectorAll("input.note-input").forEach(inp => {
+          inp.addEventListener("input", () => {
+            const id = inp.dataset.noteId;
+            local[id] = { ...(local[id] || {}), notes: inp.value };
+            saveLocal();
+          });
+        });
+      }
+
+      document.getElementById("exportBtn").addEventListener("click", () => {
+        const items = data.emails || [];
+        const esc = v => `"${String(v ?? "").replace(/"/g, '""')}"`;
+        const lines = ["ID,Company,Location,Email,Market_Rate,Preview_Ready,Status,Sent_At,Notes"];
+        items.forEach(i => {
+          lines.push([i.id, i.company, i.location, i.to, i.market_rate, i.preview_ready, getStatus(i), i.sent_at, getNotes(i)].map(esc).join(","));
+        });
+        const blob = new Blob([lines.join("\n")], { type: "text/csv;charset=utf-8;" });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement("a");
+        a.href = url;
+        a.download = "navlabs-wave1-status-tracker.csv";
+        a.click();
+        URL.revokeObjectURL(url);
+      });
+
+      render();
+    })();
+  </script>
+</body>
+</html>
