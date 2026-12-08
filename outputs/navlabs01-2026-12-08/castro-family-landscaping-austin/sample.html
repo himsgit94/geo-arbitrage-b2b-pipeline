@@ -7,20 +7,46 @@
   <meta name="description" content="Family-owned in Austin since 2015. Custom limestone patios, retaining walls, yard drainage and grading, Texas sod installation, landscape design, and tree care across Central Texas.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <style>
     :root {
-      --white: #FFFFFF;
-      --limestone: #EFECE6;
-      --charcoal: #181A18;
-      --charcoal-muted: #525752;
-      --cedar: #2F4538;
-      --cedar-dark: #22342A;
-      --cedar-tint: #E7ECE8;
-      --rule: #D8D4CC;
-      --rule-dark: #2E322E;
-      --max-w: 1240px;
+      /* Palette: Austin Limestone, Basalt & Live Oak (WCAG AAA calibrated) */
+      --canvas: #FAF9F6;
+      --surface-stone: #F0EEE9;
+      --surface-elevated: #FFFFFF;
+      --ink: #141714;
+      --ink-secondary: #434943;
+      --live-oak: #1F3A2E;
+      --live-oak-hover: #152920;
+      --sage-wash: #E6ECE8;
+      --hairline: #D7D3CA;
+      --dark-ground: #121614;
+      --dark-surface: #1B211E;
+      --dark-hairline: #2B332E;
+      --on-dark: #F7F6F2;
+      --on-dark-muted: #B8C0BA;
+      --accent-moss: #84A993;
+
+      /* 8px Spatial Scale */
+      --space-1: 8px;
+      --space-2: 16px;
+      --space-3: 24px;
+      --space-4: 32px;
+      --space-5: 40px;
+      --space-6: 48px;
+      --space-8: 64px;
+      --space-10: 80px;
+      --space-12: 96px;
+      --space-15: 120px;
+
+      /* Layout & Typography */
+      --max-w: 1280px;
       --gutter: clamp(20px, 4vw, 48px);
+      --font-display: 'Newsreader', Georgia, 'Times New Roman', serif;
+      --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+      --radius-sm: 2px;
+      --radius-md: 4px;
     }
 
     *, *::before, *::after {
@@ -29,26 +55,28 @@
 
     html {
       scroll-behavior: smooth;
+      background-color: var(--dark-ground);
     }
 
     body {
       margin: 0;
-      background-color: var(--white);
-      color: var(--charcoal);
-      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background-color: var(--canvas);
+      color: var(--ink);
+      font-family: var(--font-sans);
       font-size: 16px;
       line-height: 1.6;
+      overflow-x: clip;
       -webkit-font-smoothing: antialiased;
       text-rendering: optimizeLegibility;
     }
 
     h1, h2, h3, .display-type {
-      font-family: 'Archivo', -apple-system, BlinkMacSystemFont, sans-serif;
-      font-weight: 600;
-      letter-spacing: -0.025em;
+      font-family: var(--font-display);
+      font-weight: 500;
+      letter-spacing: -0.02em;
       line-height: 1.08;
       margin: 0;
-      color: var(--charcoal);
+      color: var(--ink);
     }
 
     p {
@@ -65,9 +93,34 @@
       max-width: 100%;
     }
 
+    section[id] {
+      scroll-margin-top: 84px;
+    }
+
     :focus-visible {
-      outline: 2px solid var(--cedar);
+      outline: 2px solid var(--live-oak);
       outline-offset: 3px;
+    }
+
+    /* Skip Link */
+    .skip-link {
+      position: fixed;
+      top: -100px;
+      left: var(--space-2);
+      z-index: 300;
+      padding: 12px 20px;
+      background-color: var(--ink);
+      color: var(--on-dark);
+      font-size: 14px;
+      font-weight: 600;
+      border-radius: var(--radius-sm);
+      transition: top 0.18s var(--ease-out);
+    }
+
+    .skip-link:focus {
+      top: var(--space-2);
+      outline: 2px solid var(--accent-moss);
+      outline-offset: 2px;
     }
 
     .container {
@@ -78,15 +131,35 @@
       padding-right: var(--gutter);
     }
 
-    /* Header */
+    /* Sticky Header: Transparent over Hero -> Frosted Limestone on Scroll */
     .site-header {
-      position: sticky;
+      position: fixed;
       top: 0;
-      z-index: 100;
-      background-color: rgba(255, 255, 255, 0.96);
-      backdrop-filter: blur(10px);
-      -webkit-backdrop-filter: blur(10px);
-      border-bottom: 1px solid var(--rule);
+      left: 0;
+      right: 0;
+      z-index: 120;
+      background-color: transparent;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+      color: var(--on-dark);
+      transition: background-color 0.28s var(--ease-out), border-color 0.28s var(--ease-out), color 0.28s var(--ease-out), backdrop-filter 0.28s var(--ease-out);
+    }
+
+    .site-header.scrolled,
+    .site-header.menu-open {
+      background-color: rgba(250, 249, 246, 0.96);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom-color: var(--hairline);
+      color: var(--ink);
+    }
+
+    .site-header :focus-visible {
+      outline-color: var(--accent-moss);
+    }
+
+    .site-header.scrolled :focus-visible,
+    .site-header.menu-open :focus-visible {
+      outline-color: var(--live-oak);
     }
 
     .header-inner {
@@ -94,7 +167,7 @@
       align-items: center;
       justify-content: space-between;
       min-height: 76px;
-      gap: 24px;
+      gap: var(--space-2);
     }
 
     .brand {
@@ -102,47 +175,82 @@
       flex-direction: column;
       gap: 2px;
       flex-shrink: 0;
+      padding: 6px 0;
     }
 
     .brand-name {
-      font-family: 'Archivo', sans-serif;
-      font-size: 18px;
-      font-weight: 700;
-      letter-spacing: -0.02em;
-      color: var(--charcoal);
-      line-height: 1.1;
+      font-family: var(--font-display);
+      font-size: clamp(18px, 4.4vw, 21px);
+      font-weight: 600;
+      letter-spacing: -0.015em;
+      line-height: 1.05;
+      color: inherit;
     }
 
     .brand-location {
-      font-size: 12.5px;
-      color: var(--charcoal-muted);
-      font-weight: 400;
+      font-size: 12px;
+      font-weight: 500;
+      color: rgba(247, 246, 242, 0.82);
+      transition: color 0.24s var(--ease-out);
+    }
+
+    .site-header.scrolled .brand-location,
+    .site-header.menu-open .brand-location {
+      color: var(--ink-secondary);
     }
 
     .primary-nav {
       display: none;
       align-items: center;
-      gap: 32px;
+      gap: var(--space-4);
       font-size: 14.5px;
       font-weight: 500;
-      color: var(--charcoal-muted);
     }
 
     .primary-nav a {
-      padding: 6px 0;
-      border-bottom: 1px solid transparent;
-      transition: color 0.18s ease, border-color 0.18s ease;
+      padding: 10px 0;
+      position: relative;
+      color: rgba(247, 246, 242, 0.9);
+      transition: color 0.2s var(--ease-out);
+    }
+
+    .primary-nav a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 6px;
+      height: 1px;
+      background-color: currentColor;
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 0.24s var(--ease-out);
+    }
+
+    .primary-nav a:hover::after,
+    .primary-nav a:focus-visible::after {
+      transform: scaleX(1);
     }
 
     .primary-nav a:hover {
-      color: var(--charcoal);
-      border-bottom-color: var(--charcoal);
+      color: #FFFFFF;
+    }
+
+    .site-header.scrolled .primary-nav a,
+    .site-header.menu-open .primary-nav a {
+      color: var(--ink-secondary);
+    }
+
+    .site-header.scrolled .primary-nav a:hover,
+    .site-header.menu-open .primary-nav a:hover {
+      color: var(--ink);
     }
 
     .header-actions {
       display: flex;
       align-items: center;
-      gap: 14px;
+      gap: 10px;
+      flex-shrink: 0;
     }
 
     .header-phone {
@@ -150,75 +258,120 @@
       font-size: 14.5px;
       font-weight: 600;
       font-variant-numeric: tabular-nums;
-      color: var(--charcoal);
-      padding: 8px 4px;
+      padding: 10px 6px;
+      color: inherit;
       border-bottom: 1px solid transparent;
-      transition: border-color 0.18s ease;
+      transition: border-color 0.2s var(--ease-out);
     }
 
     .header-phone:hover {
-      border-bottom-color: var(--cedar);
+      border-bottom-color: currentColor;
     }
 
+    /* Buttons (Minimum 44px height for touch accessibility) */
     .btn {
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      font-family: 'Inter', sans-serif;
+      gap: var(--space-1);
+      min-height: 48px;
+      font-family: var(--font-sans);
       font-size: 14.5px;
-      font-weight: 500;
+      font-weight: 600;
       line-height: 1;
-      padding: 15px 24px;
-      border-radius: 2px;
+      padding: 14px 24px;
+      border-radius: var(--radius-sm);
       border: 1px solid transparent;
       cursor: pointer;
       white-space: nowrap;
-      transition: background-color 0.18s ease, color 0.18s ease, border-color 0.18s ease;
+      transition: background-color 0.2s var(--ease-out), color 0.2s var(--ease-out), border-color 0.2s var(--ease-out), transform 0.16s var(--ease-out);
+    }
+
+    .btn:active {
+      transform: translateY(1px);
     }
 
     .btn-primary {
-      background-color: var(--cedar);
-      color: var(--white);
+      background-color: var(--live-oak);
+      color: #FFFFFF;
     }
 
     .btn-primary:hover {
-      background-color: var(--cedar-dark);
+      background-color: var(--live-oak-hover);
     }
 
-    .btn-secondary {
-      background-color: transparent;
-      color: var(--charcoal);
-      border-color: var(--charcoal);
+    .btn-hero-primary {
+      background-color: var(--canvas);
+      color: var(--ink);
     }
 
-    .btn-secondary:hover {
-      background-color: var(--charcoal);
-      color: var(--white);
+    .btn-hero-primary:hover {
+      background-color: #FFFFFF;
     }
 
-    .btn-compact {
-      padding: 11px 18px;
+    .btn-hero-secondary {
+      background-color: rgba(18, 22, 20, 0.42);
+      color: #FFFFFF;
+      border-color: rgba(247, 246, 242, 0.56);
+      backdrop-filter: blur(6px);
+      -webkit-backdrop-filter: blur(6px);
+    }
+
+    .btn-hero-secondary:hover {
+      background-color: rgba(18, 22, 20, 0.72);
+      border-color: #FFFFFF;
+    }
+
+    .btn-header {
+      min-height: 44px;
+      padding: 10px 16px;
       font-size: 13.5px;
+      background-color: var(--canvas);
+      color: var(--ink);
+    }
+
+    .btn-header:hover {
+      background-color: #FFFFFF;
+    }
+
+    .site-header.scrolled .btn-header,
+    .site-header.menu-open .btn-header {
+      background-color: var(--live-oak);
+      color: #FFFFFF;
+    }
+
+    .site-header.scrolled .btn-header:hover,
+    .site-header.menu-open .btn-header:hover {
+      background-color: var(--live-oak-hover);
     }
 
     .menu-toggle {
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      width: 40px;
-      height: 40px;
-      background-color: var(--white);
-      border: 1px solid var(--rule);
-      border-radius: 2px;
-      color: var(--charcoal);
+      width: 44px;
+      height: 44px;
+      background-color: rgba(18, 22, 20, 0.36);
+      border: 1px solid rgba(247, 246, 242, 0.36);
+      border-radius: var(--radius-sm);
+      color: #FFFFFF;
       cursor: pointer;
+      transition: background-color 0.2s var(--ease-out), border-color 0.2s var(--ease-out), color 0.2s var(--ease-out);
+    }
+
+    .site-header.scrolled .menu-toggle,
+    .site-header.menu-open .menu-toggle {
+      background-color: var(--surface-elevated);
+      border-color: var(--hairline);
+      color: var(--ink);
     }
 
     .mobile-menu {
       display: none;
-      background-color: var(--white);
-      border-bottom: 1px solid var(--rule);
-      padding: 12px var(--gutter) 24px;
+      background-color: var(--canvas);
+      border-bottom: 1px solid var(--hairline);
+      padding: var(--space-1) var(--gutter) var(--space-3);
+      color: var(--ink);
     }
 
     .mobile-menu.open {
@@ -226,104 +379,169 @@
     }
 
     .mobile-menu a {
-      display: block;
-      padding: 13px 0;
-      font-size: 15px;
+      display: flex;
+      align-items: center;
+      min-height: 48px;
+      padding: 12px 0;
+      font-size: 15.5px;
       font-weight: 500;
-      color: var(--charcoal);
-      border-bottom: 1px solid var(--rule);
+      color: var(--ink);
+      border-bottom: 1px solid var(--hairline);
     }
 
     .mobile-menu a:last-child {
       border-bottom: none;
-      color: var(--cedar);
+      color: var(--live-oak);
       font-weight: 600;
     }
 
-    /* Hero */
+    /* Full-Bleed Architectural Hero */
     .hero {
-      padding-top: clamp(44px, 6vw, 88px);
-      padding-bottom: 0;
-      background-color: var(--white);
+      position: relative;
+      min-height: clamp(640px, 90vh, 860px);
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      background-color: var(--dark-ground);
+      color: var(--on-dark);
+      overflow: hidden;
     }
 
-    .hero-layout {
+    .hero-media {
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+      background: linear-gradient(155deg, #273B30 0%, #17221C 52%, #111513 100%);
+    }
+
+    .hero-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 45%;
+      transform: scale(1.015);
+      transition: transform 1.4s var(--ease-out);
+    }
+
+    .hero-scrim {
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+      background:
+        linear-gradient(180deg, rgba(16, 20, 18, 0.56) 0%, rgba(16, 20, 18, 0.22) 38%, rgba(16, 20, 18, 0.72) 74%, rgba(16, 20, 18, 0.90) 100%),
+        linear-gradient(90deg, rgba(16, 20, 18, 0.74) 0%, rgba(16, 20, 18, 0.34) 55%, rgba(16, 20, 18, 0.14) 100%);
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      padding-top: 128px;
+      padding-bottom: clamp(40px, 6vw, 72px);
+    }
+
+    .hero-grid {
       display: grid;
       grid-template-columns: 1fr;
-      gap: clamp(32px, 5vw, 64px);
+      gap: var(--space-4);
       align-items: end;
-      padding-bottom: clamp(44px, 6vw, 76px);
     }
 
     .hero-copy {
-      max-width: 580px;
+      max-width: 680px;
     }
 
     .hero-origin {
-      font-size: 14px;
+      font-size: 14.5px;
       font-weight: 500;
-      color: var(--cedar);
-      margin-bottom: 20px;
+      color: #D7E2DB;
+      margin-bottom: var(--space-2);
     }
 
     .hero h1 {
-      font-size: clamp(38px, 6.2vw, 68px);
+      font-family: var(--font-display);
+      font-size: clamp(38px, 6.2vw, 72px);
+      font-weight: 500;
       line-height: 1.03;
-      letter-spacing: -0.03em;
-      margin-bottom: 24px;
+      letter-spacing: -0.025em;
+      color: #FFFFFF;
+      margin-bottom: var(--space-3);
     }
 
     .hero-lead {
-      font-size: clamp(16.5px, 1.8vw, 18.5px);
+      font-size: clamp(16px, 1.8vw, 18.5px);
       line-height: 1.62;
-      color: var(--charcoal-muted);
-      max-width: 52ch;
-      margin-bottom: 34px;
+      color: rgba(247, 246, 242, 0.92);
+      max-width: 54ch;
+      margin-bottom: var(--space-4);
     }
 
     .hero-actions {
       display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 14px;
+      flex-direction: column;
+      gap: 12px;
     }
 
-    .hero-photo-block {
+    .hero-actions .btn {
       width: 100%;
     }
 
-    .photo-frame {
-      position: relative;
-      width: 100%;
-      aspect-ratio: 16 / 10;
-      overflow: hidden;
-      border-radius: 2px;
-      background: linear-gradient(155deg, #2F4538 0%, #202E26 55%, #181A18 100%);
-      border: 1px solid var(--rule);
+    .hero-plate {
+      display: none;
+      padding: var(--space-3);
+      background-color: rgba(18, 22, 20, 0.74);
+      border: 1px solid rgba(247, 246, 242, 0.18);
+      border-radius: var(--radius-sm);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      max-width: 340px;
+      justify-self: end;
     }
 
-    .photo-frame img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      object-position: center;
+    .hero-plate-title {
+      font-family: var(--font-display);
+      font-size: 19px;
+      font-weight: 500;
+      color: #FFFFFF;
+      margin-bottom: var(--space-1);
     }
 
-    .photo-caption {
-      display: flex;
-      justify-content: space-between;
-      align-items: baseline;
-      gap: 16px;
+    .hero-plate-copy {
+      font-size: 13.5px;
+      line-height: 1.55;
+      color: rgba(247, 246, 242, 0.84);
+      margin-bottom: var(--space-2);
+    }
+
+    .hero-plate-meta {
       padding-top: 12px;
+      border-top: 1px solid rgba(247, 246, 242, 0.16);
       font-size: 13px;
-      color: var(--charcoal-muted);
+      color: #D7E2DB;
+      font-weight: 500;
+    }
+
+    /* Orchestrated Hero Entrance */
+    .hero-reveal {
+      opacity: 0;
+      transform: translateY(14px);
+      animation: heroRise 0.65s var(--ease-out) forwards;
+    }
+
+    .hero-reveal-2 { animation-delay: 0.08s; }
+    .hero-reveal-3 { animation-delay: 0.16s; }
+    .hero-reveal-4 { animation-delay: 0.24s; }
+
+    @keyframes heroRise {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
     }
 
     /* Architectural Fact Strip */
     .fact-strip {
-      border-top: 1px solid var(--rule);
-      border-bottom: 1px solid var(--rule);
-      background-color: var(--white);
+      background-color: var(--canvas);
+      border-bottom: 1px solid var(--hairline);
     }
 
     .fact-grid {
@@ -332,8 +550,8 @@
     }
 
     .fact-cell {
-      padding: 22px 0;
-      border-bottom: 1px solid var(--rule);
+      padding: var(--space-3) 0;
+      border-bottom: 1px solid var(--hairline);
       display: flex;
       flex-direction: column;
       gap: 4px;
@@ -344,88 +562,116 @@
     }
 
     .fact-title {
-      font-family: 'Archivo', sans-serif;
-      font-size: 16px;
+      font-family: var(--font-display);
+      font-size: 19px;
       font-weight: 600;
-      color: var(--charcoal);
+      color: var(--ink);
     }
 
     .fact-detail {
-      font-size: 14px;
-      color: var(--charcoal-muted);
+      font-size: 14.5px;
+      color: var(--ink-secondary);
+      line-height: 1.5;
     }
 
     /* Services: Asymmetric 2-Column Architectural Index */
     .services-section {
-      padding-top: clamp(72px, 9vw, 120px);
-      padding-bottom: clamp(72px, 9vw, 120px);
-      background-color: var(--white);
+      padding-top: clamp(64px, 9vw, 120px);
+      padding-bottom: clamp(64px, 9vw, 120px);
+      background-color: var(--canvas);
     }
 
     .services-layout {
       display: grid;
       grid-template-columns: 1fr;
-      gap: clamp(40px, 6vw, 84px);
+      gap: clamp(40px, 6vw, 80px);
       align-items: start;
     }
 
     .services-aside h2 {
-      font-size: clamp(30px, 4vw, 44px);
-      margin-bottom: 18px;
+      font-size: clamp(32px, 4.4vw, 48px);
+      margin-bottom: var(--space-2);
     }
 
     .services-aside p {
       font-size: 16px;
-      color: var(--charcoal-muted);
-      max-width: 42ch;
-      margin-bottom: 32px;
+      color: var(--ink-secondary);
+      max-width: 44ch;
+      margin-bottom: var(--space-4);
+    }
+
+    .aside-figure {
+      margin: 0;
     }
 
     .aside-photo {
       aspect-ratio: 4 / 3;
-      border-radius: 2px;
+      border-radius: var(--radius-sm);
       overflow: hidden;
-      border: 1px solid var(--rule);
-      background: linear-gradient(160deg, #3A5243 0%, #24342B 60%, #181A18 100%);
+      border: 1px solid var(--hairline);
+      background: linear-gradient(160deg, #334A3C 0%, #1F2F26 60%, #141714 100%);
     }
 
     .aside-photo img {
       width: 100%;
       height: 100%;
       object-fit: cover;
+      transition: transform 0.6s var(--ease-out);
+    }
+
+    .aside-photo:hover img {
+      transform: scale(1.025);
+    }
+
+    .figure-caption {
+      margin-top: 12px;
+      font-size: 13.5px;
+      color: var(--ink-secondary);
+      display: flex;
+      justify-content: space-between;
+      gap: var(--space-2);
     }
 
     .service-index {
-      border-top: 1px solid var(--charcoal);
+      border-top: 1px solid var(--ink);
     }
 
     .service-row {
+      position: relative;
       display: grid;
       grid-template-columns: 1fr;
-      gap: 12px;
-      padding: 28px 0;
-      border-bottom: 1px solid var(--rule);
-      align-items: baseline;
+      gap: 10px;
+      padding: var(--space-4) 0;
+      border-bottom: 1px solid var(--hairline);
+      transition: border-color 0.2s var(--ease-out);
     }
 
-    .service-row-head {
-      display: flex;
-      justify-content: space-between;
-      align-items: baseline;
-      gap: 16px;
+    .service-row::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: -1px;
+      width: 0;
+      height: 2px;
+      background-color: var(--live-oak);
+      transition: width 0.32s var(--ease-out);
+    }
+
+    .service-row:hover::before {
+      width: 56px;
     }
 
     .service-row h3 {
-      font-size: clamp(20px, 2.2vw, 24px);
-      font-weight: 600;
-      color: var(--charcoal);
+      font-size: clamp(22px, 2.5vw, 28px);
+      font-weight: 500;
+      color: var(--ink);
     }
 
     .service-row-desc {
-      font-size: 15px;
-      line-height: 1.62;
-      color: var(--charcoal-muted);
-      max-width: 56ch;
+      font-size: 15.5px;
+      line-height: 1.64;
+      color: var(--ink-secondary);
+      max-width: 58ch;
     }
 
     .service-row-meta {
@@ -434,69 +680,147 @@
       align-items: center;
       justify-content: space-between;
       gap: 12px;
-      margin-top: 6px;
+      margin-top: 4px;
     }
 
     .service-scope-note {
       font-size: 13.5px;
-      color: var(--charcoal-muted);
+      color: var(--ink-secondary);
     }
 
     .text-action {
-      display: inline-block;
-      font-size: 14px;
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      font-size: 14.5px;
       font-weight: 600;
-      color: var(--cedar);
-      border-bottom: 1px solid var(--cedar);
-      padding-bottom: 2px;
-      transition: color 0.18s ease, border-color 0.18s ease;
+      color: var(--live-oak);
+      padding: 8px 0;
+      position: relative;
+    }
+
+    .text-action::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 8px;
+      height: 1px;
+      background-color: var(--live-oak);
+      transition: background-color 0.2s var(--ease-out);
     }
 
     .text-action:hover {
-      color: var(--charcoal);
-      border-bottom-color: var(--charcoal);
+      color: var(--ink);
     }
 
-    /* 30-Second Estimate Calculator */
-    .calculator-section {
-      padding-top: clamp(72px, 9vw, 116px);
-      padding-bottom: clamp(72px, 9vw, 116px);
-      background-color: var(--limestone);
-      border-top: 1px solid var(--rule);
-      border-bottom: 1px solid var(--rule);
+    .text-action:hover::after {
+      background-color: var(--ink);
+    }
+
+    /* Architectural Materiality & Craft Standards */
+    .craft-section {
+      padding-top: clamp(64px, 8vw, 112px);
+      padding-bottom: clamp(64px, 8vw, 112px);
+      background-color: var(--surface-stone);
+      border-top: 1px solid var(--hairline);
     }
 
     .section-intro {
-      max-width: 640px;
-      margin-bottom: clamp(36px, 5vw, 56px);
+      max-width: 660px;
+      margin-bottom: clamp(32px, 5vw, 56px);
     }
 
     .section-intro h2 {
-      font-size: clamp(30px, 4.2vw, 46px);
-      margin-bottom: 14px;
+      font-size: clamp(32px, 4.4vw, 48px);
+      margin-bottom: var(--space-2);
     }
 
     .section-intro p {
       font-size: 16.5px;
-      color: var(--charcoal-muted);
+      color: var(--ink-secondary);
       max-width: 56ch;
+    }
+
+    .diptych-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: var(--space-3);
+      margin-bottom: clamp(40px, 6vw, 64px);
+    }
+
+    .diptych-figure {
+      margin: 0;
+    }
+
+    .diptych-frame {
+      overflow: hidden;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--hairline);
+      background: linear-gradient(150deg, #2F4438 0%, #1B2720 60%, #141714 100%);
+      aspect-ratio: 16 / 10;
+    }
+
+    .diptych-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.65s var(--ease-out);
+    }
+
+    .diptych-frame:hover img {
+      transform: scale(1.025);
+    }
+
+    .approach-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      border-top: 1px solid var(--ink);
+    }
+
+    .approach-item {
+      padding: var(--space-4) 0;
+      border-bottom: 1px solid var(--hairline);
+    }
+
+    .approach-item h3 {
+      font-size: 23px;
+      font-weight: 500;
+      margin-bottom: 12px;
+      color: var(--ink);
+    }
+
+    .approach-item p {
+      font-size: 15.5px;
+      color: var(--ink-secondary);
+      max-width: 46ch;
+      line-height: 1.65;
+    }
+
+    /* 30-Second Estimate Calculator */
+    .calculator-section {
+      padding-top: clamp(64px, 9vw, 120px);
+      padding-bottom: clamp(64px, 9vw, 120px);
+      background-color: var(--canvas);
+      border-top: 1px solid var(--hairline);
     }
 
     .calc-panel {
       display: grid;
       grid-template-columns: 1fr;
-      background-color: var(--white);
-      border: 1px solid var(--rule);
-      border-radius: 2px;
+      background-color: var(--surface-elevated);
+      border: 1px solid var(--hairline);
+      border-radius: var(--radius-md);
+      overflow: hidden;
     }
 
     .calc-controls {
-      padding: clamp(24px, 4vw, 44px);
-      border-bottom: 1px solid var(--rule);
+      padding: clamp(24px, 4vw, 48px);
+      border-bottom: 1px solid var(--hairline);
     }
 
     .calc-group {
-      margin-bottom: 32px;
+      margin-bottom: var(--space-4);
     }
 
     .calc-group:last-child {
@@ -505,11 +829,11 @@
 
     .calc-label {
       display: block;
-      font-family: 'Archivo', sans-serif;
-      font-size: 15px;
+      font-family: var(--font-sans);
+      font-size: 14.5px;
       font-weight: 600;
-      color: var(--charcoal);
-      margin-bottom: 14px;
+      color: var(--ink);
+      margin-bottom: 12px;
     }
 
     .option-grid {
@@ -520,38 +844,39 @@
 
     .choice-btn {
       width: 100%;
+      min-height: 64px;
       text-align: left;
-      padding: 16px 18px;
-      background-color: var(--white);
-      border: 1px solid var(--rule);
-      border-radius: 2px;
+      padding: 14px 16px;
+      background-color: var(--canvas);
+      border: 1px solid var(--hairline);
+      border-radius: var(--radius-sm);
       font-family: inherit;
       cursor: pointer;
-      transition: border-color 0.16s ease, background-color 0.16s ease;
+      transition: border-color 0.18s var(--ease-out), background-color 0.18s var(--ease-out), box-shadow 0.18s var(--ease-out);
     }
 
     .choice-btn:hover {
-      border-color: var(--charcoal);
+      border-color: var(--ink);
+      background-color: var(--surface-elevated);
     }
 
     .choice-btn.active {
-      border-color: var(--cedar);
-      background-color: var(--cedar-tint);
-      box-shadow: inset 3px 0 0 0 var(--cedar);
+      border-color: var(--live-oak);
+      background-color: var(--sage-wash);
+      box-shadow: inset 3px 0 0 0 var(--live-oak);
     }
 
     .choice-title {
       display: block;
-      font-family: 'Archivo', sans-serif;
       font-size: 15.5px;
       font-weight: 600;
-      color: var(--charcoal);
+      color: var(--ink);
     }
 
     .choice-sub {
       display: block;
-      font-size: 13px;
-      color: var(--charcoal-muted);
+      font-size: 13.5px;
+      color: var(--ink-secondary);
       margin-top: 3px;
     }
 
@@ -562,29 +887,29 @@
     }
 
     .size-btn {
+      min-height: 60px;
       text-align: left;
-      padding: 15px 16px;
-      background-color: var(--white);
-      border: 1px solid var(--rule);
-      border-radius: 2px;
+      padding: 14px 16px;
+      background-color: var(--canvas);
+      border: 1px solid var(--hairline);
+      border-radius: var(--radius-sm);
       font-family: inherit;
       cursor: pointer;
-      transition: border-color 0.16s ease, background-color 0.16s ease;
+      transition: border-color 0.18s var(--ease-out), background-color 0.18s var(--ease-out), color 0.18s var(--ease-out);
     }
 
     .size-btn:hover {
-      border-color: var(--charcoal);
+      border-color: var(--ink);
     }
 
     .size-btn.active {
-      border-color: var(--charcoal);
-      background-color: var(--charcoal);
-      color: var(--white);
+      border-color: var(--ink);
+      background-color: var(--ink);
+      color: #FFFFFF;
     }
 
     .size-name {
       display: block;
-      font-family: 'Archivo', sans-serif;
       font-size: 15px;
       font-weight: 600;
       color: inherit;
@@ -592,68 +917,76 @@
 
     .size-scope {
       display: block;
-      font-size: 12.5px;
-      color: var(--charcoal-muted);
+      font-size: 13px;
+      color: var(--ink-secondary);
       margin-top: 3px;
       font-variant-numeric: tabular-nums;
     }
 
     .size-btn.active .size-scope {
-      color: rgba(255, 255, 255, 0.78);
+      color: rgba(247, 246, 242, 0.82);
     }
 
     .city-select {
       width: 100%;
-      padding: 14px 16px;
+      min-height: 48px;
+      padding: 12px 16px;
       font-family: inherit;
-      font-size: 15px;
-      color: var(--charcoal);
-      background-color: var(--white);
-      border: 1px solid var(--rule);
-      border-radius: 2px;
-      appearance: auto;
+      font-size: 16px;
+      color: var(--ink);
+      background-color: var(--canvas);
+      border: 1px solid var(--hairline);
+      border-radius: var(--radius-sm);
+      cursor: pointer;
     }
 
-    .city-select:focus {
-      outline: 2px solid var(--cedar);
-      outline-offset: 1px;
-      border-color: var(--cedar);
+    .city-select:hover {
+      border-color: var(--ink);
     }
 
-    /* Calculator Output + Quote Form */
+    /* Calculator Summary & Quote Form (Dark Basalt Surface) */
     .calc-summary {
-      padding: clamp(24px, 4vw, 44px);
-      background-color: var(--charcoal);
-      color: var(--white);
+      padding: clamp(24px, 4vw, 48px);
+      background-color: var(--dark-ground);
+      color: var(--on-dark);
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      gap: 28px;
+      gap: var(--space-4);
+    }
+
+    .calc-summary :focus-visible {
+      outline-color: var(--accent-moss);
     }
 
     .estimate-context {
-      font-size: 13.5px;
-      color: rgba(239, 236, 230, 0.76);
-      margin-bottom: 10px;
+      font-size: 14px;
+      color: var(--on-dark-muted);
+      margin-bottom: var(--space-1);
     }
 
     .estimate-range {
-      font-family: 'Archivo', sans-serif;
-      font-size: clamp(34px, 4.8vw, 48px);
-      font-weight: 700;
-      letter-spacing: -0.03em;
+      font-family: var(--font-display);
+      font-size: clamp(36px, 5vw, 52px);
+      font-weight: 500;
+      letter-spacing: -0.025em;
       font-variant-numeric: tabular-nums;
-      color: var(--white);
+      color: #FFFFFF;
       line-height: 1.05;
       margin-bottom: 10px;
+      transition: opacity 0.18s var(--ease-out);
+    }
+
+    .estimate-range.updating {
+      opacity: 0.45;
     }
 
     .estimate-timeline {
-      font-size: 14px;
-      color: rgba(239, 236, 230, 0.8);
-      padding-bottom: 22px;
-      border-bottom: 1px solid var(--rule-dark);
-      margin-bottom: 20px;
+      font-size: 14.5px;
+      color: #D7E2DB;
+      padding-bottom: var(--space-3);
+      border-bottom: 1px solid var(--dark-hairline);
+      margin-bottom: var(--space-3);
     }
 
     .scope-list {
@@ -662,85 +995,111 @@
       margin: 0;
       display: grid;
       gap: 10px;
-      font-size: 14px;
-      color: rgba(239, 236, 230, 0.9);
+      font-size: 14.5px;
+      color: rgba(247, 246, 242, 0.92);
     }
 
     .scope-list li {
-      padding-left: 18px;
+      padding-left: 20px;
       position: relative;
+      line-height: 1.5;
     }
 
     .scope-list li::before {
       content: "";
       position: absolute;
       left: 0;
-      top: 9px;
-      width: 8px;
+      top: 10px;
+      width: 10px;
       height: 1px;
-      background-color: #8CA696;
+      background-color: var(--accent-moss);
     }
 
     .quote-box {
-      padding-top: 24px;
-      border-top: 1px solid var(--rule-dark);
+      padding-top: var(--space-3);
+      border-top: 1px solid var(--dark-hairline);
     }
 
     .quote-box h3 {
-      font-size: 20px;
-      color: var(--white);
+      font-size: 24px;
+      color: #FFFFFF;
       margin-bottom: 6px;
     }
 
     .quote-box-sub {
-      font-size: 13.5px;
-      color: rgba(239, 236, 230, 0.74);
-      margin-bottom: 18px;
+      font-size: 14px;
+      color: var(--on-dark-muted);
+      margin-bottom: var(--space-3);
     }
 
     .form-fields {
       display: grid;
       grid-template-columns: 1fr;
-      gap: 12px;
-      margin-bottom: 14px;
+      gap: 14px;
+      margin-bottom: var(--space-2);
+    }
+
+    .field-group {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .field-label {
+      font-size: 13.5px;
+      font-weight: 500;
+      color: rgba(247, 246, 242, 0.9);
     }
 
     .field-input {
       width: 100%;
-      padding: 13px 14px;
+      min-height: 48px;
+      padding: 12px 14px;
       font-family: inherit;
-      font-size: 14.5px;
-      color: var(--white);
-      background-color: #222522;
-      border: 1px solid #3A3F3A;
-      border-radius: 2px;
+      font-size: 16px;
+      color: #FFFFFF;
+      background-color: var(--dark-surface);
+      border: 1px solid #39443E;
+      border-radius: var(--radius-sm);
+      transition: border-color 0.18s var(--ease-out);
     }
 
     .field-input::placeholder {
-      color: rgba(239, 236, 230, 0.5);
+      color: rgba(184, 192, 186, 0.62);
     }
 
     .field-input:focus {
-      outline: 2px solid #8CA696;
+      outline: 2px solid var(--accent-moss);
+      outline-offset: 1px;
       border-color: transparent;
+    }
+
+    .field-error {
+      font-size: 13px;
+      color: #F4B4A4;
+      min-height: 18px;
+      display: none;
+    }
+
+    .field-error.visible {
+      display: block;
     }
 
     .quote-submit {
       width: 100%;
-      background-color: var(--white);
-      color: var(--charcoal);
+      background-color: var(--canvas);
+      color: var(--ink);
       font-weight: 600;
-      padding: 15px 20px;
     }
 
     .quote-submit:hover {
-      background-color: var(--limestone);
+      background-color: #FFFFFF;
     }
 
     .quote-confirm {
       display: none;
-      padding-top: 24px;
-      border-top: 1px solid var(--rule-dark);
+      padding-top: var(--space-3);
+      border-top: 1px solid var(--dark-hairline);
     }
 
     .quote-confirm.visible {
@@ -748,72 +1107,42 @@
     }
 
     .quote-confirm h3 {
-      font-size: 20px;
-      color: var(--white);
+      font-size: 24px;
+      color: #FFFFFF;
       margin-bottom: 10px;
     }
 
     .quote-confirm p {
-      font-size: 14px;
-      color: rgba(239, 236, 230, 0.88);
-      margin-bottom: 14px;
+      font-size: 14.5px;
+      color: rgba(247, 246, 242, 0.9);
+      margin-bottom: var(--space-2);
       line-height: 1.6;
     }
 
     .quote-confirm a {
-      color: var(--white);
-      border-bottom: 1px solid rgba(255, 255, 255, 0.5);
+      color: #FFFFFF;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.56);
     }
 
     .btn-ghost-dark {
       background-color: transparent;
-      color: var(--white);
-      border: 1px solid #4A504A;
-      padding: 11px 16px;
-      font-size: 13.5px;
+      color: #FFFFFF;
+      border: 1px solid #4A5750;
+      min-height: 44px;
+      padding: 10px 18px;
+      font-size: 14px;
     }
 
     .btn-ghost-dark:hover {
-      border-color: var(--white);
-    }
-
-    /* Approach / Craft Standards */
-    .approach-section {
-      padding-top: clamp(72px, 9vw, 120px);
-      padding-bottom: clamp(72px, 9vw, 120px);
-      background-color: var(--white);
-    }
-
-    .approach-grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      border-top: 1px solid var(--charcoal);
-    }
-
-    .approach-item {
-      padding: 32px 0;
-      border-bottom: 1px solid var(--rule);
-    }
-
-    .approach-item h3 {
-      font-size: 21px;
-      margin-bottom: 12px;
-      color: var(--charcoal);
-    }
-
-    .approach-item p {
-      font-size: 15px;
-      color: var(--charcoal-muted);
-      max-width: 44ch;
-      line-height: 1.65;
+      border-color: #FFFFFF;
     }
 
     /* Service Areas */
     .areas-section {
-      padding-top: clamp(64px, 8vw, 96px);
-      padding-bottom: clamp(64px, 8vw, 96px);
-      background-color: var(--limestone);
-      border-top: 1px solid var(--rule);
+      padding-top: clamp(64px, 8vw, 104px);
+      padding-bottom: clamp(64px, 8vw, 104px);
+      background-color: var(--surface-stone);
+      border-top: 1px solid var(--hairline);
     }
 
     .areas-layout {
@@ -824,70 +1153,74 @@
     }
 
     .areas-copy h2 {
-      font-size: clamp(28px, 3.8vw, 40px);
-      margin-bottom: 14px;
+      font-size: clamp(30px, 4vw, 44px);
+      margin-bottom: var(--space-2);
     }
 
     .areas-copy p {
-      font-size: 15.5px;
-      color: var(--charcoal-muted);
+      font-size: 16px;
+      color: var(--ink-secondary);
       max-width: 46ch;
-      margin-bottom: 24px;
+      margin-bottom: var(--space-3);
     }
 
     .city-roster {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
-      border-top: 1px solid var(--charcoal);
+      border-top: 1px solid var(--ink);
     }
 
     .city-cell {
       padding: 20px 12px 20px 0;
-      border-bottom: 1px solid var(--rule);
-      font-family: 'Archivo', sans-serif;
-      font-size: 19px;
-      font-weight: 600;
-      color: var(--charcoal);
+      border-bottom: 1px solid var(--hairline);
+      font-family: var(--font-display);
+      font-size: 21px;
+      font-weight: 500;
+      color: var(--ink);
     }
 
     .city-cell span {
       display: block;
-      font-family: 'Inter', sans-serif;
-      font-size: 13px;
+      font-family: var(--font-sans);
+      font-size: 13.5px;
       font-weight: 400;
-      color: var(--charcoal-muted);
-      margin-top: 3px;
+      color: var(--ink-secondary);
+      margin-top: 4px;
     }
 
     /* Footer */
     .site-footer {
-      background-color: var(--charcoal);
-      color: rgba(239, 236, 230, 0.82);
-      padding-top: clamp(56px, 7vw, 84px);
-      padding-bottom: 32px;
+      background-color: var(--dark-ground);
+      color: var(--on-dark-muted);
+      padding-top: clamp(56px, 7vw, 88px);
+      padding-bottom: var(--space-4);
+    }
+
+    .site-footer :focus-visible {
+      outline-color: var(--accent-moss);
     }
 
     .footer-grid {
       display: grid;
       grid-template-columns: 1fr;
-      gap: 36px;
-      padding-bottom: 44px;
-      border-bottom: 1px solid var(--rule-dark);
+      gap: var(--space-5);
+      padding-bottom: var(--space-6);
+      border-bottom: 1px solid var(--dark-hairline);
     }
 
     .footer-brand {
-      font-family: 'Archivo', sans-serif;
-      font-size: 20px;
-      font-weight: 700;
-      color: var(--white);
+      font-family: var(--font-display);
+      font-size: 23px;
+      font-weight: 600;
+      color: #FFFFFF;
       margin-bottom: 12px;
     }
 
     .footer-desc {
       font-size: 14.5px;
-      color: rgba(239, 236, 230, 0.72);
-      max-width: 36ch;
-      margin-bottom: 18px;
+      color: var(--on-dark-muted);
+      max-width: 38ch;
+      margin-bottom: var(--space-3);
     }
 
     .footer-contact {
@@ -899,22 +1232,23 @@
     }
 
     .footer-contact a {
-      color: var(--white);
+      color: #FFFFFF;
       width: fit-content;
-      border-bottom: 1px solid rgba(255, 255, 255, 0.25);
-      padding-bottom: 2px;
+      padding: 4px 0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.28);
+      transition: border-color 0.2s var(--ease-out);
     }
 
     .footer-contact a:hover {
-      border-bottom-color: var(--white);
+      border-bottom-color: #FFFFFF;
     }
 
     .footer-heading {
-      font-family: 'Archivo', sans-serif;
-      font-size: 15px;
+      font-family: var(--font-sans);
+      font-size: 14.5px;
       font-weight: 600;
-      color: var(--white);
-      margin-bottom: 14px;
+      color: #FFFFFF;
+      margin-bottom: var(--space-2);
     }
 
     .footer-list {
@@ -922,36 +1256,81 @@
       padding: 0;
       margin: 0;
       display: grid;
-      gap: 9px;
+      gap: 6px;
       font-size: 14.5px;
     }
 
     .footer-list a {
-      color: rgba(239, 236, 230, 0.76);
-      transition: color 0.16s ease;
+      display: inline-block;
+      padding: 4px 0;
+      color: var(--on-dark-muted);
+      transition: color 0.18s var(--ease-out);
     }
 
     .footer-list a:hover {
-      color: var(--white);
+      color: #FFFFFF;
     }
 
     .footer-bottom {
-      padding-top: 24px;
+      padding-top: var(--space-3);
       display: flex;
       flex-direction: column;
       gap: 10px;
-      font-size: 13px;
-      color: rgba(239, 236, 230, 0.58);
+      font-size: 13.5px;
+      color: rgba(184, 192, 186, 0.86);
     }
 
     .preview-note {
-      color: rgba(239, 236, 230, 0.72);
+      color: var(--on-dark-muted);
+    }
+
+    /* Subtle Section Scroll Reveal (Progressive Enhancement) */
+    .reveal-section {
+      transition: opacity 0.55s var(--ease-out), transform 0.55s var(--ease-out);
+    }
+
+    .js-ready .reveal-section {
+      opacity: 0;
+      transform: translateY(16px);
+    }
+
+    .js-ready .reveal-section.in-view {
+      opacity: 1;
+      transform: translateY(0);
     }
 
     /* Responsive Breakpoints */
     @media (min-width: 640px) {
       .header-phone {
         display: inline-block;
+      }
+
+      .hero-actions {
+        flex-direction: row;
+        flex-wrap: wrap;
+      }
+
+      .hero-actions .btn {
+        width: auto;
+      }
+
+      .fact-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+
+      .fact-cell {
+        border-bottom: none;
+        border-right: 1px solid var(--hairline);
+        padding: var(--space-3) var(--space-4);
+      }
+
+      .fact-cell:first-child {
+        padding-left: 0;
+      }
+
+      .fact-cell:last-child {
+        border-right: none;
+        padding-right: 0;
       }
 
       .option-grid {
@@ -968,25 +1347,6 @@
 
       .form-field-full {
         grid-column: 1 / -1;
-      }
-
-      .fact-grid {
-        grid-template-columns: repeat(3, 1fr);
-      }
-
-      .fact-cell {
-        border-bottom: none;
-        border-right: 1px solid var(--rule);
-        padding: 24px 28px;
-      }
-
-      .fact-cell:first-child {
-        padding-left: 0;
-      }
-
-      .fact-cell:last-child {
-        border-right: none;
-        padding-right: 0;
       }
 
       .city-roster {
@@ -1007,14 +1367,13 @@
         display: none;
       }
 
-      .hero-layout {
-        grid-template-columns: 0.96fr 1.04fr;
-        gap: 56px;
-        align-items: center;
+      .hero-grid {
+        grid-template-columns: 1.35fr 0.65fr;
+        gap: var(--space-6);
       }
 
-      .photo-frame {
-        aspect-ratio: 5 / 4;
+      .hero-plate {
+        display: block;
       }
 
       .services-layout {
@@ -1026,13 +1385,14 @@
         top: 108px;
       }
 
-      .calc-panel {
-        grid-template-columns: 1.06fr 0.94fr;
+      .diptych-grid {
+        grid-template-columns: 1.3fr 0.9fr;
+        align-items: stretch;
       }
 
-      .calc-controls {
-        border-bottom: none;
-        border-right: 1px solid var(--rule);
+      .diptych-frame {
+        aspect-ratio: auto;
+        height: 440px;
       }
 
       .approach-grid {
@@ -1041,8 +1401,8 @@
 
       .approach-item {
         border-bottom: none;
-        border-right: 1px solid var(--rule);
-        padding: 36px 32px 12px;
+        border-right: 1px solid var(--hairline);
+        padding: var(--space-4) var(--space-4) var(--space-1);
       }
 
       .approach-item:first-child {
@@ -1052,6 +1412,15 @@
       .approach-item:last-child {
         border-right: none;
         padding-right: 0;
+      }
+
+      .calc-panel {
+        grid-template-columns: 1.06fr 0.94fr;
+      }
+
+      .calc-controls {
+        border-bottom: none;
+        border-right: 1px solid var(--hairline);
       }
 
       .areas-layout {
@@ -1069,6 +1438,14 @@
       html {
         scroll-behavior: auto;
       }
+
+      .hero-reveal,
+      .js-ready .reveal-section {
+        opacity: 1 !important;
+        transform: none !important;
+        animation: none !important;
+      }
+
       *, *::before, *::after {
         transition: none !important;
       }
@@ -1076,7 +1453,9 @@
   </style>
 </head>
 <body>
-  <header class="site-header">
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header" id="siteHeader">
     <div class="container header-inner">
       <a href="#top" class="brand" aria-label="Castro Family Landscaping Home">
         <span class="brand-name">Castro Family Landscaping</span>
@@ -1085,16 +1464,16 @@
 
       <nav class="primary-nav" aria-label="Primary Navigation">
         <a href="#services">Services</a>
+        <a href="#craft">Our craft</a>
         <a href="#calculator">Estimate calculator</a>
-        <a href="#approach">Our approach</a>
         <a href="#areas">Service areas</a>
       </nav>
 
       <div class="header-actions">
         <a href="tel:5123376335" class="header-phone">(512) 337-6335</a>
-        <a href="#calculator" class="btn btn-primary btn-compact">Estimate project</a>
-        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu" aria-expanded="false">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square">
+        <a href="#calculator" class="btn btn-header">Estimate</a>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobileMenu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" aria-hidden="true">
             <line x1="4" y1="7" x2="20" y2="7"></line>
             <line x1="4" y1="12" x2="20" y2="12"></line>
             <line x1="4" y1="17" x2="20" y2="17"></line>
@@ -1105,88 +1484,102 @@
 
     <nav class="mobile-menu" id="mobileMenu" aria-label="Mobile Navigation">
       <a href="#services">Services</a>
+      <a href="#craft">Our craft</a>
       <a href="#calculator">30-second estimate calculator</a>
-      <a href="#approach">Our approach</a>
       <a href="#areas">Service areas</a>
       <a href="tel:5123376335">Call (512) 337-6335</a>
     </nav>
   </header>
 
-  <main id="top">
-    <!-- Hero -->
-    <section class="hero">
-      <div class="container hero-layout">
-        <div class="hero-copy">
-          <p class="hero-origin">Family-owned in Austin since 2015</p>
-          <h1>Stonework, grading, and living grounds for Austin homes.</h1>
-          <p class="hero-lead">
-            Castro Family Landscaping designs and builds limestone patios, structural retaining walls, foundation-safe drainage, and fresh Texas lawns engineered for Central Texas clay soil and weather.
-          </p>
-          <div class="hero-actions">
-            <a href="#calculator" class="btn btn-primary">Try 30-second estimate</a>
-            <a href="tel:5123376335" class="btn btn-secondary">Call (512) 337-6335</a>
-          </div>
-        </div>
+  <main id="main-content">
+    <!-- Full-Bleed Architectural Hero -->
+    <section class="hero" id="top" aria-label="Introduction">
+      <div class="hero-media">
+        <img
+          src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=2000&q=85"
+          alt="Modern residential stone patio and architectural landscaping with crisp lawn borders"
+          width="2000"
+          height="1333"
+          loading="eager"
+          decoding="async"
+          onerror="this.style.display='none'"
+        >
+      </div>
+      <div class="hero-scrim" aria-hidden="true"></div>
 
-        <div class="hero-photo-block">
-          <div class="photo-frame">
-            <img
-              src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1600&q=85"
-              alt="Modern residential stone patio and clean architectural landscaping"
-              loading="eager"
-              decoding="async"
-              onerror="this.style.display='none'"
-            >
+      <div class="container hero-content">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <p class="hero-origin hero-reveal">Family-owned in Austin since 2015</p>
+            <h1 class="hero-reveal hero-reveal-2">Stonework, grading, and living grounds for Austin homes.</h1>
+            <p class="hero-lead hero-reveal hero-reveal-3">
+              Castro Family Landscaping designs and builds limestone patios, structural retaining walls, foundation-safe drainage, and fresh Texas lawns engineered for Central Texas clay soil and weather.
+            </p>
+            <div class="hero-actions hero-reveal hero-reveal-4">
+              <a href="#calculator" class="btn btn-hero-primary">Try 30-second estimate</a>
+              <a href="tel:5123376335" class="btn btn-hero-secondary">Call (512) 337-6335</a>
+            </div>
           </div>
-          <div class="photo-caption">
-            <span>Architectural patios, retaining walls, and drainage</span>
-            <span>Austin and Central Texas</span>
-          </div>
+
+          <aside class="hero-plate hero-reveal hero-reveal-4" aria-label="Studio credentials">
+            <p class="hero-plate-title">Built for Hill Country ground</p>
+            <p class="hero-plate-copy">
+              Full-depth excavation, compacted crushed-limestone bases, and laser-checked drainage handled directly by our family crew.
+            </p>
+            <p class="hero-plate-meta">Free on-site walkthroughs across Greater Austin</p>
+          </aside>
         </div>
       </div>
+    </section>
 
-      <div class="fact-strip" aria-label="Company overview">
-        <div class="container fact-grid">
-          <div class="fact-cell">
-            <span class="fact-title">Established in 2015</span>
-            <span class="fact-detail">Over a decade building residential grounds across Greater Austin.</span>
-          </div>
-          <div class="fact-cell">
-            <span class="fact-title">Six Central Texas cities</span>
-            <span class="fact-detail">Austin, Pflugerville, Round Rock, Cedar Park, Manor, and Elgin.</span>
-          </div>
-          <div class="fact-cell">
-            <span class="fact-title">Direct family crew</span>
-            <span class="fact-detail">Free on-site walkthroughs, itemized quotes, and zero sub-crew handoffs.</span>
-          </div>
+    <!-- Architectural Fact Strip -->
+    <section class="fact-strip" aria-label="Company overview">
+      <div class="container fact-grid">
+        <div class="fact-cell">
+          <span class="fact-title">Established in 2015</span>
+          <span class="fact-detail">Over a decade building residential grounds across Greater Austin.</span>
+        </div>
+        <div class="fact-cell">
+          <span class="fact-title">Six Central Texas cities</span>
+          <span class="fact-detail">Austin, Pflugerville, Round Rock, Cedar Park, Manor, and Elgin.</span>
+        </div>
+        <div class="fact-cell">
+          <span class="fact-title">Direct family crew</span>
+          <span class="fact-detail">Free on-site walkthroughs, itemized quotes, and zero sub-crew handoffs.</span>
         </div>
       </div>
     </section>
 
     <!-- Services: Asymmetric 2-Column Architectural Index -->
-    <section class="services-section" id="services">
+    <section class="services-section reveal-section" id="services">
       <div class="container services-layout">
         <div class="services-aside">
           <h2>What we build and maintain</h2>
           <p>
             Every Central Texas lot carries its own grade, clay movement, and sun exposure. Our team handles both the heavy site construction beneath the surface and the finished stonework and planting above it.
           </p>
-          <div class="aside-photo">
-            <img
-              src="https://images.unsplash.com/photo-1558904541-efa843a96f01?auto=format&fit=crop&w=1200&q=85"
-              alt="Structured residential backyard terrace with crisp stone borders and lush planting"
-              loading="lazy"
-              decoding="async"
-              onerror="this.style.display='none'"
-            >
-          </div>
+          <figure class="aside-figure">
+            <div class="aside-photo">
+              <img
+                src="https://images.unsplash.com/photo-1558904541-efa843a96f01?auto=format&fit=crop&w=1400&q=85"
+                alt="Structured residential backyard terrace with crisp stone borders and lush planting"
+                width="1400"
+                height="1050"
+                loading="lazy"
+                decoding="async"
+                onerror="this.style.display='none'"
+              >
+            </div>
+            <figcaption class="figure-caption">
+              <span>Terraced stone borders and planting</span>
+              <span>Central Texas</span>
+            </figcaption>
+          </figure>
         </div>
 
         <div class="service-index" aria-label="Landscaping and hardscape services">
           <article class="service-row">
-            <div class="service-row-head">
-              <h3>Patios &amp; Hardscapes</h3>
-            </div>
+            <h3>Patios &amp; Hardscapes</h3>
             <p class="service-row-desc">
               Flagstone patios, architectural paver walkways, fire pits, and outdoor seating terraces set on compacted crushed-limestone bases so joints stay tight and level through Texas summers.
             </p>
@@ -1197,9 +1590,7 @@
           </article>
 
           <article class="service-row">
-            <div class="service-row-head">
-              <h3>Drainage &amp; Grading</h3>
-            </div>
+            <h3>Drainage &amp; Grading</h3>
             <p class="service-row-desc">
               French drains, catch basins, downspout routing, and laser-checked yard re-grading built to move Austin flash-rain runoff cleanly away from your slab and planting beds.
             </p>
@@ -1210,9 +1601,7 @@
           </article>
 
           <article class="service-row">
-            <div class="service-row-head">
-              <h3>Retaining Walls</h3>
-            </div>
+            <h3>Retaining Walls</h3>
             <p class="service-row-desc">
               Austin limestone and structural segmental retaining walls built with compacted road-base footings, washed gravel backfill, and perforated weep drainage to hold sloped yards cleanly.
             </p>
@@ -1223,9 +1612,7 @@
           </article>
 
           <article class="service-row">
-            <div class="service-row-head">
-              <h3>Sod Installation</h3>
-            </div>
+            <h3>Sod Installation</h3>
             <p class="service-row-desc">
               Complete old-turf removal, fresh topsoil grading, and tight-seam installation of Texas-grown Zoysia, Bermuda, or St. Augustine pallets rolled for rapid root contact.
             </p>
@@ -1236,9 +1623,7 @@
           </article>
 
           <article class="service-row">
-            <div class="service-row-head">
-              <h3>Landscape Design</h3>
-            </div>
+            <h3>Landscape Design</h3>
             <p class="service-row-desc">
               Drought-hardy Central Texas native plantings, mortared stone bed edging, xeriscape layouts, and river rock accents planned for year-round structure and lower water use.
             </p>
@@ -1249,9 +1634,7 @@
           </article>
 
           <article class="service-row">
-            <div class="service-row-head">
-              <h3>Tree &amp; Lawn Care</h3>
-            </div>
+            <h3>Tree &amp; Lawn Care</h3>
             <p class="service-row-desc">
               Canopy trimming, storm cleanup, seasonal mulching, and dependable recurring lawn maintenance to keep mature oaks, beds, and turf sharp through every season.
             </p>
@@ -1264,8 +1647,79 @@
       </div>
     </section>
 
+    <!-- Materiality & Craft Standards -->
+    <section class="craft-section reveal-section" id="craft">
+      <div class="container">
+        <div class="section-intro">
+          <h2>Built for Central Texas soil, backed by our family name</h2>
+          <p>
+            Good landscape construction is mostly invisible once it is finished. We invest the time in excavation, base compaction, and drainage so your yard holds up years after the crew leaves.
+          </p>
+        </div>
+
+        <div class="diptych-grid">
+          <figure class="diptych-figure">
+            <div class="diptych-frame">
+              <img
+                src="https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?auto=format&fit=crop&w=1400&q=85"
+                alt="Architectural outdoor stone patio and modern residential lawn transition"
+                width="1400"
+                height="933"
+                loading="lazy"
+                decoding="async"
+                onerror="this.style.display='none'"
+              >
+            </div>
+            <figcaption class="figure-caption">
+              <span>Clean patio-to-turf elevation transitions</span>
+              <span>Hardscapes &amp; grading</span>
+            </figcaption>
+          </figure>
+
+          <figure class="diptych-figure">
+            <div class="diptych-frame">
+              <img
+                src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85"
+                alt="Contemporary residential courtyard with stone walkways and manicured greenery"
+                width="1200"
+                height="900"
+                loading="lazy"
+                decoding="async"
+                onerror="this.style.display='none'"
+              >
+            </div>
+            <figcaption class="figure-caption">
+              <span>Structured outdoor living corridors</span>
+              <span>Residential grounds</span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="approach-grid">
+          <div class="approach-item">
+            <h3>Proper preparation underneath</h3>
+            <p>
+              Austin clay expands and shifts with every wet-dry cycle. We excavate to full depth, compact crushed limestone base in lifts, and route runoff away from slabs before laying a single stone or pallet of sod.
+            </p>
+          </div>
+          <div class="approach-item">
+            <h3>Direct family crew</h3>
+            <p>
+              You speak directly with the people measuring, planning, and building your yard. No unannounced subcontractor handoffs, clear daily progress, and a clean job site at the end of every shift.
+            </p>
+          </div>
+          <div class="approach-item">
+            <h3>Itemized written quotes</h3>
+            <p>
+              Start with our 30-second ballpark calculator online, then receive a clear written scope after our free on-site walkthrough so materials, grading, and timelines are settled upfront.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- 30-Second Project Estimate Calculator -->
-    <section class="calculator-section" id="calculator">
+    <section class="calculator-section reveal-section" id="calculator">
       <div class="container">
         <div class="section-intro">
           <h2>30-second project estimate calculator</h2>
@@ -1277,8 +1731,8 @@
         <div class="calc-panel">
           <div class="calc-controls">
             <div class="calc-group">
-              <span class="calc-label">1. Primary project</span>
-              <div class="option-grid" id="serviceOptions" role="group" aria-label="Primary project type">
+              <span class="calc-label" id="serviceLabel">1. Primary project</span>
+              <div class="option-grid" id="serviceOptions" role="group" aria-labelledby="serviceLabel">
                 <button type="button" class="choice-btn active" data-service="patio" aria-pressed="true">
                   <span class="choice-title">Patio &amp; Hardscape</span>
                   <span class="choice-sub">Flagstone, pavers, seating</span>
@@ -1299,8 +1753,8 @@
             </div>
 
             <div class="calc-group">
-              <span class="calc-label">2. Approximate project size</span>
-              <div class="size-grid" id="sizeOptions" role="group" aria-label="Project size">
+              <span class="calc-label" id="sizeLabel">2. Approximate project size</span>
+              <div class="size-grid" id="sizeOptions" role="group" aria-labelledby="sizeLabel">
                 <button type="button" class="size-btn" data-size="small" aria-pressed="false">
                   <span class="size-name">Small</span>
                   <span class="size-scope" id="scopeSmall">150 to 250 sq ft</span>
@@ -1330,7 +1784,7 @@
           </div>
 
           <div class="calc-summary">
-            <div>
+            <div aria-live="polite">
               <p class="estimate-context" id="resultContext">Estimated ballpark for Patio &amp; Hardscape (Medium)</p>
               <div class="estimate-range" id="resultPrice">$6,500 - $11,500</div>
               <p class="estimate-timeline" id="resultTimeline">Typical build time: 3 to 5 days in Austin</p>
@@ -1342,13 +1796,24 @@
               </ul>
             </div>
 
-            <form class="quote-box" id="quoteForm">
+            <form class="quote-box" id="quoteForm" novalidate>
               <h3>Request exact on-site quote</h3>
               <p class="quote-box-sub">Schedule a free site visit for exact measurements and stone or turf samples.</p>
               <div class="form-fields">
-                <input type="text" class="field-input" id="leadName" name="name" placeholder="Your name" required>
-                <input type="tel" class="field-input" id="leadPhone" name="phone" placeholder="Phone number" required>
-                <input type="email" class="field-input form-field-full" id="leadEmail" name="email" placeholder="Email address (optional)">
+                <div class="field-group">
+                  <label for="leadName" class="field-label">Your name</label>
+                  <input type="text" class="field-input" id="leadName" name="name" autocomplete="name" placeholder="Jordan Morales" required>
+                  <span class="field-error" id="nameError">Enter your name so we know who to ask for.</span>
+                </div>
+                <div class="field-group">
+                  <label for="leadPhone" class="field-label">Phone number</label>
+                  <input type="tel" class="field-input" id="leadPhone" name="phone" autocomplete="tel" placeholder="(512) 555-0194" required>
+                  <span class="field-error" id="phoneError">Enter a phone number to confirm your walkthrough.</span>
+                </div>
+                <div class="field-group form-field-full">
+                  <label for="leadEmail" class="field-label">Email address (optional)</label>
+                  <input type="email" class="field-input" id="leadEmail" name="email" autocomplete="email" placeholder="jordan@example.com">
+                </div>
               </div>
               <button type="submit" class="btn quote-submit">Request exact on-site quote</button>
             </form>
@@ -1364,41 +1829,8 @@
       </div>
     </section>
 
-    <!-- Approach -->
-    <section class="approach-section" id="approach">
-      <div class="container">
-        <div class="section-intro">
-          <h2>Built for Central Texas soil, backed by our family name</h2>
-          <p>
-            Good landscape construction is mostly invisible once it is finished. We invest the time in excavation, base compaction, and drainage so your yard holds up years after the crew leaves.
-          </p>
-        </div>
-
-        <div class="approach-grid">
-          <div class="approach-item">
-            <h3>Proper preparation underneath</h3>
-            <p>
-              Austin clay expands and shifts with every wet-dry cycle. We excavate to full depth, compact crushed limestone base in lifts, and route runoff away from slabs before laying a single stone or pallet of sod.
-            </p>
-          </div>
-          <div class="approach-item">
-            <h3>Direct family crew</h3>
-            <p>
-              You speak directly with the people measuring, planning, and building your yard. No unannounced subcontractor handoffs, clear daily progress, and a clean job site at the end of every shift.
-            </p>
-          </div>
-          <div class="approach-item">
-            <h3>Itemized written quotes</h3>
-            <p>
-              Start with our 30-second ballpark calculator online, then receive a clear written scope after our free on-site walkthrough so materials, grading, and timelines are settled upfront.
-            </p>
-          </div>
-        </div>
-      </div>
-    </section>
-
     <!-- Service Areas -->
-    <section class="areas-section" id="areas">
+    <section class="areas-section reveal-section" id="areas">
       <div class="container areas-layout">
         <div class="areas-copy">
           <h2>Serving Greater Austin daily</h2>
@@ -1459,13 +1891,51 @@
 
       <div class="footer-bottom">
         <span>&copy; 2015-2026 Castro Family Landscaping, Austin, TX</span>
-        <span class="preview-note">Redesign concept by Navlabs - $2,200 one-time to launch on ctxlandscaping.com, plus $225/mo optional care.</span>
+        <span class="preview-note">Redesign concept by Navlabs. $2,200 one-time to launch on ctxlandscaping.com, plus $225/mo optional care.</span>
       </div>
     </div>
   </footer>
 
   <script>
     (function () {
+      document.documentElement.classList.add('js-ready');
+
+      /* Sticky Header Scroll State */
+      var siteHeader = document.getElementById('siteHeader');
+      function updateHeaderState() {
+        if (window.scrollY > 36) {
+          siteHeader.classList.add('scrolled');
+        } else {
+          siteHeader.classList.remove('scrolled');
+        }
+      }
+      window.addEventListener('scroll', updateHeaderState, { passive: true });
+      updateHeaderState();
+
+      /* Subtle Scroll Reveal (respects prefers-reduced-motion) */
+      var reducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      var revealEls = document.querySelectorAll('.reveal-section');
+
+      if (!reducedMotion && 'IntersectionObserver' in window) {
+        var observer = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('in-view');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.08, rootMargin: '0px 0px -32px 0px' });
+
+        revealEls.forEach(function (el) {
+          observer.observe(el);
+        });
+      } else {
+        revealEls.forEach(function (el) {
+          el.classList.add('in-view');
+        });
+      }
+
+      /* 30-Second Estimate Calculator */
       var PRICING = {
         patio: {
           label: 'Patio & Hardscape',
@@ -1581,20 +2051,33 @@
       var quoteConfirm = document.getElementById('quoteConfirm');
       var confirmSummary = document.getElementById('confirmSummary');
       var resetQuoteBtn = document.getElementById('resetQuoteBtn');
+      var leadName = document.getElementById('leadName');
+      var leadPhone = document.getElementById('leadPhone');
+      var nameError = document.getElementById('nameError');
+      var phoneError = document.getElementById('phoneError');
 
       function capitalize(str) {
         return str.charAt(0).toUpperCase() + str.slice(1);
       }
 
-      function renderCalculator() {
+      function renderCalculator(animate) {
         var config = PRICING[state.service];
         scopeSmall.textContent = config.scopes.small;
         scopeMedium.textContent = config.scopes.medium;
         scopeLarge.textContent = config.scopes.large;
 
         resultContext.textContent = 'Estimated ballpark for ' + config.label + ' (' + capitalize(state.size) + ')';
-        resultPrice.textContent = config.ranges[state.size];
         resultTimeline.textContent = 'Typical build time: ' + config.timelines[state.size] + ' in ' + state.city;
+
+        if (animate && !reducedMotion) {
+          resultPrice.classList.add('updating');
+          window.setTimeout(function () {
+            resultPrice.textContent = config.ranges[state.size];
+            resultPrice.classList.remove('updating');
+          }, 90);
+        } else {
+          resultPrice.textContent = config.ranges[state.size];
+        }
 
         resultIncludes.innerHTML = config.includes.map(function (item) {
           return '<li>' + item + '</li>';
@@ -1609,7 +2092,7 @@
           btn.classList.toggle('active', isActive);
           btn.setAttribute('aria-pressed', isActive ? 'true' : 'false');
         });
-        renderCalculator();
+        renderCalculator(true);
       }
 
       serviceBtns.forEach(function (btn) {
@@ -1626,13 +2109,13 @@
             item.classList.toggle('active', isActive);
             item.setAttribute('aria-pressed', isActive ? 'true' : 'false');
           });
-          renderCalculator();
+          renderCalculator(true);
         });
       });
 
       citySelect.addEventListener('change', function () {
         state.city = citySelect.value;
-        renderCalculator();
+        renderCalculator(false);
       });
 
       document.querySelectorAll('[data-pick-service]').forEach(function (link) {
@@ -1642,12 +2125,42 @@
         });
       });
 
+      leadName.addEventListener('input', function () {
+        if (leadName.value.trim()) {
+          nameError.classList.remove('visible');
+          leadName.removeAttribute('aria-invalid');
+        }
+      });
+
+      leadPhone.addEventListener('input', function () {
+        if (leadPhone.value.trim()) {
+          phoneError.classList.remove('visible');
+          leadPhone.removeAttribute('aria-invalid');
+        }
+      });
+
       quoteForm.addEventListener('submit', function (event) {
         event.preventDefault();
-        var name = document.getElementById('leadName').value.trim();
-        var phone = document.getElementById('leadPhone').value.trim();
-        var config = PRICING[state.service];
+        var name = leadName.value.trim();
+        var phone = leadPhone.value.trim();
+        var hasError = false;
 
+        if (!name) {
+          nameError.classList.add('visible');
+          leadName.setAttribute('aria-invalid', 'true');
+          hasError = true;
+        }
+        if (!phone) {
+          phoneError.classList.add('visible');
+          leadPhone.setAttribute('aria-invalid', 'true');
+          hasError = true;
+        }
+        if (hasError) {
+          (!name ? leadName : leadPhone).focus();
+          return;
+        }
+
+        var config = PRICING[state.service];
         confirmSummary.textContent =
           'Thank you, ' + name + '. Your ' + config.label + ' (' + capitalize(state.size) + ', ' +
           config.ranges[state.size] + ') inquiry for ' + state.city + ' is logged. Castro Family Landscaping will reach out at ' +
@@ -1655,30 +2168,50 @@
 
         quoteForm.style.display = 'none';
         quoteConfirm.classList.add('visible');
+        resetQuoteBtn.focus();
       });
 
       resetQuoteBtn.addEventListener('click', function () {
         quoteForm.reset();
+        nameError.classList.remove('visible');
+        phoneError.classList.remove('visible');
+        leadName.removeAttribute('aria-invalid');
+        leadPhone.removeAttribute('aria-invalid');
         quoteConfirm.classList.remove('visible');
         quoteForm.style.display = 'block';
+        leadName.focus();
       });
 
+      /* Mobile Navigation Drawer */
       var menuToggle = document.getElementById('menuToggle');
       var mobileMenu = document.getElementById('mobileMenu');
 
+      function closeMobileMenu() {
+        mobileMenu.classList.remove('open');
+        siteHeader.classList.remove('menu-open');
+        menuToggle.setAttribute('aria-expanded', 'false');
+        menuToggle.setAttribute('aria-label', 'Open navigation menu');
+      }
+
       menuToggle.addEventListener('click', function () {
         var isOpen = mobileMenu.classList.toggle('open');
+        siteHeader.classList.toggle('menu-open', isOpen);
         menuToggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+        menuToggle.setAttribute('aria-label', isOpen ? 'Close navigation menu' : 'Open navigation menu');
       });
 
       mobileMenu.querySelectorAll('a').forEach(function (link) {
-        link.addEventListener('click', function () {
-          mobileMenu.classList.remove('open');
-          menuToggle.setAttribute('aria-expanded', 'false');
-        });
+        link.addEventListener('click', closeMobileMenu);
       });
 
-      renderCalculator();
+      document.addEventListener('keydown', function (event) {
+        if (event.key === 'Escape' && mobileMenu.classList.contains('open')) {
+          closeMobileMenu();
+          menuToggle.focus();
+        }
+      });
+
+      renderCalculator(false);
     })();
   </script>
 </body>
