@@ -305,7 +305,10 @@
         <div class="outreach-block">
           <div class="outreach-header">
             <strong>Email 1 — Evidence + Custom Demo Hook</strong>
-            <button class="btn" data-copy="e1">Copy Email 1</button>
+            <div style="display:flex;gap:6px;flex-wrap:wrap;">
+              <button class="btn" data-copy="e1_sub">Copy Subject</button>
+              <button class="btn btn-primary" data-copy="e1_body">Copy Body</button>
+            </div>
           </div>
           <label class="field-label">Subject</label>
           <input class="text-input" data-draft="e1_sub" value="${escapeHtml(e1Sub)}" />
@@ -316,7 +319,10 @@
         <div class="outreach-block">
           <div class="outreach-header">
             <strong>Follow-up 1 (Day 3)</strong>
-            <button class="btn" data-copy="f1">Copy Follow-up 1</button>
+            <div style="display:flex;gap:6px;flex-wrap:wrap;">
+              <button class="btn" data-copy="f1_sub">Copy Subject</button>
+              <button class="btn" data-copy="f1_body">Copy Body</button>
+            </div>
           </div>
           <label class="field-label">Subject</label>
           <input class="text-input" data-draft="f1_sub" value="${escapeHtml(f1Sub)}" />
@@ -327,7 +333,10 @@
         <div class="outreach-block">
           <div class="outreach-header">
             <strong>Follow-up 2 (Day 7 Breakup)</strong>
-            <button class="btn" data-copy="f2">Copy Follow-up 2</button>
+            <div style="display:flex;gap:6px;flex-wrap:wrap;">
+              <button class="btn" data-copy="f2_sub">Copy Subject</button>
+              <button class="btn" data-copy="f2_body">Copy Body</button>
+            </div>
           </div>
           <label class="field-label">Subject</label>
           <input class="text-input" data-draft="f2_sub" value="${escapeHtml(f2Sub)}" />
@@ -361,12 +370,18 @@
         btn.addEventListener("click", () => {
           const kind = btn.dataset.copy;
           let text = "";
-          if (kind === "e1") {
-            text = `Subject: ${getDraftOverride(item.slug, "e1_sub", o.email_1.subject)}\n\n${getDraftOverride(item.slug, "e1_body", o.email_1.body)}`;
-          } else if (kind === "f1") {
-            text = `Subject: ${getDraftOverride(item.slug, "f1_sub", o.followup_1.subject)}\n\n${getDraftOverride(item.slug, "f1_body", o.followup_1.body)}`;
-          } else if (kind === "f2") {
-            text = `Subject: ${getDraftOverride(item.slug, "f2_sub", o.followup_2.subject)}\n\n${getDraftOverride(item.slug, "f2_body", o.followup_2.body)}`;
+          if (kind === "e1_sub") {
+            text = getDraftOverride(item.slug, "e1_sub", o.email_1.subject);
+          } else if (kind === "e1_body") {
+            text = getDraftOverride(item.slug, "e1_body", o.email_1.body);
+          } else if (kind === "f1_sub") {
+            text = getDraftOverride(item.slug, "f1_sub", o.followup_1.subject);
+          } else if (kind === "f1_body") {
+            text = getDraftOverride(item.slug, "f1_body", o.followup_1.body);
+          } else if (kind === "f2_sub") {
+            text = getDraftOverride(item.slug, "f2_sub", o.followup_2.subject);
+          } else if (kind === "f2_body") {
+            text = getDraftOverride(item.slug, "f2_body", o.followup_2.body);
           } else if (kind === "dm") {
             text = getDraftOverride(item.slug, "dm", o.dm_short);
           } else if (kind === "loom") {

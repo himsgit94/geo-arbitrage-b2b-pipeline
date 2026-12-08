@@ -16,6 +16,7 @@ Write two self-contained files into `outputs/<run_id>/<slug>/`:
   1. **Interactive AI Intake & Qualification Concierge:** Lets the business owner click 3–4 hyper-specific customer scenarios grounded in their **real signature treatments, exact published fees (when available), and real opening-hours gap** (or type a custom inquiry), watch the AI triage the lead, route to the **exact right named practitioner/department**, and populate a live **CRM / Reception Triage Card**.
   2. **Live Missed-Lead Revenue Recovery Calculator:** Interactive sliders (monthly inquiries, after-hours/slow-reply drop-off %, average case/job value) showing real-time monthly & annual recovered revenue (in local currency + USD when outside the US) vs. retainer cost.
 - Clean, modern typography, mobile-responsive layout, zero placeholder "Lorem ipsum" text.
+- **Human, Natural Copy (No AI Slop):** Write every headline, chat message, button label, and audit note in warm, plain, realistic human English — the way a real clinic coordinator or thoughtful consultant actually speaks. Avoid robotic phrases like "AI-powered", "seamlessly", "high-ticket", "unlock revenue", or excessive em-dashes. Ensure UTF-8 encoding (`<meta charset="UTF-8">`) and avoid unnecessary special symbols.
 
 ### 2. `audit.html` (1-Page Executive ROI Audit)
 - Printable, clean 1-page visual executive brief showing:

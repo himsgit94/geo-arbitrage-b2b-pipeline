@@ -841,7 +841,7 @@
 
           <div class="slider-group">
             <label for="caseValRange">
-              <span>Average High-Ticket Case Value (USD)</span>
+              <span>Average high-value Case Value (USD)</span>
               <span class="slider-val" id="caseValVal">$2,900</span>
             </label>
             <input type="range" id="caseValRange" min="1200" max="6000" step="100" value="2900" />
@@ -863,7 +863,7 @@
           <div class="metric-hero">
             <div class="label">Estimated Recoverable Monthly Revenue</div>
             <div class="big-num" id="monthlyLeak">$5,800 / mo</div>
-            <div class="sub-num" id="monthlyLeakSub">≈ £4,580 GBP/mo · 2.0 lost high-ticket cases/month</div>
+            <div class="sub-num" id="monthlyLeakSub">≈ £4,580 GBP/mo · 2.0 lost high-value cases/month</div>
           </div>
 
           <div class="metric-row">
@@ -1247,7 +1247,7 @@
         closeVal.textContent = `${Math.round(closePct * 100)}%`;
 
         monthlyLeak.textContent = `${fmtUSD(monthly)} / mo`;
-        monthlyLeakSub.textContent = `≈ ${fmtGBP(monthly * USD_TO_GBP)} GBP/mo · ${lostCases.toFixed(1)} lost high-ticket cases/month`;
+        monthlyLeakSub.textContent = `≈ ${fmtGBP(monthly * USD_TO_GBP)} GBP/mo · ${lostCases.toFixed(1)} lost high-value cases/month`;
         annualLeak.textContent = fmtUSD(annual);
         netGain.textContent = (net >= 0 ? "+" : "-") + fmtUSD(Math.abs(net)) + " / mo";
         missedCount.textContent = `${missedLeads.toFixed(1)} leads / mo`;
