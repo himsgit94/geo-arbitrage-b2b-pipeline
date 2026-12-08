@@ -2,10 +2,479 @@
     "usd_to_inr":  84,
     "runs":  [
                  {
-                     "run_id":  "pilot-2026-12-07",
-                     "created_at":  "2026-12-08T09:25:00",
+                     "run_id":  "batch-2026-12-08",
+                     "created_at":  "2026-12-08T10:30:00",
                      "niche_id":  "us_uk_medspa_dental",
-                     "niche_label":  "US/UK Private Dental \u0026 MedSpa Clinics",
+                     "niche_label":  "Batch #2 - Growth-Intent UK Clinics",
+                     "engine":  "antigravity-v2-growth-intent",
+                     "scouted_count":  3,
+                     "qualified_count":  3,
+                     "items":  [
+                                   {
+                                       "slug":  "infinity-dental-clinic-leeds",
+                                       "prospect":  {
+                                                        "slug":  "infinity-dental-clinic-leeds",
+                                                        "company_name":  "Infinity Dental Clinic",
+                                                        "website":  "https://infinitydentalclinic.co.uk",
+                                                        "location":  "97 Armley Ridge Road, Leeds, LS12 3PE",
+                                                        "country":  "United Kingdom",
+                                                        "services":  [
+                                                                         "Straumann Dental Implants",
+                                                                         "Oral Surgery",
+                                                                         "Dental Sedation",
+                                                                         "Restorative Dentistry",
+                                                                         "Cosmetic Dentistry",
+                                                                         "Denplan Schemes",
+                                                                         "Flexible Patient Finance"
+                                                                     ],
+                                                        "contact_channels":  {
+                                                                                 "email":  "info@infinitydentalclinic.co.uk",
+                                                                                 "contact_page":  "https://infinitydentalclinic.co.uk/contact/",
+                                                                                 "phone":  "0113 263 3199",
+                                                                                 "whatsapp":  "07572 297968",
+                                                                                 "decision_maker":  "Dr. Mohsin Patel (BDS MJDF RCS Eng, Founder)"
+                                                                             },
+                                                        "observable_gaps":  [
+                                                                                "Active hiring on Indeed for Front of House / Receptionist and Treatment Coordinator / New Patient Conversion Specialist roles in Leeds (£25,000-£35,600/yr) highlights heavy multi-channel phone, email, and WhatsApp enquiry volume.",
+                                                                                "Consultation-based pricing requires manual back-and-forth over phone, email, or WhatsApp for every new Straumann implant, sedation, or restorative enquiry before a patient reaches the right clinician.",
+                                                                                "No automated triage layer currently routes incoming patient enquiries between Dr. Mohsin Patel (Straumann Dental Implants and Oral Surgery), Dr. Hannah Wilson (Implants and Dental Sedation), and Dr. James David (Restorative Dentistry)."
+                                                                            ],
+                                                        "evidence_notes":  "Established private dental clinic at 97 Armley Ridge Road, Leeds, LS12 3PE (phone 0113 263 3199, WhatsApp 07572 297968, email info@infinitydentalclinic.co.uk). Founded by Dr. Mohsin Patel (BDS MJDF RCS Eng), a leading UK Straumann Dental Implants provider and oral surgeon, alongside Dr. Hannah Wilson (Dentist, Implantologist and Sedationist) and Dr. James David (Restorative Dentist). Actively recruiting Front of House and Treatment Coordinator roles in Leeds (£25,000-£35,600/yr) to manage multi-channel patient enquiries."
+                                                    },
+                                       "audit":  {
+                                                     "slug":  "infinity-dental-clinic-leeds",
+                                                     "company_name":  "Infinity Dental Clinic",
+                                                     "icp_score":  94,
+                                                     "qualified":  true,
+                                                     "score_breakdown":  {
+                                                                             "geo_ticket_fit":  28,
+                                                                             "automation_gap":  28,
+                                                                             "reachability":  19,
+                                                                             "demo_wow_factor":  19
+                                                                         },
+                                                     "top_pain_points":  [
+                                                                             "Active recruitment for Front of House / Receptionist and Treatment Coordinator roles (£25,000-£35,600/yr in Leeds) shows front-desk capacity is stretched across phone, email, and WhatsApp.",
+                                                                             "Consultation-based pricing triggers repetitive manual back-and-forth on Denplan, flexible finance, and treatment suitability before a new patient ever sits in the chair.",
+                                                                             "Multi-specialist routing across Dr. Mohsin Patel (Straumann implants and oral surgery), Dr. Hannah Wilson (implants and dental sedation), and Dr. James David (restorative dentistry) depends on manual staff judgement.",
+                                                                             "Evening and weekend enquiries sent via WhatsApp (07572 297968) or the website wait until reception reopens, increasing drop-off among anxious sedation and implant patients."
+                                                                         ],
+                                                     "estimated_monthly_leak_usd":  7500,
+                                                     "recommended_retainer_usd":  2500,
+                                                     "recommended_setup_fee_usd":  1500,
+                                                     "micro_demo_concept":  "Interactive Patient Triage and Treatment Coordinator Assistant for Infinity Dental Clinic Leeds that unifies phone, WhatsApp, and web enquiries, routes patients to Dr. Mohsin Patel, Dr. Hannah Wilson, or Dr. James David, produces a structured Treatment Coordinator Handover Card, and includes a Reception Time Saved and Implant Recovery Calculator.",
+                                                     "deliverable_scope_14_days":  [
+                                                                                       "Unified intake triage assistant embedded on infinitydentalclinic.co.uk and linked with WhatsApp (07572 297968) enquiry flows.",
+                                                                                       "Clinician routing ruleset matching implant/oral surgery cases to Dr. Mohsin Patel, sedation/nervous implant cases to Dr. Hannah Wilson, and restorative/cosmetic cases to Dr. James David.",
+                                                                                       "Structured Treatment Coordinator Handover Card sent directly to reception with clinical intent, anxiety flags, Denplan/finance interest, and preferred callback window.",
+                                                                                       "Out-of-hours acknowledgement and pre-consultation guidance for evening and weekend enquiries so nervous patients feel supported immediately.",
+                                                                                       "14-day live tracking dashboard measuring reception hours saved and booked implant, sedation, and restorative consultations."
+                                                                                   ]
+                                                 },
+                                       "outreach":  {
+                                                        "slug":  "infinity-dental-clinic-leeds",
+                                                        "company_name":  "Infinity Dental Clinic",
+                                                        "email_1":  {
+                                                                        "subject":  "Quick idea for Infinity Dental Clinic enquiries",
+                                                                        "body":  "Hi Dr. Patel and team,\n\nI put together a quick interactive demo for Infinity Dental Clinic in Leeds.\n\nWhen Straumann implant, sedation, and restorative enquiries arrive across phone, email, and WhatsApp, front-of-house teams often spend hours on manual back-and-forth before routing patients to Dr. Patel, Dr. Wilson, or Dr. David.\n\nI built a simple triage and treatment coordinator handover prototype tailored to your clinic. Would you like me to send the link over?\n\nBest regards,\nHimanshu"
+                                                                    },
+                                                        "followup_1":  {
+                                                                           "subject":  "Re: Quick idea for Infinity Dental Clinic enquiries",
+                                                                           "body":  "Hi Dr. Patel and team,\n\nJust following up in case my earlier note got buried during clinic hours.\n\nI noticed you have been recruiting for front-of-house and treatment coordinator support in Leeds. The prototype I built shows how incoming WhatsApp, phone, and web enquiries can be triaged into a clean handover card for reception, already matched to Dr. Patel, Dr. Wilson, or Dr. David with Denplan and finance notes included.\n\nHappy to share the link and a one-page summary if helpful.\n\nBest regards,\nHimanshu"
+                                                                       },
+                                                        "followup_2":  {
+                                                                           "subject":  "Closing the loop - Infinity Dental Clinic prototype",
+                                                                           "body":  "Hi Dr. Patel,\n\nI will leave this here after today so I do not crowd your inbox.\n\nIf easing the manual back-and-forth on Straumann implant and sedation enquiries is useful for your reception and treatment coordinator team this quarter, just reply \u0027yes\u0027 and I will send the interactive Leeds clinic demo straight over.\n\nWishing you and the team a great week.\n\nBest regards,\nHimanshu"
+                                                                       },
+                                                        "dm_short":  "Hi Dr. Patel, I built a quick interactive triage and treatment coordinator handover demo for Infinity Dental Clinic in Leeds, routing phone and WhatsApp enquiries for Straumann implants, sedation, and restorative care between yourself, Dr. Wilson, and Dr. David. Happy to send the link over if you would like a quick look? - Himanshu",
+                                                        "loom_script_60s":  "Hi Dr. Patel and team at Infinity Dental Clinic, I am Himanshu. I put together this quick interactive prototype specifically for your practice on Armley Ridge Road in Leeds. Because your consultations cover specialist areas like Straumann dental implants, oral surgery, dental sedation, and restorative care, new enquiries arriving across your phone line, email, and WhatsApp often mean a lot of manual back-and-forth for reception and treatment coordinators. Here on screen, you can see how a patient enquiry from WhatsApp or your website is gently triaged in seconds. If someone asks about a missing molar, it routes directly to Dr. Mohsin Patel; if a nervous patient asks about implants with sedation, it flags dental anxiety and routes to Dr. Hannah Wilson; and restorative enquiries go straight to Dr. James David. On the right, your team receives a ready-to-use Treatment Coordinator Handover Card with Denplan or finance notes and a suggested callback opener. Below that is a quick calculator showing the reception hours saved alongside coordinator workload relief. If this looks useful for your team, I would be happy to walk through a simple 14-day pilot. Thanks for watching."
+                                                    },
+                                       "files":  {
+                                                     "demo_html":  "../outputs/batch-2026-12-08/infinity-dental-clinic-leeds/demo.html",
+                                                     "audit_html":  "../outputs/batch-2026-12-08/infinity-dental-clinic-leeds/audit.html"
+                                                 },
+                                       "status":  "pending",
+                                       "enrichment":  {
+                                                          "slug":  "infinity-dental-clinic-leeds",
+                                                          "company_name":  "Infinity Dental Clinic",
+                                                          "street_address":  "97 Armley Ridge Road, Leeds, LS12 3PE",
+                                                          "phone":  "0113 263 3199",
+                                                          "email":  "info@infinitydentalclinic.co.uk",
+                                                          "opening_hours":  "Standard UK weekday private clinic hours; out-of-hours phone, email, and WhatsApp enquiries queue for manual reception and Treatment Coordinator follow-up on the next working day.",
+                                                          "coverage_gap_summary":  "New patient enquiries for Straumann dental implants, oral surgery, sedation, and restorative care arrive across four separate channels (phone 0113 263 3199, WhatsApp 07572 297968, email, and website forms). Because fees are consultation-based and paired with Denplan or flexible finance discussions, front-of-house staff face heavy manual back-and-forth before matching each patient to Dr. Mohsin Patel, Dr. Hannah Wilson, or Dr. James David.",
+                                                          "team_roster":  [
+                                                                              {
+                                                                                  "name":  "Dr. Mohsin Patel",
+                                                                                  "role":  "Founder, Implant Surgeon and Oral Surgeon (BDS MJDF RCS Eng)",
+                                                                                  "specialty":  "Leading UK Straumann Dental Implants provider and complex oral surgery"
+                                                                              },
+                                                                              {
+                                                                                  "name":  "Dr. Hannah Wilson",
+                                                                                  "role":  "Dentist, Implantologist and Sedationist",
+                                                                                  "specialty":  "Dental implants and dental sedation for anxious or nervous patients"
+                                                                              },
+                                                                              {
+                                                                                  "name":  "Dr. James David",
+                                                                                  "role":  "Restorative Dentist",
+                                                                                  "specialty":  "Restorative and cosmetic dentistry"
+                                                                              }
+                                                                          ],
+                                                          "signature_tech_and_differentiators":  [
+                                                                                                     "Straumann Dental Implants (leading UK provider)",
+                                                                                                     "Oral Surgery",
+                                                                                                     "Dental Sedation for nervous patients",
+                                                                                                     "Restorative and Cosmetic Dentistry",
+                                                                                                     "Denplan membership schemes",
+                                                                                                     "Flexible patient finance options",
+                                                                                                     "Dedicated patient WhatsApp enquiry line (07572 297968)"
+                                                                                                 ],
+                                                          "published_fees_or_pricing":  [
+                                                                                            "Consultation-based pricing tailored to each clinical assessment",
+                                                                                            "Denplan dental payment schemes",
+                                                                                            "Flexible patient finance plans"
+                                                                                        ],
+                                                          "intake_channels":  [
+                                                                                  "Phone: 0113 263 3199",
+                                                                                  "WhatsApp: 07572 297968",
+                                                                                  "Email: info@infinitydentalclinic.co.uk",
+                                                                                  "Website enquiry form: https://infinitydentalclinic.co.uk"
+                                                                              ],
+                                                          "existing_chat_or_booking_widgets":  [
+                                                                                                   "WhatsApp enquiry line (manual handling)",
+                                                                                                   "Standard website enquiry form",
+                                                                                                   "No automated clinician-routing triage widget detected"
+                                                                                               ],
+                                                          "has_modern_ai_widget":  false,
+                                                          "buying_intent_signals":  [
+                                                                                        {
+                                                                                            "signal_type":  "hiring_front_desk",
+                                                                                            "evidence":  "Actively hiring Front of House / Receptionist and Treatment Coordinator / New Patient Conversion Specialist roles in Leeds (£25,000-£35,600/yr on Indeed) requiring multi-channel phone, email, and WhatsApp handling."
+                                                                                        },
+                                                                                        {
+                                                                                            "signal_type":  "website_friction",
+                                                                                            "evidence":  "Consultation-based pricing means every new implant or sedation enquiry must go through manual phone, email, or WhatsApp back-and-forth before reaching the right clinician."
+                                                                                        }
+                                                                                    ],
+                                                          "decision_maker_contact":  {
+                                                                                         "name":  "Dr. Mohsin Patel",
+                                                                                         "role":  "Founder (BDS MJDF RCS Eng)",
+                                                                                         "linkedin_url":  null,
+                                                                                         "direct_email":  "info@infinitydentalclinic.co.uk"
+                                                                                     },
+                                                          "recommended_offer_angle":  "ai_intake_concierge",
+                                                          "hyper_personalization_hook":  "Infinity Dental Clinic is actively recruiting Front of House and Treatment Coordinator roles in Leeds (£25,000-£35,600/yr) to manage phone, email, and WhatsApp enquiries for consultation-based Straumann implants, sedation, and restorative cases across Dr. Mohsin Patel, Dr. Hannah Wilson, and Dr. James David."
+                                                      }
+                                   },
+                                   {
+                                       "slug":  "cosmetic-smile-clinic-birmingham",
+                                       "prospect":  {
+                                                        "slug":  "cosmetic-smile-clinic-birmingham",
+                                                        "company_name":  "The Cosmetic Smile Clinic",
+                                                        "website":  "https://cosmeticsmileclinic.co.uk",
+                                                        "location":  "1st Floor, 13e Pitsford Street, Jewellery Quarter, Birmingham, B18 6LJ",
+                                                        "country":  "United Kingdom",
+                                                        "services":  [
+                                                                         "Free 30-min E-Consultation (video or phone)",
+                                                                         "£20 In-Clinic Assessment with Dr. Hassan Kanani (45 mins, includes X-rays \u0026 written plan)",
+                                                                         "Composite Bonding (£300 per tooth, single visit)",
+                                                                         "Ultra-Thin Porcelain Veneers (£750-£850 per tooth, includes trial smile)",
+                                                                         "All-Inclusive Clear Aligners (£3,000 upper \u0026 lower, includes whitening, retainers, scale \u0026 polish)",
+                                                                         "Professional Teeth Whitening (£300)",
+                                                                         "0% Interest-Free Finance via Tabeo"
+                                                                     ],
+                                                        "contact_channels":  {
+                                                                                 "email":  "hello@cosmeticsmileclinic.co.uk",
+                                                                                 "contact_page":  "https://cosmeticsmileclinic.co.uk",
+                                                                                 "phone":  "07592 822626",
+                                                                                 "decision_maker":  "Dr. Hassan Kanani (Lead Cosmetic Dentist) \u0026 Dr. Muhammad Adnan (CQC Provider)"
+                                                                             },
+                                                        "observable_gaps":  [
+                                                                                "Actively promoting Free 30-min E-Consultations risks filling Dr. Kanani\u0027s diary with unqualified price-shoppers who have not yet seen ballpark treatment costs or Tabeo 0% monthly figures.",
+                                                                                "Prospective patients comparing composite bonding (£300/tooth), ultra-thin porcelain veneers (£750-£850/tooth), and all-inclusive clear aligners (£3,000) have no interactive way on the site to estimate monthly Tabeo payments before messaging WhatsApp (07592 822626) or emailing hello@cosmeticsmileclinic.co.uk.",
+                                                                                "No guided pre-consultation triage on cosmeticsmileclinic.co.uk to steer budget-ready local patients straight to the £20 In-Clinic Assessment (45 mins with X-rays and written plan) while keeping the Free 30-min E-Consultation for genuinely undecided or remote enquiries."
+                                                                            ],
+                                                        "evidence_notes":  "Verified from cosmeticsmileclinic.co.uk: located at 1st Floor, 13e Pitsford Street, Jewellery Quarter, Birmingham, B18 6LJ; email hello@cosmeticsmileclinic.co.uk; phone/WhatsApp 07592 822626; team includes Dr. Hassan Kanani (Lead Cosmetic Dentist) and Dr. Muhammad Adnan (CQC Provider). Published fees include Free 30-min E-Consultation, £20 In-Clinic Assessment (45 mins with X-rays \u0026 written plan), Composite Bonding at £300/tooth (single visit), Ultra-Thin Porcelain Veneers at £750-£850/tooth (with trial smile), All-Inclusive Clear Aligners at £3,000 (upper \u0026 lower with whitening, retainers, scale \u0026 polish), Professional Teeth Whitening at £300, and 0% Interest-Free Finance via Tabeo."
+                                                    },
+                                       "audit":  {
+                                                     "slug":  "cosmetic-smile-clinic-birmingham",
+                                                     "company_name":  "The Cosmetic Smile Clinic",
+                                                     "icp_score":  91,
+                                                     "qualified":  true,
+                                                     "score_breakdown":  {
+                                                                             "geo_ticket_fit":  28,
+                                                                             "automation_gap":  27,
+                                                                             "reachability":  18,
+                                                                             "demo_wow_factor":  18
+                                                                         },
+                                                     "top_pain_points":  [
+                                                                             "Unqualified Free 30-min E-Consultations consume Dr. Kanani\u0027s clinical time when patients have not seen ballpark totals or Tabeo 0% monthly payments beforehand.",
+                                                                             "Patients weighing 4-8 teeth of composite bonding (£1,200-£2,400), ultra-thin porcelain veneers (£750-£850/tooth), or £3,000 all-inclusive clear aligners often bounce or message WhatsApp after hours without clear monthly finance figures.",
+                                                                             "Ready-to-proceed Birmingham patients often default to a Free 30-min E-Consult instead of booking the £20 In-Clinic Assessment (45 mins with X-rays and written plan), adding an extra step before treatment starts."
+                                                                         ],
+                                                     "estimated_monthly_leak_usd":  6400,
+                                                     "recommended_retainer_usd":  2000,
+                                                     "recommended_setup_fee_usd":  1500,
+                                                     "micro_demo_concept":  "Interactive Patient Triage \u0026 Tabeo 0% Monthly Finance Estimator grounded in The Cosmetic Smile Clinic\u0027s exact published fees (£300/tooth bonding, £750-£850 veneers, £3,000 aligners, £300 whitening) that recommends either the Free 30-min E-Consult or the £20 In-Clinic Assessment and produces a live Pre-Consult Summary for Dr. Kanani.",
+                                                     "deliverable_scope_14_days":  [
+                                                                                       "Day 1-3: Configure fee-grounded triage logic with exact Cosmetic Smile Clinic pricing, Tabeo 0% finance estimates, and clear clinical disclaimers.",
+                                                                                       "Day 4-7: Deploy website \u0026 WhatsApp-friendly intake assistant that qualifies tooth count, treatment goals, timeline, and budget comfort before offering Free E-Consult vs £20 In-Clinic Assessment.",
+                                                                                       "Day 8-11: Connect structured Pre-Consult Summary delivery to Dr. Kanani and clinic inbox (hello@cosmeticsmileclinic.co.uk / WhatsApp 07592 822626 workflow) with instant out-of-hours follow-up.",
+                                                                                       "Day 12-14: Test real cosmetic enquiry scenarios, tune tone and conversion handoff, and launch live with weekly enquiry reporting."
+                                                                                   ]
+                                                 },
+                                       "outreach":  {
+                                                        "slug":  "cosmetic-smile-clinic-birmingham",
+                                                        "company_name":  "The Cosmetic Smile Clinic",
+                                                        "email_1":  {
+                                                                        "subject":  "Quick idea for your Free E-Consult slots",
+                                                                        "body":  "Hi Dr. Kanani,\n\nI saw The Cosmetic Smile Clinic offers a Free 30-min E-Consultation and £20 In-Clinic Assessment with Tabeo 0% finance. Free video calls build great trust, though they can fill your diary with early price-shoppers.\n\nI built a quick working demo using your exact fees (£300/tooth bonding, £750-£850 veneers, £3,000 aligners) that calculates monthly Tabeo estimates upfront and sends you a clean pre-consult summary.\n\nShall I send the link over for a look?\n\nKind regards,\nHimanshu"
+                                                                    },
+                                                        "followup_1":  {
+                                                                           "subject":  "Re: Quick idea for your Free E-Consult slots",
+                                                                           "body":  "Hi Dr. Kanani,\n\nJust floating this back to the top in case it got buried between clinic sessions. Even saving three or four unqualified 30-minute E-Consults a week, or steering a couple more ready patients straight into the £20 In-Clinic Assessment, adds up quickly.\n\nHappy to send the working demo link over if you\u0027d like to test it for two minutes.\n\nKind regards,\nHimanshu"
+                                                                       },
+                                                        "followup_2":  {
+                                                                           "subject":  "Leaving the Jewellery Quarter demo live",
+                                                                           "body":  "Hi Dr. Kanani,\n\nI won\u0027t keep nudging you, though I\u0027ll leave the Cosmetic Smile Clinic fee estimator and triage demo live in case it\u0027s ever handy for pre-qualifying bonding, veneer, and aligner enquiries before they reach your diary.\n\nWishing you and Dr. Adnan a great week at Pitsford Street.\n\nKind regards,\nHimanshu"
+                                                                       },
+                                                        "dm_short":  "Hi Dr. Kanani - I built a quick working demo using The Cosmetic Smile Clinic\u0027s exact published fees (£300/tooth bonding, £750-£850 veneers, £3,000 aligners) and Tabeo 0% monthly estimates to pre-qualify Free E-Consult enquiries and route ready patients straight to the £20 In-Clinic Assessment. Happy to share the link if useful.",
+                                                        "loom_script_60s":  "Hi Dr. Kanani, Himanshu here. I was looking at The Cosmetic Smile Clinic in the Jewellery Quarter and noticed you publish really clear fees alongside a Free 30-minute E-Consultation, a £20 In-Clinic Assessment, and Tabeo 0% finance. That\u0027s a great patient-friendly setup, though free 30-minute calls can easily fill your diary with people who haven\u0027t yet checked what six composite bonding teeth or £3,000 aligners look like per month. So I built a small working demo grounded in your exact fees - £300 a tooth for bonding, £750 to £850 for ultra-thin veneers, £3,000 all-inclusive aligners, and £300 whitening. Patients pick their goal, see a ballpark Tabeo 0% monthly figure straight away, get steered to either the Free E-Consult or the £20 In-Clinic Assessment, and you get a tidy pre-consult summary before you ever jump on a call. Happy to send the link over if you\u0027d like a quick play with it."
+                                                    },
+                                       "files":  {
+                                                     "demo_html":  "../outputs/batch-2026-12-08/cosmetic-smile-clinic-birmingham/demo.html",
+                                                     "audit_html":  "../outputs/batch-2026-12-08/cosmetic-smile-clinic-birmingham/audit.html"
+                                                 },
+                                       "status":  "pending",
+                                       "enrichment":  {
+                                                          "slug":  "cosmetic-smile-clinic-birmingham",
+                                                          "company_name":  "The Cosmetic Smile Clinic",
+                                                          "street_address":  "1st Floor, 13e Pitsford Street, Jewellery Quarter, Birmingham, B18 6LJ",
+                                                          "phone":  "07592 822626",
+                                                          "email":  "hello@cosmeticsmileclinic.co.uk",
+                                                          "opening_hours":  "By appointment at Jewellery Quarter, Birmingham (enquiries handled via phone/WhatsApp 07592 822626, email hello@cosmeticsmileclinic.co.uk, and online booking for Free 30-min E-Consultations and £20 In-Clinic Assessments)",
+                                                          "coverage_gap_summary":  "Evening and weekend cosmetic researchers browsing bonding, veneer, and aligner pricing cannot calculate Tabeo 0% monthly payments on the spot or see whether they fit the Free 30-min E-Consult or the £20 In-Clinic Assessment. As a result, Dr. Kanani\u0027s free 30-minute video slots risk absorbing repetitive price queries while ready-to-book patients wait for manual WhatsApp or email replies.",
+                                                          "team_roster":  [
+                                                                              {
+                                                                                  "name":  "Dr. Hassan Kanani",
+                                                                                  "role":  "Lead Cosmetic Dentist",
+                                                                                  "specialty":  "Composite bonding, ultra-thin porcelain veneers with trial smile, all-inclusive clear aligners, and smile makeovers"
+                                                                              },
+                                                                              {
+                                                                                  "name":  "Dr. Muhammad Adnan",
+                                                                                  "role":  "CQC Provider",
+                                                                                  "specialty":  "Clinical governance, CQC compliance, and clinic operations"
+                                                                              }
+                                                                          ],
+                                                          "signature_tech_and_differentiators":  [
+                                                                                                     "Free 30-minute E-Consultation (video or phone)",
+                                                                                                     "£20 In-Clinic Assessment with Dr. Kanani (45 mins, includes X-rays \u0026 written treatment plan)",
+                                                                                                     "Single-visit Composite Bonding at £300 per tooth",
+                                                                                                     "Ultra-Thin Porcelain Veneers at £750-£850 per tooth including trial smile",
+                                                                                                     "All-Inclusive Clear Aligners at £3,000 (upper \u0026 lower, includes whitening, retainers, scale \u0026 polish)",
+                                                                                                     "0% Interest-Free Finance via Tabeo",
+                                                                                                     "Jewellery Quarter, Birmingham boutique clinic location"
+                                                                                                 ],
+                                                          "published_fees_or_pricing":  [
+                                                                                            "Free 30-min E-Consultation (video or phone): £0",
+                                                                                            "In-Clinic Assessment with Dr. Kanani (45 mins, X-rays \u0026 written plan): £20",
+                                                                                            "Composite Bonding (single visit): £300 per tooth",
+                                                                                            "Ultra-Thin Porcelain Veneers (includes trial smile): £750-£850 per tooth",
+                                                                                            "All-Inclusive Clear Aligners (upper \u0026 lower, whitening, retainers, scale \u0026 polish): £3,000",
+                                                                                            "Professional Teeth Whitening: £300",
+                                                                                            "0% Interest-Free Finance: available via Tabeo"
+                                                                                        ],
+                                                          "intake_channels":  [
+                                                                                  "Phone \u0026 WhatsApp: 07592 822626",
+                                                                                  "Email: hello@cosmeticsmileclinic.co.uk",
+                                                                                  "Website enquiry / consultation booking: https://cosmeticsmileclinic.co.uk"
+                                                                              ],
+                                                          "existing_chat_or_booking_widgets":  [
+                                                                                                   "WhatsApp direct messaging (07592 822626)",
+                                                                                                   "Standard website enquiry and consultation booking flow (no interactive Tabeo estimator or pre-consult triage widget detected)"
+                                                                                               ],
+                                                          "has_modern_ai_widget":  false,
+                                                          "buying_intent_signals":  [
+                                                                                        {
+                                                                                            "signal_type":  "high_growth_expansion",
+                                                                                            "evidence":  "Actively promotes Free 30-min E-Consultations, £20 In-Clinic Assessments with Dr. Kanani, transparent per-tooth pricing, and Tabeo 0% interest-free finance to attract new cosmetic dentistry cases in Birmingham."
+                                                                                        },
+                                                                                        {
+                                                                                            "signal_type":  "website_friction",
+                                                                                            "evidence":  "Free 30-min E-Consultations risk filling Dr. Kanani\u0027s calendar with unqualified price-shoppers unless patients are pre-qualified with clear Tabeo monthly estimates and routed appropriately between the Free E-Consult and the £20 In-Clinic Assessment."
+                                                                                        }
+                                                                                    ],
+                                                          "decision_maker_contact":  {
+                                                                                         "name":  "Dr. Hassan Kanani",
+                                                                                         "role":  "Lead Cosmetic Dentist",
+                                                                                         "linkedin_url":  null,
+                                                                                         "direct_email":  "hello@cosmeticsmileclinic.co.uk"
+                                                                                     },
+                                                          "recommended_offer_angle":  "ai_intake_concierge",
+                                                          "hyper_personalization_hook":  "Protect Dr. Kanani\u0027s Free 30-min E-Consultation slots by giving patients instant Tabeo 0% monthly estimates grounded in your exact published fees (£300/tooth bonding, £750-£850 veneers, £3,000 aligners) and routing ready local patients straight to the £20 In-Clinic Assessment with a clean pre-consult brief."
+                                                      }
+                                   },
+                                   {
+                                       "slug":  "city-dental-care-edinburgh",
+                                       "prospect":  {
+                                                        "slug":  "city-dental-care-edinburgh",
+                                                        "company_name":  "City Dental Care",
+                                                        "website":  "https://citydentalcare.co.uk",
+                                                        "location":  "9 Earl Grey Street, Tollcross, Edinburgh, EH3 9BN",
+                                                        "country":  "United Kingdom",
+                                                        "services":  [
+                                                                         "Invisalign Clear Aligners",
+                                                                         "Porcelain Veneers",
+                                                                         "Composite Bonding",
+                                                                         "Teeth Whitening",
+                                                                         "Dental Implants",
+                                                                         "Guided Biofilm Therapy (GBT) Hygiene",
+                                                                         "New Patient Examinations",
+                                                                         "Practice Membership Plan"
+                                                                     ],
+                                                        "contact_channels":  {
+                                                                                 "email":  "info@citydentalcare.co.uk",
+                                                                                 "contact_page":  "https://citydentalcare.co.uk/contact/",
+                                                                                 "phone":  "0131 228 2442",
+                                                                                 "decision_maker":  "Dr. Amir Hussein Shahrbabaki \u0026 Practice Management Team"
+                                                                             },
+                                                        "observable_gaps":  [
+                                                                                "Closed for 63.5 consecutive hours every weekend (Friday 17:00 to Monday 08:30), leaving weekend Invisalign, veneer, and implant enquiries on WhatsApp (07352 038861) and the website unanswered until Monday morning.",
+                                                                                "Patients checking published fees or 0% finance eligibility (£250 to £5,000) outside weekday hours receive no instant guidance on free cosmetic consultations or refundable deposits.",
+                                                                                "No automated weekend intake summary to organise Monday morning callbacks across the 7 GDC-registered dentists and 2 dental therapists."
+                                                                            ],
+                                                        "evidence_notes":  "Established multi-chair private dental practice at 9 Earl Grey Street, Tollcross, Edinburgh, EH3 9BN (tel 0131 228 2442, WhatsApp 07352 038861, email info@citydentalcare.co.uk) with 7 GDC-registered dentists (including Dr. Amir Hussein Shahrbabaki) and 2 dental therapists. Open Mon-Thu 08:30-20:00, Fri 08:30-17:00, closed Saturday and Sunday. Publishes clear treatment fees (Invisalign Lite from £1,900, Invisalign Full up to £3,499, veneers from £650/tooth, single implant incl. crown from £1,450, new patient exam £85, GBT hygiene £110, Practice Plan from £19.50/mo), free initial cosmetic consultations (deposit credited/refunded), and 0% finance from £250 to £5,000."
+                                                    },
+                                       "audit":  {
+                                                     "slug":  "city-dental-care-edinburgh",
+                                                     "company_name":  "City Dental Care",
+                                                     "icp_score":  90,
+                                                     "qualified":  true,
+                                                     "score_breakdown":  {
+                                                                             "geo_ticket_fit":  27,
+                                                                             "automation_gap":  27,
+                                                                             "reachability":  18,
+                                                                             "demo_wow_factor":  18
+                                                                         },
+                                                     "top_pain_points":  [
+                                                                             "63.5-hour weekend coverage gap (Friday 17:00 to Monday 08:30): patients messaging WhatsApp (07352 038861) or checking fees on Saturday and Sunday wait until Monday morning, often enquiring with competing Edinburgh practices in the meantime.",
+                                                                             "Unanswered fee and finance questions out of hours: prospective patients comparing Invisalign (£1,900-£3,499), single implants (£1,450 incl. crown), or veneers (£650/tooth) with 0% finance (£250-£5,000) drop off without immediate clarity on free consultation deposits and next steps.",
+                                                                             "Monday morning reception bottleneck: front-desk staff return at 08:30 to mixed urgent pain requests, £85 new patient exam bookings, £110 GBT hygiene enquiries, and cosmetic leads without pre-sorted clinical notes for the 7-dentist team."
+                                                                         ],
+                                                     "estimated_monthly_leak_usd":  6200,
+                                                     "recommended_retainer_usd":  2000,
+                                                     "recommended_setup_fee_usd":  1500,
+                                                     "micro_demo_concept":  "Interactive Weekend \u0026 WhatsApp Enquiry Assistant tailored to City Dental Care\u0027s published fees (£1,900-£3,499 Invisalign, £650 veneers, £1,450 single implant incl. crown, £85 new patient exam, £110 GBT hygiene, 0% finance £250-£5,000) with a live Monday Morning Reception Summary for their 7-dentist team and a Weekend Enquiry Recovery Calculator.",
+                                                     "deliverable_scope_14_days":  [
+                                                                                       "Map City Dental Care\u0027s exact published fee guide, free cosmetic consultation deposit terms, and 0% finance rules (£250-£5,000) into a verified response library.",
+                                                                                       "Deploy a 24/7 website and WhatsApp weekend enquiry assistant covering Friday 17:00 through Monday 08:30 and busy weekday periods.",
+                                                                                       "Configure treatment-aware triage separating Invisalign, veneers, implants, £85 new patient exams, £110 GBT hygiene, and urgent Monday morning slots.",
+                                                                                       "Automate a structured Monday 08:00 Reception Summary digest for the front desk and 7-dentist clinical team with patient preferences and evening slot requests (Mon-Thu until 20:00).",
+                                                                                       "Run a 14-day live pilot with weekly reporting on weekend enquiries captured, consultations booked, and response-time improvements."
+                                                                                   ]
+                                                 },
+                                       "outreach":  {
+                                                        "slug":  "city-dental-care-edinburgh",
+                                                        "company_name":  "City Dental Care",
+                                                        "email_1":  {
+                                                                        "subject":  "Weekend WhatsApp enquiries at City Dental Care",
+                                                                        "body":  "Hi Dr. Shahrbabaki and team,\n\nI noticed City Dental Care offers free cosmetic consultations, 0% finance up to £5,000, and a WhatsApp line for quick estimates, while closing Friday 5pm to Monday 8:30am.\n\nWeekend enquiries for Invisalign (£1,900-£3,499) or implants (£1,450) often go cold before Monday morning.\n\nI built a short interactive prototype using your published fees that answers weekend questions and builds a Monday reception summary for your team.\n\nWorth sending over the link?\n\nBest,\nHimanshu"
+                                                                    },
+                                                        "followup_1":  {
+                                                                           "subject":  "Re: Weekend WhatsApp enquiries at City Dental Care",
+                                                                           "body":  "Hi Dr. Shahrbabaki and team,\n\nQuick follow-up on my note earlier this week. I put the interactive prototype for City Dental Care together with your exact published fees (Invisalign Lite from £1,900, veneers from £650, single implants from £1,450, and 0% finance up to £5,000).\n\nWhen a patient messages on a Saturday evening, it gives clear answers on fees, refundable consultation deposits, and your Mon-Thu evening availability up to 8pm, then queues a clean summary for reception at 8:30am Monday.\n\nWould you like me to send the link over for a quick look?\n\nBest,\nHimanshu"
+                                                                       },
+                                                        "followup_2":  {
+                                                                           "subject":  "Closing the loop - City Dental Care Edinburgh",
+                                                                           "body":  "Hi Dr. Shahrbabaki and team,\n\nI know a busy 7-dentist practice in Tollcross has plenty going on, so I will keep this brief.\n\nIf capturing weekend WhatsApp and web enquiries for Invisalign, veneers, and implants is not a priority right now, no problem at all - I will close the loop here.\n\nIf it is ever helpful down the line, I am happy to send the City Dental Care demo link anytime.\n\nWarm regards,\nHimanshu"
+                                                                       },
+                                                        "dm_short":  "Hi Dr. Shahrbabaki - noticed City Dental Care runs a WhatsApp estimate line and free cosmetic consultations with 0% finance up to £5,000, while closing Fri 5pm to Mon 8:30am. I built a quick weekend enquiry prototype using your exact Edinburgh fee guide that prepares a Monday morning reception summary. Happy to share the link if helpful? - Himanshu",
+                                                        "loom_script_60s":  "Hi Dr. Shahrbabaki and the City Dental Care team, I\u0027m Himanshu. I took a quick look at your Tollcross practice website and loved how clear you are with your fees - Invisalign from £1,900 to £3,499, single implants including the crown from £1,450, veneers from £650, plus 0% finance up to £5,000 and a dedicated WhatsApp line. The one gap I spotted is the weekend window: you close Friday at 5pm and reopen Monday at 8:30am. So if someone in Edinburgh messages on Saturday night asking about Invisalign finance or a free cosmetic consultation, they wait over 60 hours for a reply. I built this quick interactive prototype specifically for City Dental Care. On the left, you can click through three realistic weekend enquiries - Invisalign with 0% finance, a £1,450 implant question, or a Monday urgent check versus an £85 new patient exam. On the right, it automatically builds a structured Monday Morning Reception Summary for your 7-dentist team, including whether they prefer your Mon-Thu evening slots up to 8pm. If this looks useful, reply to this email and we can walk through how to run a 14-day pilot on your site and WhatsApp line."
+                                                    },
+                                       "files":  {
+                                                     "demo_html":  "../outputs/batch-2026-12-08/city-dental-care-edinburgh/demo.html",
+                                                     "audit_html":  "../outputs/batch-2026-12-08/city-dental-care-edinburgh/audit.html"
+                                                 },
+                                       "status":  "pending",
+                                       "enrichment":  {
+                                                          "slug":  "city-dental-care-edinburgh",
+                                                          "company_name":  "City Dental Care",
+                                                          "street_address":  "9 Earl Grey Street, Tollcross, Edinburgh, EH3 9BN",
+                                                          "phone":  "0131 228 2442",
+                                                          "email":  "info@citydentalcare.co.uk",
+                                                          "opening_hours":  "Mon-Thu 08:30-20:00, Fri 08:30-17:00, Closed Saturday \u0026 Sunday",
+                                                          "coverage_gap_summary":  "Closed for 63.5 consecutive hours every weekend from Friday 17:00 to Monday 08:30. Prospective patients messaging the WhatsApp line (07352 038861) or browsing the website for Invisalign, veneer, or implant estimates over the weekend wait until Monday morning for a reply.",
+                                                          "team_roster":  [
+                                                                              {
+                                                                                  "name":  "Dr. Amir Hussein Shahrbabaki",
+                                                                                  "role":  "GDC-Registered Dentist",
+                                                                                  "specialty":  "General \u0026 Cosmetic Dentistry"
+                                                                              },
+                                                                              {
+                                                                                  "name":  "6 Additional GDC-Registered Dentists",
+                                                                                  "role":  "Associate Dental Team",
+                                                                                  "specialty":  "Invisalign, Veneers, Implants, Composite Bonding \u0026 General Care"
+                                                                              },
+                                                                              {
+                                                                                  "name":  "2 Dental Therapists",
+                                                                                  "role":  "Hygiene \u0026 Preventive Team",
+                                                                                  "specialty":  "Guided Biofilm Therapy (GBT) Hygiene \u0026 Preventive Care"
+                                                                              }
+                                                                          ],
+                                                          "signature_tech_and_differentiators":  [
+                                                                                                     "7 GDC-registered dentists and 2 dental therapists in Tollcross, Edinburgh",
+                                                                                                     "Late evening weekday appointments Mon-Thu until 20:00",
+                                                                                                     "Free initial consultations for Invisalign, veneers, composite bonding, and whitening (deposit credited or refunded)",
+                                                                                                     "0% finance available from £250 to £5,000",
+                                                                                                     "Guided Biofilm Therapy (GBT) hygiene care",
+                                                                                                     "Dedicated WhatsApp line (07352 038861) for quick cost estimates"
+                                                                                                 ],
+                                                          "published_fees_or_pricing":  [
+                                                                                            "Free initial consultations for Invisalign, veneers, composite bonding \u0026 whitening (deposit credited/refunded)",
+                                                                                            "Invisalign Lite from £1,900 (1 arch) / Invisalign Full up to £3,499 (both arches)",
+                                                                                            "Veneers from £650 per tooth",
+                                                                                            "Single Dental Implant (including crown) from £1,450",
+                                                                                            "New Patient Exam (including X-rays) £85",
+                                                                                            "GBT Hygiene £110",
+                                                                                            "Practice Plan from £19.50/month",
+                                                                                            "0% Finance available from £250 to £5,000"
+                                                                                        ],
+                                                          "intake_channels":  [
+                                                                                  "Phone (0131 228 2442)",
+                                                                                  "WhatsApp estimate line (07352 038861)",
+                                                                                  "Email (info@citydentalcare.co.uk)",
+                                                                                  "Website enquiry form (https://citydentalcare.co.uk)"
+                                                                              ],
+                                                          "existing_chat_or_booking_widgets":  [
+                                                                                                   "WhatsApp estimate line (07352 038861)",
+                                                                                                   "Website enquiry form"
+                                                                                               ],
+                                                          "has_modern_ai_widget":  false,
+                                                          "buying_intent_signals":  [
+                                                                                        {
+                                                                                            "signal_type":  "high_growth_expansion",
+                                                                                            "evidence":  "Multi-chair 7-dentist clinic actively offering free cosmetic consultations, 0% finance (£250-£5,000), and a dedicated WhatsApp line (07352 038861) for quick cost estimates."
+                                                                                        },
+                                                                                        {
+                                                                                            "signal_type":  "website_friction",
+                                                                                            "evidence":  "Closed all weekend (Fri 17:00 to Mon 08:30), leaving weekend Invisalign, veneer, and implant WhatsApp and web estimate requests unanswered until Monday morning."
+                                                                                        }
+                                                                                    ],
+                                                          "decision_maker_contact":  {
+                                                                                         "name":  "Dr. Amir Hussein Shahrbabaki",
+                                                                                         "role":  "GDC-Registered Dentist / Clinical Team",
+                                                                                         "linkedin_url":  null,
+                                                                                         "direct_email":  "info@citydentalcare.co.uk"
+                                                                                     },
+                                                          "recommended_offer_angle":  "ai_intake_concierge",
+                                                          "hyper_personalization_hook":  "City Dental Care already publishes clear Invisalign (£1,900-£3,499), veneer (£650/tooth), and implant (£1,450) fees alongside 0% finance and a WhatsApp estimate line (07352 038861), yet closes Friday 17:00 to Monday 08:30 - leaving weekend enquiries waiting until Monday morning."
+                                                      }
+                                   }
+                               ]
+                 },
+                 {
+                     "run_id":  "pilot-2026-12-07",
+                     "created_at":  "2026-12-07T23:06:00",
+                     "niche_id":  "us_uk_medspa_dental",
+                     "niche_label":  "Batch #1 - US/UK Pilot Clinics",
                      "engine":  "antigravity-hybrid-personalized",
                      "scouted_count":  3,
                      "qualified_count":  3,

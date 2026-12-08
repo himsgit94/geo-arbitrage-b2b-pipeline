@@ -1,0 +1,1002 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>City Dental Care Edinburgh - Weekend &amp; WhatsApp Enquiry Assistant</title>
+  <style>
+    :root {
+      --navy: #0f2942;
+      --navy-soft: #1a3b5c;
+      --teal: #0d9488;
+      --teal-dark: #0f766e;
+      --teal-light: #f0fdfa;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --amber-bg: #fffbeb;
+      --amber-text: #b45309;
+      --red-bg: #fef2f2;
+      --red-text: #b91c1c;
+      --green-bg: #ecfdf5;
+      --green-text: #047857;
+      --radius: 14px;
+      --shadow: 0 4px 20px rgba(15, 41, 66, 0.06);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .topbar {
+      background: var(--navy);
+      color: #ffffff;
+      padding: 16px 20px;
+      border-bottom: 3px solid var(--teal);
+    }
+
+    .topbar-inner {
+      max-width: 1180px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .brand h1 {
+      font-size: 1.25rem;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+    }
+
+    .brand p {
+      font-size: 0.85rem;
+      color: #cbd5e1;
+      margin-top: 2px;
+    }
+
+    .top-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      background: rgba(13, 148, 136, 0.22);
+      border: 1px solid rgba(45, 212, 191, 0.45);
+      color: #ccfbf1;
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 600;
+    }
+
+    .status-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #2dd4bf;
+      display: inline-block;
+    }
+
+    .btn-outline-light {
+      color: #ffffff;
+      text-decoration: none;
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      padding: 7px 14px;
+      border-radius: 8px;
+      font-size: 0.84rem;
+      font-weight: 600;
+      transition: background 0.15s ease;
+    }
+
+    .btn-outline-light:hover {
+      background: rgba(255, 255, 255, 0.12);
+    }
+
+    .container {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 24px 20px 48px;
+    }
+
+    .hero-strip {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px 22px;
+      margin-bottom: 22px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .hero-strip h2 {
+      font-size: 1.15rem;
+      color: var(--navy);
+      margin-bottom: 4px;
+    }
+
+    .hero-strip p {
+      font-size: 0.9rem;
+      color: var(--muted);
+      max-width: 720px;
+    }
+
+    .meta-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .meta-badge {
+      background: #f1f5f9;
+      color: var(--navy);
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 5px 10px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+    }
+
+    .workspace-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 1fr;
+      gap: 22px;
+      align-items: start;
+      margin-bottom: 26px;
+    }
+
+    @media (max-width: 920px) {
+      .workspace-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+
+    .card-header {
+      padding: 16px 20px;
+      border-bottom: 1px solid var(--border);
+      background: #fcfdff;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .card-header h3 {
+      font-size: 1rem;
+      color: var(--navy);
+      font-weight: 700;
+    }
+
+    .card-header span {
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+
+    .scenario-bar {
+      padding: 14px 18px;
+      background: var(--teal-light);
+      border-bottom: 1px solid #ccfbf1;
+    }
+
+    .scenario-label {
+      font-size: 0.76rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--teal-dark);
+      margin-bottom: 8px;
+    }
+
+    .scenario-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .scenario-btn {
+      background: #ffffff;
+      border: 1px solid #99f6e4;
+      color: var(--navy);
+      padding: 8px 12px;
+      border-radius: 8px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+      text-align: left;
+    }
+
+    .scenario-btn:hover {
+      background: var(--teal);
+      color: #ffffff;
+      border-color: var(--teal);
+    }
+
+    .chat-log {
+      height: 390px;
+      overflow-y: auto;
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      background: #f8fafc;
+    }
+
+    .msg {
+      max-width: 88%;
+      padding: 12px 15px;
+      border-radius: 12px;
+      font-size: 0.9rem;
+      line-height: 1.5;
+    }
+
+    .msg-bot {
+      align-self: flex-start;
+      background: #ffffff;
+      border: 1px solid var(--border);
+      color: var(--text);
+      border-bottom-left-radius: 4px;
+    }
+
+    .msg-user {
+      align-self: flex-end;
+      background: var(--navy);
+      color: #ffffff;
+      border-bottom-right-radius: 4px;
+    }
+
+    .msg-meta {
+      font-size: 0.72rem;
+      color: var(--muted);
+      margin-bottom: 4px;
+      font-weight: 600;
+    }
+
+    .msg-user .msg-meta {
+      color: #cbd5e1;
+    }
+
+    .msg ul {
+      margin: 6px 0 6px 18px;
+    }
+
+    .chat-input-bar {
+      padding: 14px 16px;
+      border-top: 1px solid var(--border);
+      background: #ffffff;
+      display: flex;
+      gap: 10px;
+    }
+
+    .chat-input-bar input {
+      flex: 1;
+      border: 1px solid #cbd5e1;
+      border-radius: 9px;
+      padding: 10px 13px;
+      font-size: 0.9rem;
+      outline: none;
+    }
+
+    .chat-input-bar input:focus {
+      border-color: var(--teal);
+      box-shadow: 0 0 0 3px rgba(13, 148, 136, 0.14);
+    }
+
+    .btn-primary {
+      background: var(--teal);
+      color: #ffffff;
+      border: none;
+      padding: 10px 18px;
+      border-radius: 9px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.15s ease;
+    }
+
+    .btn-primary:hover {
+      background: var(--teal-dark);
+    }
+
+    .btn-secondary {
+      background: #f1f5f9;
+      color: var(--navy);
+      border: 1px solid #cbd5e1;
+      padding: 6px 11px;
+      border-radius: 7px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .btn-secondary:hover {
+      background: #e2e8f0;
+    }
+
+    .summary-list {
+      padding: 16px 18px;
+      max-height: 495px;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .summary-empty {
+      text-align: center;
+      padding: 36px 18px;
+      color: var(--muted);
+      font-size: 0.88rem;
+      border: 1px dashed #cbd5e1;
+      border-radius: 10px;
+      background: #f8fafc;
+    }
+
+    .ticket {
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--teal);
+      border-radius: 10px;
+      padding: 13px 14px;
+      background: #ffffff;
+    }
+
+    .ticket.urgent {
+      border-left-color: #dc2626;
+    }
+
+    .ticket-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 6px;
+      margin-bottom: 6px;
+    }
+
+    .ticket-title {
+      font-weight: 700;
+      font-size: 0.9rem;
+      color: var(--navy);
+    }
+
+    .pill {
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: 999px;
+    }
+
+    .pill-cosmetic { background: var(--teal-light); color: var(--teal-dark); }
+    .pill-implant { background: #eff6ff; color: #1d4ed8; }
+    .pill-urgent { background: var(--red-bg); color: var(--red-text); }
+    .pill-general { background: var(--amber-bg); color: var(--amber-text); }
+
+    .ticket-row {
+      font-size: 0.82rem;
+      color: var(--muted);
+      margin-top: 4px;
+    }
+
+    .ticket-row strong {
+      color: var(--text);
+    }
+
+    .calc-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 1fr;
+      gap: 24px;
+      padding: 22px;
+    }
+
+    @media (max-width: 820px) {
+      .calc-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .slider-group {
+      margin-bottom: 18px;
+    }
+
+    .slider-head {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.88rem;
+      margin-bottom: 6px;
+    }
+
+    .slider-head label {
+      font-weight: 600;
+      color: var(--navy);
+    }
+
+    .slider-val {
+      font-weight: 700;
+      color: var(--teal-dark);
+    }
+
+    input[type="range"] {
+      width: 100%;
+      accent-color: var(--teal);
+      cursor: pointer;
+    }
+
+    .calc-results {
+      background: var(--navy);
+      color: #ffffff;
+      border-radius: 12px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .metric-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+
+    .metric-box {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 10px;
+      padding: 12px;
+    }
+
+    .metric-box .label {
+      font-size: 0.74rem;
+      color: #cbd5e1;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+    }
+
+    .metric-box .value {
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: #5eead4;
+      margin-top: 4px;
+    }
+
+    .calc-note {
+      font-size: 0.82rem;
+      color: #cbd5e1;
+      border-top: 1px solid rgba(255, 255, 255, 0.14);
+      padding-top: 12px;
+    }
+
+    .fees-strip {
+      margin-top: 24px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 12px;
+    }
+
+    .fee-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 13px 15px;
+    }
+
+    .fee-card .fee-name {
+      font-size: 0.8rem;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .fee-card .fee-price {
+      font-size: 1.02rem;
+      font-weight: 700;
+      color: var(--navy);
+      margin-top: 3px;
+    }
+
+    .footer {
+      text-align: center;
+      margin-top: 34px;
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+
+    .toast {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: var(--navy);
+      color: #ffffff;
+      padding: 10px 16px;
+      border-radius: 8px;
+      font-size: 0.84rem;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease;
+    }
+
+    .toast.show { opacity: 1; }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <h1>City Dental Care, Edinburgh</h1>
+        <p>9 Earl Grey Street, Tollcross, EH3 9BN | Tel: 0131 228 2442 | WhatsApp: 07352 038861</p>
+      </div>
+      <div class="top-actions">
+        <span class="status-pill"><span class="status-dot"></span> Weekend Mode: Fri 17:00 - Mon 08:30</span>
+        <a class="btn-outline-light" href="./audit.html">View 1-Page Executive Brief</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero-strip">
+      <div>
+        <h2>Weekend &amp; WhatsApp Enquiry Assistant (Interactive Prototype)</h2>
+        <p>Built around City Dental Care's published Edinburgh fee guide and 0% finance terms (£250-£5,000). Click any weekend scenario or type a patient question below to see how enquiries are answered immediately and organised into a Monday 08:30 Reception Summary for your 7-dentist team.</p>
+      </div>
+      <div class="meta-badges">
+        <span class="meta-badge">7 GDC Dentists + 2 Therapists</span>
+        <span class="meta-badge">Mon-Thu until 20:00</span>
+        <span class="meta-badge">Closed Sat &amp; Sun (63.5 hrs)</span>
+      </div>
+    </section>
+
+    <section class="workspace-grid">
+      <!-- Left: Interactive Assistant -->
+      <div class="card">
+        <div class="card-header">
+          <div>
+            <h3>Patient Chat &amp; WhatsApp Simulation</h3>
+            <span>Replies strictly from City Dental Care's published fees and policies</span>
+          </div>
+          <button class="btn-secondary" type="button" id="resetChatBtn">Reset Chat</button>
+        </div>
+
+        <div class="scenario-bar">
+          <div class="scenario-label">Try a realistic weekend enquiry:</div>
+          <div class="scenario-buttons">
+            <button class="scenario-btn" type="button" data-scenario="invisalign">1. Weekend Invisalign + 0% Finance</button>
+            <button class="scenario-btn" type="button" data-scenario="implant">2. Single Implant £1,450 Question</button>
+            <button class="scenario-btn" type="button" data-scenario="emergency">3. Monday Emergency vs £85 New Patient Exam</button>
+          </div>
+        </div>
+
+        <div class="chat-log" id="chatLog" aria-live="polite">
+          <div class="msg msg-bot">
+            <div class="msg-meta">City Dental Care Weekend Assistant | Saturday 18:15</div>
+            Hello! Thanks for messaging City Dental Care in Tollcross, Edinburgh. Our reception is closed for the weekend (reopening Monday at 08:30), but I can share our published fees, explain 0% finance (£250-£5,000), or note your preferred Mon-Thu evening slot (open until 20:00) for reception to confirm first thing Monday. How can I help today?
+          </div>
+        </div>
+
+        <form class="chat-input-bar" id="chatForm">
+          <input type="text" id="chatInput" placeholder="Ask about Invisalign, veneers (£650), implants (£1,450), GBT hygiene (£110), or 0% finance..." autocomplete="off">
+          <button class="btn-primary" type="submit">Send</button>
+        </form>
+      </div>
+
+      <!-- Right: Live Monday Morning Reception Summary -->
+      <div class="card">
+        <div class="card-header">
+          <div>
+            <h3>Monday Morning Reception Summary</h3>
+            <span id="summaryCount">0 weekend enquiries queued for 08:30</span>
+          </div>
+          <div style="display:flex; gap:6px;">
+            <button class="btn-secondary" type="button" id="copyDigestBtn">Copy Digest</button>
+            <button class="btn-secondary" type="button" id="clearSummaryBtn">Clear</button>
+          </div>
+        </div>
+
+        <div class="summary-list" id="summaryList">
+          <div class="summary-empty" id="emptyState">
+            Click one of the 3 weekend scenarios on the left or type a custom enquiry to see how each patient request is structured for Monday 08:30 reception follow-up across your 7-dentist and 2-therapist team.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Weekend Enquiry Recovery Calculator -->
+    <section class="card">
+      <div class="card-header">
+        <div>
+          <h3>Weekend Enquiry Recovery Calculator</h3>
+          <span>Estimate the monthly value of answering Fri 17:00 - Mon 08:30 WhatsApp and web enquiries promptly</span>
+        </div>
+      </div>
+
+      <div class="calc-grid">
+        <div>
+          <div class="slider-group">
+            <div class="slider-head">
+              <label for="enquiriesSlider">Weekend WhatsApp &amp; Web Enquiries / Month</label>
+              <span class="slider-val" id="enquiriesVal">22 enquiries</span>
+            </div>
+            <input type="range" id="enquiriesSlider" min="8" max="60" step="1" value="22">
+          </div>
+
+          <div class="slider-group">
+            <div class="slider-head">
+              <label for="valueSlider">Average Treatment Value (£)</label>
+              <span class="slider-val" id="valueVal">£1,900</span>
+            </div>
+            <input type="range" id="valueSlider" min="650" max="3500" step="50" value="1900">
+          </div>
+
+          <div class="slider-group">
+            <div class="slider-head">
+              <label for="dropoffSlider">Enquiries Going Cold Over the Weekend (%)</label>
+              <span class="slider-val" id="dropoffVal">40%</span>
+            </div>
+            <input type="range" id="dropoffSlider" min="15" max="70" step="5" value="40">
+          </div>
+
+          <div class="slider-group" style="margin-bottom:0;">
+            <div class="slider-head">
+              <label for="conversionSlider">Consult-to-Treatment Acceptance Rate (%)</label>
+              <span class="slider-val" id="conversionVal">30%</span>
+            </div>
+            <input type="range" id="conversionSlider" min="15" max="65" step="5" value="30">
+          </div>
+        </div>
+
+        <div class="calc-results">
+          <div class="metric-grid">
+            <div class="metric-box">
+              <div class="label">Recovered Consults / Mo</div>
+              <div class="value" id="resConsults">9</div>
+            </div>
+            <div class="metric-box">
+              <div class="label">New Cases Started / Mo</div>
+              <div class="value" id="resCases">2.6</div>
+            </div>
+            <div class="metric-box">
+              <div class="label">Monthly Value Recovered</div>
+              <div class="value" id="resMonthly">£5,016</div>
+            </div>
+            <div class="metric-box">
+              <div class="label">Annualised Impact</div>
+              <div class="value" id="resAnnual">£60,192</div>
+            </div>
+          </div>
+          <div class="calc-note" id="calcSummaryText">
+            Even recovering 2-3 Invisalign (£1,900-£3,499) or single implant (£1,450) cases per month comfortably outweighs the monthly service investment.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Published Fee Grounding Strip -->
+    <section class="fees-strip" aria-label="Published City Dental Care fees">
+      <div class="fee-card">
+        <div class="fee-name">Invisalign Lite / Full</div>
+        <div class="fee-price">£1,900 - £3,499</div>
+      </div>
+      <div class="fee-card">
+        <div class="fee-name">Single Dental Implant (incl. crown)</div>
+        <div class="fee-price">From £1,450</div>
+      </div>
+      <div class="fee-card">
+        <div class="fee-name">Porcelain Veneers</div>
+        <div class="fee-price">From £650 / tooth</div>
+      </div>
+      <div class="fee-card">
+        <div class="fee-name">New Patient Exam (incl. X-rays)</div>
+        <div class="fee-price">£85</div>
+      </div>
+      <div class="fee-card">
+        <div class="fee-name">GBT Hygiene / Practice Plan</div>
+        <div class="fee-price">£110 / from £19.50/mo</div>
+      </div>
+      <div class="fee-card">
+        <div class="fee-name">0% Finance &amp; Cosmetic Consults</div>
+        <div class="fee-price">£250-£5,000 | Free Consult*</div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      Prepared specifically for City Dental Care, 9 Earl Grey Street, Tollcross, Edinburgh by Himanshu. *Free initial consultations for Invisalign, veneers, composite bonding, and whitening (deposit credited or refunded).
+    </footer>
+  </main>
+
+  <div class="toast" id="toast">Copied Monday Reception Digest to clipboard.</div>
+
+  <script>
+    const chatLog = document.getElementById('chatLog');
+    const chatForm = document.getElementById('chatForm');
+    const chatInput = document.getElementById('chatInput');
+    const summaryList = document.getElementById('summaryList');
+    const summaryCount = document.getElementById('summaryCount');
+    const emptyState = document.getElementById('emptyState');
+    const toast = document.getElementById('toast');
+
+    let tickets = [];
+
+    const scenarios = {
+      invisalign: {
+        userText: "Hi, I saw your WhatsApp number on the site. How much is Invisalign for both arches and can I spread it on 0% finance? Ideally I need an evening appointment after 6pm.",
+        botHtml: `
+          Great question! Here are City Dental Care's published Invisalign fees:
+          <ul>
+            <li><strong>Invisalign Lite (1 arch):</strong> from £1,900</li>
+            <li><strong>Invisalign Full (both arches):</strong> up to £3,499</li>
+            <li><strong>Initial Consultation:</strong> Free (a small booking deposit is credited toward treatment or refunded if you do not proceed)</li>
+            <li><strong>0% Finance:</strong> Available for treatment plans from £250 to £5,000, subject to status</li>
+          </ul>
+          We are open <strong>Monday to Thursday until 20:00</strong>, so after-6pm slots work well. I have logged your request for reception to message you at 08:30 Monday with our earliest evening free consultation slots.
+        `,
+        ticket: {
+          title: "Invisalign Full (Both Arches) + 0% Finance",
+          channel: "WhatsApp (07352 038861)",
+          time: "Sat 19:40",
+          badgeText: "Cosmetic Consult",
+          badgeClass: "pill-cosmetic",
+          urgent: false,
+          feeNote: "Quoted £1,900-£3,499 | 0% finance (£250-£5,000) | Free consult (refundable/credited deposit)",
+          routing: "Cosmetic / Invisalign Dentist (7-dentist team)",
+          slotPref: "Mon-Thu evening after 18:00 (open until 20:00)",
+          nextStep: "Send 2 evening consultation times via WhatsApp at 08:30 Monday"
+        }
+      },
+      implant: {
+        userText: "Hello, I am missing an upper premolar. Does your £1,450 single dental implant price include the crown, and what is the first step to get assessed?",
+        botHtml: `
+          Yes - our published fee for a <strong>Single Dental Implant starts from £1,450 and includes the crown</strong>.
+          <ul>
+            <li><strong>0% Finance:</strong> Available from £250 to £5,000 if you would like to spread the cost</li>
+            <li><strong>First Step:</strong> A clinical assessment with one of our 7 GDC-registered dentists to check bone suitability and give you a written treatment plan</li>
+          </ul>
+          I have added your note to our Monday 08:30 reception list so our team can confirm the best assessment slot for you (including Mon-Thu evening options up to 20:00).
+        `,
+        ticket: {
+          title: "Single Dental Implant (Upper Premolar)",
+          channel: "Website Chat",
+          time: "Sun 11:20",
+          badgeText: "Implant Enquiry",
+          badgeClass: "pill-implant",
+          urgent: false,
+          feeNote: "Confirmed Single Implant incl. crown from £1,450 | 0% finance available (£250-£5,000)",
+          routing: "Implant Clinician (7-dentist team)",
+          slotPref: "Flexible weekday or Mon-Thu evening",
+          nextStep: "Call or WhatsApp Monday morning to book implant assessment"
+        }
+      },
+      emergency: {
+        userText: "I cracked a back tooth this morning and it is sensitive when I drink. Should I book an £85 new patient exam on Monday or do you keep emergency slots?",
+        botHtml: `
+          I am sorry to hear about your cracked tooth. Because you have active sensitivity, we should prioritise getting you seen promptly on Monday rather than waiting for a routine slot:
+          <ul>
+            <li><strong>Monday Priority Triage:</strong> I have flagged this as urgent for reception at 08:30 Monday (0131 228 2442) to check earliest same-day assessment slots across our 7 dentists.</li>
+            <li><strong>New Patient Exam (including X-rays):</strong> £85 if you would also like a full new-patient check-up once the tooth is stabilised.</li>
+            <li><strong>Safety Note:</strong> If you develop facial swelling, fever, or spreading pain over the weekend, please call NHS 24 on 111 immediately.</li>
+          </ul>
+          I have placed your enquiry at the top of Monday's reception queue.
+        `,
+        ticket: {
+          title: "Cracked Back Tooth with Sensitivity",
+          channel: "WhatsApp (07352 038861)",
+          time: "Sun 09:15",
+          badgeText: "Urgent Monday Triage",
+          badgeClass: "pill-urgent",
+          urgent: true,
+          feeNote: "Explained Monday urgent priority vs £85 New Patient Exam (incl. X-rays); NHS 24 red-flag guidance given",
+          routing: "Duty Dentist (first available Monday AM slot across 7 dentists)",
+          slotPref: "Monday 08:30 priority callback",
+          nextStep: "Phone patient at 08:30 sharp to allocate Monday urgent slot"
+        }
+      }
+    };
+
+    function appendMessage(role, meta, htmlContent) {
+      const div = document.createElement('div');
+      div.className = 'msg ' + (role === 'user' ? 'msg-user' : 'msg-bot');
+      div.innerHTML = `<div class="msg-meta">${meta}</div><div>${htmlContent}</div>`;
+      chatLog.appendChild(div);
+      chatLog.scrollTop = chatLog.scrollHeight;
+    }
+
+    function escapeHtml(str) {
+      return str.replace(/[&<>"']/g, m => ({
+        '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+      }[m]));
+    }
+
+    function renderSummary() {
+      summaryCount.textContent = `${tickets.length} weekend ${tickets.length === 1 ? 'enquiry' : 'enquiries'} queued for 08:30`;
+      if (tickets.length === 0) {
+        summaryList.innerHTML = '';
+        summaryList.appendChild(emptyState);
+        emptyState.style.display = 'block';
+        return;
+      }
+
+      summaryList.innerHTML = '';
+      // Sort urgent tickets first
+      const sorted = [...tickets].sort((a, b) => (b.urgent ? 1 : 0) - (a.urgent ? 1 : 0));
+      sorted.forEach(t => {
+        const card = document.createElement('div');
+        card.className = 'ticket' + (t.urgent ? ' urgent' : '');
+        card.innerHTML = `
+          <div class="ticket-top">
+            <span class="ticket-title">${escapeHtml(t.title)}</span>
+            <span class="pill ${t.badgeClass}">${escapeHtml(t.badgeText)}</span>
+          </div>
+          <div class="ticket-row"><strong>Source:</strong> ${escapeHtml(t.channel)} (${escapeHtml(t.time)})</div>
+          <div class="ticket-row"><strong>Fee &amp; Policy Shared:</strong> ${escapeHtml(t.feeNote)}</div>
+          <div class="ticket-row"><strong>Suggested Routing:</strong> ${escapeHtml(t.routing)}</div>
+          <div class="ticket-row"><strong>Timing Preference:</strong> ${escapeHtml(t.slotPref)}</div>
+          <div class="ticket-row"><strong>Monday 08:30 Action:</strong> ${escapeHtml(t.nextStep)}</div>
+        `;
+        summaryList.appendChild(card);
+      });
+    }
+
+    function addTicket(ticket) {
+      tickets.unshift(ticket);
+      renderSummary();
+    }
+
+    function handleCustomMessage(text) {
+      const lower = text.toLowerCase();
+      let botHtml = '';
+      let ticket = {
+        title: "General Weekend Enquiry",
+        channel: "Website Chat",
+        time: "Weekend",
+        badgeText: "General Enquiry",
+        badgeClass: "pill-general",
+        urgent: false,
+        feeNote: "Shared City Dental Care published fee guide & opening hours",
+        routing: "Reception / General Dentist",
+        slotPref: "To be confirmed Monday morning",
+        nextStep: "Follow up at 08:30 Monday via phone or WhatsApp"
+      };
+
+      if (lower.includes('invisalign') || lower.includes('aligner') || lower.includes('brace')) {
+        botHtml = `Our Invisalign fees are <strong>from £1,900 for Invisalign Lite (1 arch)</strong> and <strong>up to £3,499 for Invisalign Full (both arches)</strong>. Initial consultations are free (deposit credited or refunded), and <strong>0% finance is available from £250 to £5,000</strong>. I have logged this for Monday 08:30 reception follow-up.`;
+        ticket = { ...ticket, title: "Custom Invisalign Enquiry", badgeText: "Cosmetic Consult", badgeClass: "pill-cosmetic", feeNote: "Invisalign £1,900-£3,499 + 0% finance + free consult", routing: "Invisalign Dentist (7-dentist team)" };
+      } else if (lower.includes('implant') || lower.includes('missing')) {
+        botHtml = `A <strong>Single Dental Implant (including the crown) starts from £1,450</strong>, and <strong>0% finance is available from £250 to £5,000</strong>. I have queued your enquiry so our Tollcross reception can offer assessment times on Monday morning.`;
+        ticket = { ...ticket, title: "Custom Dental Implant Enquiry", badgeText: "Implant Enquiry", badgeClass: "pill-implant", feeNote: "Single Implant incl. crown from £1,450 + 0% finance", routing: "Implant Clinician (7-dentist team)" };
+      } else if (lower.includes('veneer') || lower.includes('bonding') || lower.includes('whiten')) {
+        botHtml = `<strong>Veneers start from £650 per tooth</strong>, and we offer <strong>free initial consultations</strong> for veneers, composite bonding, Invisalign, and whitening (deposit credited or refunded). <strong>0% finance</strong> is available from £250 to £5,000. I have added your note for reception at 08:30 Monday.`;
+        ticket = { ...ticket, title: "Cosmetic Enquiry (Veneers / Bonding / Whitening)", badgeText: "Cosmetic Consult", badgeClass: "pill-cosmetic", feeNote: "Veneers from £650/tooth | Free cosmetic consult | 0% finance", routing: "Cosmetic Dentist (including Dr. Amir Hussein Shahrbabaki & team)" };
+      } else if (lower.includes('hygiene') || lower.includes('gbt') || lower.includes('clean') || lower.includes('plan')) {
+        botHtml = `<strong>Guided Biofilm Therapy (GBT) Hygiene is £110</strong> with our 2 dental therapists, and our <strong>Practice Plan starts from £19.50/month</strong>. We also offer Mon-Thu evening slots until 20:00. I have noted this for Monday morning booking.`;
+        ticket = { ...ticket, title: "GBT Hygiene / Practice Plan Enquiry", badgeText: "Hygiene & Plan", badgeClass: "pill-general", feeNote: "GBT Hygiene £110 | Practice Plan from £19.50/mo", routing: "2 Dental Therapists / Reception" };
+      } else if (lower.includes('pain') || lower.includes('ache') || lower.includes('swoll') || lower.includes('emergency') || lower.includes('broken') || lower.includes('crack')) {
+        botHtml = `I have flagged this as a <strong>priority Monday morning request</strong> so reception can call you at 08:30 to check urgent availability across our 7 dentists. For reference, a <strong>New Patient Exam (including X-rays) is £85</strong>. If you have facial swelling or fever over the weekend, please contact NHS 24 on 111.`;
+        ticket = { ...ticket, title: "Urgent Dental Pain / Broken Tooth", badgeText: "Urgent Monday Triage", badgeClass: "pill-urgent", urgent: true, feeNote: "Flagged urgent Monday AM; £85 New Patient Exam noted; NHS 24 guidance", routing: "Duty Dentist (first Monday AM slot)", nextStep: "Call patient at 08:30 sharp" };
+      } else if (lower.includes('exam') || lower.includes('check') || lower.includes('new patient')) {
+        botHtml = `A <strong>New Patient Exam (including X-rays) is £85</strong>, and <strong>GBT Hygiene is £110</strong>. We are open Mon-Thu 08:30-20:00 and Fri 08:30-17:00. I have added your details to Monday's reception list so we can confirm your preferred time.`;
+        ticket = { ...ticket, title: "New Patient Exam Request", badgeText: "New Patient", badgeClass: "pill-general", feeNote: "New Patient Exam (incl. X-rays) £85", routing: "General Dentist (7-dentist team)" };
+      } else {
+        botHtml = `Thanks for your message! Our Tollcross clinic is closed over the weekend and reopens Monday at 08:30 (open Mon-Thu until 20:00, Fri until 17:00). For quick reference: <strong>New Patient Exam £85</strong>, <strong>GBT Hygiene £110</strong>, <strong>Invisalign £1,900-£3,499</strong>, <strong>Veneers from £650/tooth</strong>, and <strong>Single Implants from £1,450</strong>, with <strong>0% finance (£250-£5,000)</strong>. I have logged your message for Monday morning reception follow-up.`;
+      }
+
+      ticket.nextStep = `Reply to: "${text.slice(0, 65)}${text.length > 65 ? '...' : ''}"`;
+      appendMessage('user', 'Patient | Weekend Message', escapeHtml(text));
+      setTimeout(() => {
+        appendMessage('bot', 'City Dental Care Weekend Assistant | Instant Reply', botHtml);
+        addTicket(ticket);
+      }, 220);
+    }
+
+    document.querySelectorAll('.scenario-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const s = scenarios[btn.dataset.scenario];
+        if (!s) return;
+        appendMessage('user', `Patient | ${s.ticket.channel} (${s.ticket.time})`, escapeHtml(s.userText));
+        setTimeout(() => {
+          appendMessage('bot', 'City Dental Care Weekend Assistant | Instant Reply (< 5 sec)', s.botHtml);
+          addTicket(s.ticket);
+        }, 200);
+      });
+    });
+
+    chatForm.addEventListener('submit', e => {
+      e.preventDefault();
+      const val = chatInput.value.trim();
+      if (!val) return;
+      chatInput.value = '';
+      handleCustomMessage(val);
+    });
+
+    document.getElementById('resetChatBtn').addEventListener('click', () => {
+      chatLog.innerHTML = `
+        <div class="msg msg-bot">
+          <div class="msg-meta">City Dental Care Weekend Assistant | Saturday 18:15</div>
+          Hello! Thanks for messaging City Dental Care in Tollcross, Edinburgh. Our reception is closed for the weekend (reopening Monday at 08:30), but I can share our published fees, explain 0% finance (£250-£5,000), or note your preferred Mon-Thu evening slot (open until 20:00) for reception to confirm first thing Monday. How can I help today?
+        </div>
+      `;
+    });
+
+    document.getElementById('clearSummaryBtn').addEventListener('click', () => {
+      tickets = [];
+      renderSummary();
+    });
+
+    document.getElementById('copyDigestBtn').addEventListener('click', () => {
+      if (tickets.length === 0) return;
+      const lines = ['CITY DENTAL CARE EDINBURGH - MONDAY 08:30 RECEPTION SUMMARY', ''];
+      tickets.forEach((t, i) => {
+        lines.push(`${i + 1}. [${t.badgeText}] ${t.title} (${t.channel}, ${t.time})`);
+        lines.push(`   Fees/Policy: ${t.feeNote}`);
+        lines.push(`   Routing: ${t.routing}`);
+        lines.push(`   Action: ${t.nextStep}`);
+        lines.push('');
+      });
+      navigator.clipboard.writeText(lines.join('\n')).then(() => {
+        toast.classList.add('show');
+        setTimeout(() => toast.classList.remove('show'), 2200);
+      }).catch(() => {});
+    });
+
+    // Weekend Recovery Calculator
+    const enquiriesSlider = document.getElementById('enquiriesSlider');
+    const valueSlider = document.getElementById('valueSlider');
+    const dropoffSlider = document.getElementById('dropoffSlider');
+    const conversionSlider = document.getElementById('conversionSlider');
+
+    function updateCalc() {
+      const enquiries = Number(enquiriesSlider.value);
+      const avgVal = Number(valueSlider.value);
+      const dropoff = Number(dropoffSlider.value) / 100;
+      const conv = Number(conversionSlider.value) / 100;
+
+      document.getElementById('enquiriesVal').textContent = `${enquiries} enquiries`;
+      document.getElementById('valueVal').textContent = `£${avgVal.toLocaleString('en-GB')}`;
+      document.getElementById('dropoffVal').textContent = `${Math.round(dropoff * 100)}%`;
+      document.getElementById('conversionVal').textContent = `${Math.round(conv * 100)}%`;
+
+      const recoveredConsults = enquiries * dropoff;
+      const newCases = recoveredConsults * conv;
+      const monthlyGbp = Math.round(newCases * avgVal);
+      const annualGbp = monthlyGbp * 12;
+
+      document.getElementById('resConsults').textContent = recoveredConsults.toFixed(1).replace(/\.0$/, '');
+      document.getElementById('resCases').textContent = newCases.toFixed(1);
+      document.getElementById('resMonthly').textContent = `£${monthlyGbp.toLocaleString('en-GB')}`;
+      document.getElementById('resAnnual').textContent = `£${annualGbp.toLocaleString('en-GB')}`;
+      document.getElementById('calcSummaryText').textContent =
+        `Capturing ${recoveredConsults.toFixed(1)} weekend enquiries per month at a ${Math.round(conv * 100)}% treatment acceptance rate adds roughly £${monthlyGbp.toLocaleString('en-GB')}/month across your 7-dentist team.`;
+    }
+
+    [enquiriesSlider, valueSlider, dropoffSlider, conversionSlider].forEach(el => {
+      el.addEventListener('input', updateCalc);
+    });
+    updateCalc();
+  </script>
+</body>
+</html>

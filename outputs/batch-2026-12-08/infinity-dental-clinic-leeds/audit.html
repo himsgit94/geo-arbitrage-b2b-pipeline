@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Executive Brief - Infinity Dental Clinic (Leeds)</title>
+  <style>
+    :root {
+      --navy: #0f2438;
+      --teal: #0d7377;
+      --teal-soft: #eaf5f5;
+      --text: #1d2b36;
+      --muted: #586a78;
+      --border: #d9e2e8;
+      --bg: #f3f6f8;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.48;
+      padding: 24px 16px;
+    }
+
+    .page {
+      max-width: 860px;
+      margin: 0 auto;
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 32px 36px;
+      box-shadow: 0 10px 30px rgba(15, 36, 56, 0.08);
+    }
+
+    .header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 14px;
+      padding-bottom: 16px;
+      border-bottom: 2px solid var(--navy);
+      margin-bottom: 18px;
+    }
+
+    .eyebrow {
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.7px;
+      color: var(--teal);
+      margin-bottom: 4px;
+    }
+
+    .header h1 {
+      font-size: 1.48rem;
+      color: var(--navy);
+      line-height: 1.22;
+    }
+
+    .header-sub {
+      font-size: 0.86rem;
+      color: var(--muted);
+      margin-top: 4px;
+    }
+
+    .header-actions {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .btn-demo {
+      display: inline-block;
+      background: var(--teal);
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 0.84rem;
+      font-weight: 600;
+      padding: 9px 14px;
+      border-radius: 8px;
+    }
+
+    .btn-demo:hover {
+      background: #09575a;
+    }
+
+    .btn-print {
+      background: #ffffff;
+      color: var(--navy);
+      border: 1px solid var(--border);
+      font-size: 0.84rem;
+      font-weight: 600;
+      padding: 8px 13px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    .kpi-row {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+
+    @media (max-width: 680px) {
+      .kpi-row {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .page {
+        padding: 22px 18px;
+      }
+    }
+
+    .kpi {
+      background: #f8fbfc;
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      padding: 11px 12px;
+    }
+
+    .kpi.accent {
+      background: var(--navy);
+      color: #ffffff;
+      border-color: var(--navy);
+    }
+
+    .kpi-label {
+      font-size: 0.7rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+      color: var(--muted);
+    }
+
+    .kpi.accent .kpi-label {
+      color: #a6cdd2;
+    }
+
+    .kpi-val {
+      font-size: 1.18rem;
+      font-weight: 700;
+      color: var(--navy);
+      margin-top: 2px;
+    }
+
+    .kpi.accent .kpi-val {
+      color: #ffffff;
+    }
+
+    .kpi-note {
+      font-size: 0.72rem;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+
+    .kpi.accent .kpi-note {
+      color: #ccdae5;
+    }
+
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+      margin-bottom: 18px;
+    }
+
+    @media (max-width: 680px) {
+      .two-col {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .section-box {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px 16px;
+    }
+
+    .section-box h2 {
+      font-size: 0.96rem;
+      color: var(--navy);
+      margin-bottom: 8px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    ul {
+      padding-left: 17px;
+      font-size: 0.85rem;
+      color: var(--text);
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    li:last-child {
+      margin-bottom: 0;
+    }
+
+    .routing-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.83rem;
+      margin-bottom: 18px;
+    }
+
+    .routing-table th,
+    .routing-table td {
+      text-align: left;
+      padding: 8px 10px;
+      border: 1px solid var(--border);
+    }
+
+    .routing-table th {
+      background: var(--teal-soft);
+      color: var(--navy);
+      font-weight: 700;
+    }
+
+    .commercial-bar {
+      background: #f8fbfc;
+      border: 1px solid #c6dfe0;
+      border-radius: 10px;
+      padding: 14px 16px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .commercial-bar h3 {
+      font-size: 0.92rem;
+      color: var(--navy);
+      margin-bottom: 3px;
+    }
+
+    .commercial-bar p {
+      font-size: 0.82rem;
+      color: var(--muted);
+      max-width: 540px;
+    }
+
+    .footer {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.78rem;
+      color: var(--muted);
+      padding-top: 10px;
+      border-top: 1px solid var(--border);
+    }
+
+    .footer a {
+      color: var(--teal);
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+        padding: 0;
+      }
+      .page {
+        box-shadow: none;
+        border: none;
+        padding: 12px 16px;
+        max-width: 100%;
+      }
+      .btn-print {
+        display: none;
+      }
+      .btn-demo {
+        background: var(--navy);
+        color: #ffffff;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+      .kpi.accent,
+      .routing-table th {
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+    }
+  </style>
+</head>
+<body>
+  <article class="page">
+    <header class="header">
+      <div>
+        <div class="eyebrow">Executive Operational Brief - Leeds</div>
+        <h1>Infinity Dental Clinic: Multi-Channel Patient Triage &amp; Coordinator Support</h1>
+        <div class="header-sub">
+          Prepared for Dr. Mohsin Patel (BDS MJDF RCS Eng) &amp; Team | 97 Armley Ridge Road, Leeds, LS12 3PE | Tel: 0113 263 3199 | WhatsApp: 07572 297968
+        </div>
+      </div>
+      <div class="header-actions">
+        <a class="btn-demo" href="./demo.html">Open Interactive Prototype</a>
+        <button class="btn-print" type="button" onclick="window.print()">Print 1-Page Brief</button>
+      </div>
+    </header>
+
+    <section class="kpi-row">
+      <div class="kpi accent">
+        <div class="kpi-label">Clinic Readiness Score</div>
+        <div class="kpi-val">94 / 100</div>
+        <div class="kpi-note">Strong multi-channel fit</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-label">Active Hiring Signal</div>
+        <div class="kpi-val">&pound;25k-&pound;35.6k/yr</div>
+        <div class="kpi-note">Front of House &amp; TCO roles</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-label">Est. Monthly Opportunity</div>
+        <div class="kpi-val">~&pound;5,900 / mo</div>
+        <div class="kpi-note">Approx. $7,500 USD eq.</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-label">Pilot Deployment</div>
+        <div class="kpi-val">14 Days</div>
+        <div class="kpi-note">Live alongside your team</div>
+      </div>
+    </section>
+
+    <section class="two-col">
+      <div class="section-box">
+        <h2>Observed Front-Desk Bottlenecks</h2>
+        <ul>
+          <li><strong>Multi-channel enquiry load:</strong> New patient enquiries arrive separately via phone (0113 263 3199), WhatsApp (07572 297968), email, and website forms, creating heavy manual triage work reflected in active Leeds Front of House and Treatment Coordinator hiring.</li>
+          <li><strong>Consultation-based pricing friction:</strong> Because Straumann implant, sedation, and restorative plans are tailored at consultation, reception teams field repetitive questions on fees, Denplan schemes, and flexible finance before booking.</li>
+          <li><strong>Out-of-hours drop-off:</strong> Anxious patients researching sedation or implants in the evening wait until clinic hours for reassurance and clinician matching.</li>
+        </ul>
+      </div>
+
+      <div class="section-box">
+        <h2>14-Day Implementation Scope</h2>
+        <ul>
+          <li><strong>Unified intake assistant:</strong> Captures website and WhatsApp enquiries 24/7 using warm, clinic-approved UK wording.</li>
+          <li><strong>Clinician-specific routing:</strong> Automatically matches each patient to Dr. Mohsin Patel, Dr. Hannah Wilson, or Dr. James David based on clinical need and anxiety cues.</li>
+          <li><strong>Treatment Coordinator Handover Card:</strong> Delivers a clean summary with clinical intent, sedation flags, Denplan/finance notes, and a ready-to-send callback opener.</li>
+          <li><strong>Live tracking:</strong> Measures reception hours saved and booked implant, sedation, and restorative consultations over 14 days.</li>
+        </ul>
+      </div>
+    </section>
+
+    <table class="routing-table">
+      <thead>
+        <tr>
+          <th>Clinician</th>
+          <th>Role</th>
+          <th>Automated Triage Routing Focus</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Dr. Mohsin Patel</strong></td>
+          <td>Founder, Implant &amp; Oral Surgeon (BDS MJDF RCS Eng)</td>
+          <td>Straumann dental implants, single/multiple tooth replacement, complex oral surgery</td>
+        </tr>
+        <tr>
+          <td><strong>Dr. Hannah Wilson</strong></td>
+          <td>Dentist, Implantologist &amp; Sedationist</td>
+          <td>Nervous or anxious patients, dental sedation consultations, sedation-supported implants</td>
+        </tr>
+        <tr>
+          <td><strong>Dr. James David</strong></td>
+          <td>Restorative Dentist</td>
+          <td>Worn or chipped teeth, restorative rehabilitation, cosmetic treatment plans</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <section class="commercial-bar">
+      <div>
+        <h3>Practical Next Step &amp; Commercial Outline</h3>
+        <p>
+          Try the live <a href="./demo.html" style="color: #0d7377; font-weight: 600;">Interactive Patient Triage Prototype</a> built with your Leeds clinicians and enquiry channels. A 14-day setup ($1,500 USD / ~&pound;1,180 one-off) and ongoing management ($2,500 USD / ~&pound;1,970 per month) is designed to pay for itself with a single recovered Straumann implant case while easing reception workload.
+        </p>
+      </div>
+      <a class="btn-demo" href="./demo.html">Launch Demo Prototype &rarr;</a>
+    </section>
+
+    <footer class="footer">
+      <span>Prepared by Himanshu | Infinity Dental Clinic, Leeds (infinitydentalclinic.co.uk)</span>
+      <span>Interactive Prototype: <a href="./demo.html">./demo.html</a></span>
+    </footer>
+  </article>
+</body>
+</html>

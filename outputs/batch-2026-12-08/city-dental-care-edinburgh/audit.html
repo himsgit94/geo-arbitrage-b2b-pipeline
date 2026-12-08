@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Executive Brief - City Dental Care, Edinburgh</title>
+  <style>
+    :root {
+      --navy: #0f2942;
+      --teal: #0d9488;
+      --teal-soft: #f0fdfa;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --bg: #f1f5f9;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      padding: 24px 16px;
+    }
+
+    .sheet {
+      max-width: 860px;
+      margin: 0 auto;
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 30px 34px;
+      box-shadow: 0 6px 24px rgba(15, 41, 66, 0.08);
+    }
+
+    .header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 14px;
+      padding-bottom: 16px;
+      border-bottom: 2px solid var(--navy);
+      margin-bottom: 18px;
+    }
+
+    .header h1 {
+      font-size: 1.45rem;
+      color: var(--navy);
+      letter-spacing: -0.01em;
+    }
+
+    .subtitle {
+      font-size: 0.86rem;
+      color: var(--muted);
+      margin-top: 3px;
+    }
+
+    .score-box {
+      background: var(--navy);
+      color: #ffffff;
+      padding: 10px 16px;
+      border-radius: 10px;
+      text-align: right;
+      min-width: 150px;
+    }
+
+    .score-box .kicker {
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #99f6e4;
+    }
+
+    .score-box .score {
+      font-size: 1.45rem;
+      font-weight: 700;
+      line-height: 1.2;
+    }
+
+    .cta-banner {
+      background: var(--teal-soft);
+      border: 1px solid #99f6e4;
+      border-radius: 10px;
+      padding: 13px 16px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+
+    .cta-banner p {
+      font-size: 0.88rem;
+      color: var(--navy);
+      max-width: 560px;
+    }
+
+    .btn-demo {
+      display: inline-block;
+      background: var(--teal);
+      color: #ffffff;
+      text-decoration: none;
+      padding: 9px 16px;
+      border-radius: 8px;
+      font-size: 0.86rem;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    .btn-demo:hover {
+      background: #0f766e;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+      margin-bottom: 18px;
+    }
+
+    @media (max-width: 700px) {
+      .grid-2 { grid-template-columns: 1fr; }
+      .sheet { padding: 20px; }
+    }
+
+    .section-box {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px 16px;
+    }
+
+    .section-box h2 {
+      font-size: 0.92rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--navy);
+      margin-bottom: 10px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 6px;
+    }
+
+    ul.clean-list {
+      margin-left: 16px;
+      font-size: 0.86rem;
+      color: var(--text);
+    }
+
+    ul.clean-list li {
+      margin-bottom: 6px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.84rem;
+    }
+
+    th, td {
+      text-align: left;
+      padding: 6px 8px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    th {
+      color: var(--muted);
+      font-weight: 600;
+      background: #f8fafc;
+    }
+
+    .metrics-row {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+
+    @media (max-width: 600px) {
+      .metrics-row { grid-template-columns: 1fr; }
+    }
+
+    .metric-pill {
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      padding: 11px 13px;
+    }
+
+    .metric-pill .m-label {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .metric-pill .m-val {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--navy);
+      margin-top: 2px;
+    }
+
+    .footer {
+      margin-top: 18px;
+      padding-top: 12px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+
+    .print-btn {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      color: var(--navy);
+      padding: 5px 11px;
+      border-radius: 6px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    @media print {
+      body { background: #ffffff; padding: 0; }
+      .sheet { border: none; box-shadow: none; padding: 0; max-width: 100%; }
+      .print-btn { display: none; }
+      .cta-banner { break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <article class="sheet">
+    <header class="header">
+      <div>
+        <h1>Executive Brief: City Dental Care, Edinburgh</h1>
+        <p class="subtitle">9 Earl Grey Street, Tollcross, Edinburgh, EH3 9BN | Tel: 0131 228 2442 | WhatsApp: 07352 038861 | info@citydentalcare.co.uk</p>
+        <p class="subtitle">Team: 7 GDC-registered dentists (including Dr. Amir Hussein Shahrbabaki) + 2 dental therapists | Hours: Mon-Thu 08:30-20:00, Fri 08:30-17:00, Closed Sat &amp; Sun</p>
+      </div>
+      <div class="score-box">
+        <div class="kicker">Practice Fit Score</div>
+        <div class="score">90 / 100</div>
+      </div>
+    </header>
+
+    <div class="cta-banner">
+      <p><strong>Interactive Prototype Ready:</strong> Test how City Dental Care's published fees, 0% finance (£250-£5,000), and Monday 08:30 Reception Summary work on weekend WhatsApp and web enquiries.</p>
+      <a class="btn-demo" href="./demo.html">Open Interactive Demo</a>
+    </div>
+
+    <section class="metrics-row">
+      <div class="metric-pill">
+        <div class="m-label">Weekend Unanswered Window</div>
+        <div class="m-val">63.5 Hours / Week</div>
+      </div>
+      <div class="metric-pill">
+        <div class="m-label">Est. Monthly Missed Opportunity</div>
+        <div class="m-val">$6,200 (~£4,900)</div>
+      </div>
+      <div class="metric-pill">
+        <div class="m-label">14-Day Rollout Investment</div>
+        <div class="m-val">$1,500 Setup | $2,000/mo</div>
+      </div>
+    </section>
+
+    <section class="grid-2">
+      <div class="section-box">
+        <h2>Key Findings &amp; Bottlenecks</h2>
+        <ul class="clean-list">
+          <li><strong>Strong existing funnel:</strong> Transparent fee guide, free cosmetic consultations (deposit credited/refunded), 0% finance (£250-£5,000), late Mon-Thu hours until 20:00, and a dedicated WhatsApp estimate line (07352 038861).</li>
+          <li><strong>Weekend conversion gap:</strong> Closing Friday 17:00 to Monday 08:30 leaves Saturday and Sunday Invisalign, veneer, and implant messages waiting over 60 hours for a first reply.</li>
+          <li><strong>Monday 08:30 reception rush:</strong> Front-desk staff face mixed urgent toothache calls, £85 new patient exams, £110 GBT hygiene bookings, and cosmetic enquiries without pre-sorted notes for the 7-dentist team.</li>
+        </ul>
+      </div>
+
+      <div class="section-box">
+        <h2>Verified Published Fee Snapshot</h2>
+        <table>
+          <thead>
+            <tr><th>Treatment / Offer</th><th>Published Fee</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Invisalign Lite (1 arch) / Full (both)</td><td>£1,900 - £3,499</td></tr>
+            <tr><td>Single Dental Implant (incl. crown)</td><td>From £1,450</td></tr>
+            <tr><td>Porcelain Veneers</td><td>From £650 / tooth</td></tr>
+            <tr><td>New Patient Exam (incl. X-rays)</td><td>£85</td></tr>
+            <tr><td>GBT Hygiene / Practice Plan</td><td>£110 / from £19.50/mo</td></tr>
+            <tr><td>Cosmetic Consults &amp; 0% Finance</td><td>Free* | £250-£5,000</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="grid-2" style="margin-bottom:0;">
+      <div class="section-box">
+        <h2>14-Day Pilot Scope</h2>
+        <ul class="clean-list">
+          <li>Load City Dental Care's exact published fee guide, refundable deposit terms, and 0% finance rules (£250-£5,000).</li>
+          <li>Launch 24/7 weekend and after-hours response across web and WhatsApp (Fri 17:00 - Mon 08:30).</li>
+          <li>Separate urgent Monday slots, £85 new patient exams, £110 GBT hygiene, and cosmetic/implant consultations.</li>
+          <li>Deliver an automated Monday 08:00 Reception Summary highlighting Mon-Thu evening (up to 20:00) requests for the 7-dentist team.</li>
+        </ul>
+      </div>
+
+      <div class="section-box">
+        <h2>Fit Score Breakdown (90 / 100)</h2>
+        <table>
+          <thead>
+            <tr><th>Dimension</th><th>Score</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Location &amp; Treatment Mix Fit (Edinburgh)</td><td>27 / 30</td></tr>
+            <tr><td>Weekend &amp; Intake Automation Gap</td><td>27 / 30</td></tr>
+            <tr><td>Direct Reachability (Email, Phone, WhatsApp)</td><td>18 / 20</td></tr>
+            <tr><td>Interactive Prototype Clarity &amp; Value</td><td>18 / 20</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <span>Prepared for City Dental Care, Edinburgh by Himanshu. *Free initial consultations for Invisalign, veneers, composite bonding, and whitening (deposit credited/refunded).</span>
+      <button class="print-btn" type="button" onclick="window.print()">Print 1-Page Brief</button>
+    </footer>
+  </article>
+</body>
+</html>

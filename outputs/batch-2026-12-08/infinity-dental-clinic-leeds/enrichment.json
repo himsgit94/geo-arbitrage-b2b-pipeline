@@ -1,0 +1,70 @@
+{
+  "slug": "infinity-dental-clinic-leeds",
+  "company_name": "Infinity Dental Clinic",
+  "street_address": "97 Armley Ridge Road, Leeds, LS12 3PE",
+  "phone": "0113 263 3199",
+  "email": "info@infinitydentalclinic.co.uk",
+  "opening_hours": "Standard UK weekday private clinic hours; out-of-hours phone, email, and WhatsApp enquiries queue for manual reception and Treatment Coordinator follow-up on the next working day.",
+  "coverage_gap_summary": "New patient enquiries for Straumann dental implants, oral surgery, sedation, and restorative care arrive across four separate channels (phone 0113 263 3199, WhatsApp 07572 297968, email, and website forms). Because fees are consultation-based and paired with Denplan or flexible finance discussions, front-of-house staff face heavy manual back-and-forth before matching each patient to Dr. Mohsin Patel, Dr. Hannah Wilson, or Dr. James David.",
+  "team_roster": [
+    {
+      "name": "Dr. Mohsin Patel",
+      "role": "Founder, Implant Surgeon and Oral Surgeon (BDS MJDF RCS Eng)",
+      "specialty": "Leading UK Straumann Dental Implants provider and complex oral surgery"
+    },
+    {
+      "name": "Dr. Hannah Wilson",
+      "role": "Dentist, Implantologist and Sedationist",
+      "specialty": "Dental implants and dental sedation for anxious or nervous patients"
+    },
+    {
+      "name": "Dr. James David",
+      "role": "Restorative Dentist",
+      "specialty": "Restorative and cosmetic dentistry"
+    }
+  ],
+  "signature_tech_and_differentiators": [
+    "Straumann Dental Implants (leading UK provider)",
+    "Oral Surgery",
+    "Dental Sedation for nervous patients",
+    "Restorative and Cosmetic Dentistry",
+    "Denplan membership schemes",
+    "Flexible patient finance options",
+    "Dedicated patient WhatsApp enquiry line (07572 297968)"
+  ],
+  "published_fees_or_pricing": [
+    "Consultation-based pricing tailored to each clinical assessment",
+    "Denplan dental payment schemes",
+    "Flexible patient finance plans"
+  ],
+  "intake_channels": [
+    "Phone: 0113 263 3199",
+    "WhatsApp: 07572 297968",
+    "Email: info@infinitydentalclinic.co.uk",
+    "Website enquiry form: https://infinitydentalclinic.co.uk"
+  ],
+  "existing_chat_or_booking_widgets": [
+    "WhatsApp enquiry line (manual handling)",
+    "Standard website enquiry form",
+    "No automated clinician-routing triage widget detected"
+  ],
+  "has_modern_ai_widget": false,
+  "buying_intent_signals": [
+    {
+      "signal_type": "hiring_front_desk",
+      "evidence": "Actively hiring Front of House / Receptionist and Treatment Coordinator / New Patient Conversion Specialist roles in Leeds (£25,000-£35,600/yr on Indeed) requiring multi-channel phone, email, and WhatsApp handling."
+    },
+    {
+      "signal_type": "website_friction",
+      "evidence": "Consultation-based pricing means every new implant or sedation enquiry must go through manual phone, email, or WhatsApp back-and-forth before reaching the right clinician."
+    }
+  ],
+  "decision_maker_contact": {
+    "name": "Dr. Mohsin Patel",
+    "role": "Founder (BDS MJDF RCS Eng)",
+    "linkedin_url": null,
+    "direct_email": "info@infinitydentalclinic.co.uk"
+  },
+  "recommended_offer_angle": "ai_intake_concierge",
+  "hyper_personalization_hook": "Infinity Dental Clinic is actively recruiting Front of House and Treatment Coordinator roles in Leeds (£25,000-£35,600/yr) to manage phone, email, and WhatsApp enquiries for consultation-based Straumann implants, sedation, and restorative cases across Dr. Mohsin Patel, Dr. Hannah Wilson, and Dr. James David."
+}

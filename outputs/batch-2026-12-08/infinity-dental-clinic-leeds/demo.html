@@ -1,0 +1,1174 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Infinity Dental Clinic Leeds - Patient Triage & Treatment Coordinator Prototype</title>
+  <style>
+    :root {
+      --navy: #0f2438;
+      --navy-soft: #1a3752;
+      --teal: #0d7377;
+      --teal-dark: #09575a;
+      --teal-light: #e7f4f4;
+      --bg: #f5f7f9;
+      --card: #ffffff;
+      --text: #1c2b36;
+      --muted: #5a6d7c;
+      --border: #dce4ea;
+      --amber-bg: #fff8e6;
+      --amber-text: #8a5a00;
+      --green-bg: #e8f6ef;
+      --green-text: #14633e;
+      --blue-bg: #eaf1fb;
+      --blue-text: #1b4d89;
+      --shadow: 0 8px 28px rgba(15, 36, 56, 0.07);
+      --radius: 14px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Top Clinic Header */
+    .topbar {
+      background: var(--navy);
+      color: #ffffff;
+      padding: 18px 20px;
+      border-bottom: 3px solid var(--teal);
+    }
+
+    .topbar-inner {
+      max-width: 1140px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .brand {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+
+    .brand-title {
+      font-size: 1.25rem;
+      font-weight: 700;
+      letter-spacing: 0.2px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .brand-pill {
+      font-size: 0.72rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      background: rgba(13, 115, 119, 0.35);
+      border: 1px solid rgba(132, 220, 224, 0.4);
+      color: #c5f2f4;
+      padding: 3px 9px;
+      border-radius: 999px;
+    }
+
+    .brand-sub {
+      font-size: 0.86rem;
+      color: #b9cad8;
+    }
+
+    .topbar-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .channel-chip {
+      font-size: 0.8rem;
+      background: rgba(255, 255, 255, 0.09);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      color: #e4eef5;
+      padding: 6px 11px;
+      border-radius: 8px;
+    }
+
+    .brief-link {
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: #ffffff;
+      background: var(--teal);
+      text-decoration: none;
+      padding: 8px 14px;
+      border-radius: 8px;
+      transition: background 0.15s ease;
+    }
+
+    .brief-link:hover {
+      background: var(--teal-dark);
+    }
+
+    /* Main Container */
+    .container {
+      max-width: 1140px;
+      margin: 26px auto 48px;
+      padding: 0 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 28px;
+    }
+
+    .intro-banner {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px 24px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .intro-banner h1 {
+      font-size: 1.35rem;
+      color: var(--navy);
+      margin-bottom: 5px;
+    }
+
+    .intro-banner p {
+      font-size: 0.94rem;
+      color: var(--muted);
+      max-width: 720px;
+    }
+
+    .roster-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .roster-pill {
+      font-size: 0.8rem;
+      background: var(--teal-light);
+      color: var(--teal-dark);
+      padding: 6px 11px;
+      border-radius: 999px;
+      font-weight: 600;
+    }
+
+    /* Section Grid */
+    .workspace-grid {
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 22px;
+      align-items: start;
+    }
+
+    @media (max-width: 880px) {
+      .workspace-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .panel {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px 24px;
+      box-shadow: var(--shadow);
+    }
+
+    .panel-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 16px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .panel-header h2 {
+      font-size: 1.1rem;
+      color: var(--navy);
+    }
+
+    .step-tag {
+      font-size: 0.74rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      color: var(--teal);
+      background: var(--teal-light);
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+
+    /* Channel Selector */
+    .field-label {
+      display: block;
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--navy);
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+      margin-bottom: 8px;
+    }
+
+    .channel-tabs {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      margin-bottom: 18px;
+    }
+
+    @media (max-width: 520px) {
+      .channel-tabs {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .channel-btn {
+      border: 1px solid var(--border);
+      background: #f9fbfc;
+      color: var(--text);
+      border-radius: 10px;
+      padding: 10px 10px;
+      font-size: 0.84rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+      text-align: center;
+    }
+
+    .channel-btn span {
+      display: block;
+      font-size: 0.73rem;
+      font-weight: 400;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+
+    .channel-btn.active {
+      border-color: var(--teal);
+      background: var(--teal-light);
+      color: var(--teal-dark);
+    }
+
+    /* Scenarios */
+    .scenario-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+
+    .scenario-btn {
+      text-align: left;
+      border: 1px solid var(--border);
+      background: #ffffff;
+      border-radius: 10px;
+      padding: 12px 14px;
+      cursor: pointer;
+      transition: border-color 0.15s ease, background 0.15s ease, transform 0.1s ease;
+    }
+
+    .scenario-btn:hover {
+      border-color: var(--teal);
+      background: #f8fcfc;
+    }
+
+    .scenario-btn.selected {
+      border-color: var(--teal);
+      background: var(--teal-light);
+      box-shadow: 0 0 0 2px rgba(13, 115, 119, 0.12);
+    }
+
+    .scenario-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 4px;
+    }
+
+    .scenario-title {
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: var(--navy);
+    }
+
+    .scenario-route {
+      font-size: 0.74rem;
+      font-weight: 600;
+      color: var(--teal-dark);
+      background: #ffffff;
+      border: 1px solid #c5e3e4;
+      padding: 2px 8px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .scenario-preview {
+      font-size: 0.83rem;
+      color: var(--muted);
+    }
+
+    /* Free Text Form */
+    .custom-input-wrap {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    textarea {
+      width: 100%;
+      min-height: 92px;
+      border: 1px solid #c7d4de;
+      border-radius: 10px;
+      padding: 12px 14px;
+      font-family: inherit;
+      font-size: 0.92rem;
+      color: var(--text);
+      resize: vertical;
+      background: #fcfdfe;
+    }
+
+    textarea:focus {
+      outline: none;
+      border-color: var(--teal);
+      box-shadow: 0 0 0 3px rgba(13, 115, 119, 0.14);
+    }
+
+    .primary-btn {
+      background: var(--navy);
+      color: #ffffff;
+      border: none;
+      border-radius: 10px;
+      padding: 12px 18px;
+      font-size: 0.92rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.15s ease;
+    }
+
+    .primary-btn:hover {
+      background: var(--navy-soft);
+    }
+
+    /* Handover Card */
+    .handover-card {
+      border: 1px solid #cde2e3;
+      background: #fbfefe;
+      border-radius: 12px;
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .clinician-box {
+      background: var(--navy);
+      color: #ffffff;
+      border-radius: 10px;
+      padding: 14px 16px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .clinician-label {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      color: #9ec8cc;
+      font-weight: 600;
+    }
+
+    .clinician-name {
+      font-size: 1.12rem;
+      font-weight: 700;
+      margin-top: 2px;
+    }
+
+    .clinician-role {
+      font-size: 0.82rem;
+      color: #cddbe6;
+    }
+
+    .status-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .badge {
+      font-size: 0.76rem;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+
+    .badge-teal {
+      background: var(--teal-light);
+      color: var(--teal-dark);
+    }
+
+    .badge-amber {
+      background: var(--amber-bg);
+      color: var(--amber-text);
+    }
+
+    .badge-green {
+      background: var(--green-bg);
+      color: var(--green-text);
+    }
+
+    .badge-blue {
+      background: var(--blue-bg);
+      color: var(--blue-text);
+    }
+
+    .detail-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    @media (max-width: 520px) {
+      .detail-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .detail-item {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      padding: 10px 12px;
+    }
+
+    .detail-item strong {
+      display: block;
+      font-size: 0.74rem;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+      color: var(--muted);
+      margin-bottom: 3px;
+    }
+
+    .detail-item span {
+      font-size: 0.88rem;
+      color: var(--text);
+      font-weight: 500;
+    }
+
+    .reply-box {
+      background: #ffffff;
+      border: 1px dashed #9fc8ca;
+      border-radius: 10px;
+      padding: 12px 14px;
+    }
+
+    .reply-box-title {
+      font-size: 0.76rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+      color: var(--teal-dark);
+      margin-bottom: 6px;
+    }
+
+    .reply-box p {
+      font-size: 0.87rem;
+      color: var(--text);
+    }
+
+    .card-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .copy-btn {
+      background: var(--teal);
+      color: #ffffff;
+      border: none;
+      border-radius: 8px;
+      padding: 9px 14px;
+      font-size: 0.84rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.15s ease;
+    }
+
+    .copy-btn:hover {
+      background: var(--teal-dark);
+    }
+
+    .copy-note {
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+
+    /* Calculator Section */
+    .calc-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+      align-items: start;
+    }
+
+    @media (max-width: 860px) {
+      .calc-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .slider-group {
+      margin-bottom: 18px;
+    }
+
+    .slider-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 10px;
+      margin-bottom: 6px;
+    }
+
+    .slider-head label {
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--navy);
+    }
+
+    .slider-val {
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: var(--teal-dark);
+      white-space: nowrap;
+    }
+
+    input[type="range"] {
+      width: 100%;
+      accent-color: var(--teal);
+      cursor: pointer;
+    }
+
+    .slider-hint {
+      font-size: 0.77rem;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+
+    .results-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    @media (max-width: 520px) {
+      .results-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .metric-card {
+      background: #f8fbfc;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 15px 16px;
+    }
+
+    .metric-card.highlight {
+      background: var(--navy);
+      color: #ffffff;
+      border-color: var(--navy);
+    }
+
+    .metric-label {
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+      color: var(--muted);
+      font-weight: 600;
+      margin-bottom: 5px;
+    }
+
+    .metric-card.highlight .metric-label {
+      color: #a9ccd1;
+    }
+
+    .metric-num {
+      font-size: 1.55rem;
+      font-weight: 700;
+      color: var(--navy);
+      line-height: 1.2;
+    }
+
+    .metric-card.highlight .metric-num {
+      color: #ffffff;
+    }
+
+    .metric-sub {
+      font-size: 0.78rem;
+      color: var(--muted);
+      margin-top: 4px;
+    }
+
+    .metric-card.highlight .metric-sub {
+      color: #cad9e4;
+    }
+
+    .relief-box {
+      background: var(--teal-light);
+      border: 1px solid #c0dfe0;
+      border-radius: 12px;
+      padding: 14px 16px;
+      font-size: 0.87rem;
+      color: var(--navy);
+    }
+
+    .bar-track {
+      height: 10px;
+      background: #d2e7e8;
+      border-radius: 999px;
+      overflow: hidden;
+      margin: 10px 0 6px;
+    }
+
+    .bar-fill {
+      height: 100%;
+      background: var(--teal);
+      border-radius: 999px;
+      transition: width 0.25s ease;
+    }
+
+    .footer {
+      text-align: center;
+      font-size: 0.82rem;
+      color: var(--muted);
+      padding-top: 8px;
+    }
+
+    .footer a {
+      color: var(--teal-dark);
+      font-weight: 600;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <div class="brand-title">
+          Infinity Dental Clinic
+          <span class="brand-pill">Leeds Prototype</span>
+        </div>
+        <div class="brand-sub">97 Armley Ridge Road, Leeds, LS12 3PE | Straumann Implants, Sedation &amp; Restorative Care</div>
+      </div>
+      <div class="topbar-actions">
+        <span class="channel-chip">Phone: 0113 263 3199</span>
+        <span class="channel-chip">WhatsApp: 07572 297968</span>
+        <a class="brief-link" href="./audit.html">View 1-Page Executive Brief</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="intro-banner">
+      <div>
+        <h1>Patient Triage &amp; Treatment Coordinator Assistant</h1>
+        <p>
+          Designed to unify incoming phone, WhatsApp, and website enquiries for Infinity Dental Clinic, reduce repetitive reception back-and-forth around consultation-based pricing, and hand each patient to the right clinician with a ready-to-call summary.
+        </p>
+      </div>
+      <div class="roster-pills">
+        <span class="roster-pill">Dr. Mohsin Patel - Implants &amp; Oral Surgery</span>
+        <span class="roster-pill">Dr. Hannah Wilson - Implants &amp; Sedation</span>
+        <span class="roster-pill">Dr. James David - Restorative Dentistry</span>
+      </div>
+    </section>
+
+    <section class="workspace-grid">
+      <!-- Left: Triage Simulator -->
+      <div class="panel">
+        <div class="panel-header">
+          <h2>1. Incoming Patient Enquiry</h2>
+          <span class="step-tag">Unified Intake</span>
+        </div>
+
+        <span class="field-label">Select Enquiry Channel</span>
+        <div class="channel-tabs" id="channelTabs">
+          <button type="button" class="channel-btn active" data-channel="WhatsApp (07572 297968)">
+            WhatsApp
+            <span>07572 297968</span>
+          </button>
+          <button type="button" class="channel-btn" data-channel="Website Enquiry Form">
+            Website Form
+            <span>infinitydentalclinic.co.uk</span>
+          </button>
+          <button type="button" class="channel-btn" data-channel="Phone Callback (0113 263 3199)">
+            Phone / Voicemail
+            <span>0113 263 3199</span>
+          </button>
+        </div>
+
+        <span class="field-label">Try a Typical Leeds Patient Scenario</span>
+        <div class="scenario-list" id="scenarioList">
+          <button type="button" class="scenario-btn selected" data-scenario="implant">
+            <div class="scenario-top">
+              <span class="scenario-title">Missing Molar - Straumann Implant Consultation</span>
+              <span class="scenario-route">Dr. Mohsin Patel</span>
+            </div>
+            <div class="scenario-preview">
+              "Hi, I lost a back molar last year and read that you offer Straumann dental implants. Could I ask roughly how consultations work and whether monthly finance is available?"
+            </div>
+          </button>
+
+          <button type="button" class="scenario-btn" data-scenario="sedation">
+            <div class="scenario-top">
+              <span class="scenario-title">Nervous Patient - Implants with Dental Sedation</span>
+              <span class="scenario-route">Dr. Hannah Wilson</span>
+            </div>
+            <div class="scenario-preview">
+              "Hello, I have avoided the dentist for years due to severe anxiety, and I now need two failing teeth replaced. Do you offer sedation for implant consultations and treatment?"
+            </div>
+          </button>
+
+          <button type="button" class="scenario-btn" data-scenario="restorative">
+            <div class="scenario-top">
+              <span class="scenario-title">Worn Front Teeth - Restorative &amp; Denplan Query</span>
+              <span class="scenario-route">Dr. James David</span>
+            </div>
+            <div class="scenario-preview">
+              "Hi team, two of my upper front teeth are chipped and worn down. I am looking for natural restorative options and would like to know if Denplan or staged payments apply."
+            </div>
+          </button>
+        </div>
+
+        <div class="custom-input-wrap">
+          <label class="field-label" for="customMessage">Or Type Any Patient Enquiry</label>
+          <textarea id="customMessage" placeholder="Example: Hi, I am terrified of extractions and wondered if I can have sedation for oral surgery or a dental implant in Leeds, and spread the cost?"></textarea>
+          <button type="button" class="primary-btn" id="runTriageBtn">Triage &amp; Update Coordinator Handover Card</button>
+        </div>
+      </div>
+
+      <!-- Right: Live Treatment Coordinator Handover Card -->
+      <div class="panel">
+        <div class="panel-header">
+          <h2>2. Treatment Coordinator Handover Card</h2>
+          <span class="step-tag">Ready for Reception / TCO</span>
+        </div>
+
+        <div class="handover-card" id="handoverCard">
+          <div class="clinician-box">
+            <div>
+              <div class="clinician-label">Recommended Clinician Match</div>
+              <div class="clinician-name" id="outClinician">Dr. Mohsin Patel</div>
+              <div class="clinician-role" id="outClinicianRole">BDS MJDF RCS Eng - Founder, Straumann Implants &amp; Oral Surgery</div>
+            </div>
+            <span class="badge badge-teal" id="outChannel">WhatsApp (07572 297968)</span>
+          </div>
+
+          <div class="status-badges" id="outBadges">
+            <span class="badge badge-green">Priority: New Implant Case</span>
+            <span class="badge badge-blue">Finance Interest Detected</span>
+            <span class="badge badge-teal">Consultation-Based Pricing</span>
+          </div>
+
+          <div class="detail-grid">
+            <div class="detail-item">
+              <strong>Primary Clinical Need</strong>
+              <span id="outNeed">Single-tooth Straumann dental implant assessment (missing posterior molar)</span>
+            </div>
+            <div class="detail-item">
+              <strong>Patient Tone &amp; Care Notes</strong>
+              <span id="outTone">Information-seeking; wants clarity on consultation pathway and monthly finance</span>
+            </div>
+            <div class="detail-item">
+              <strong>Payment / Scheme Fit</strong>
+              <span id="outFinance">Flexible patient finance options to be introduced during TCO call</span>
+            </div>
+            <div class="detail-item">
+              <strong>Recommended Next Step</strong>
+              <span id="outNextStep">Offer 30-min implant consultation slot with Dr. Mohsin Patel + pre-visit overview</span>
+            </div>
+          </div>
+
+          <div class="reply-box">
+            <div class="reply-box-title">Suggested Reception / WhatsApp Opener</div>
+            <p id="outReply">
+              "Hello! Thank you for messaging Infinity Dental Clinic in Leeds. Dr. Mohsin Patel leads our Straumann dental implant consultations and we also offer flexible monthly finance options after your clinical assessment. Would mornings or late afternoons work best for a quick call from our Treatment Coordinator to arrange your visit?"
+            </p>
+          </div>
+
+          <div class="card-actions">
+            <button type="button" class="copy-btn" id="copyBtn">Copy Handover Summary</button>
+            <span class="copy-note" id="copyStatus">Ready to paste into clinic notes or WhatsApp</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Calculator Section -->
+    <section class="panel">
+      <div class="panel-header">
+        <h2>3. Reception Time Saved &amp; Implant Recovery Calculator</h2>
+        <span class="step-tag">Leeds Clinic Model</span>
+      </div>
+
+      <div class="calc-grid">
+        <div>
+          <div class="slider-group">
+            <div class="slider-head">
+              <label for="slEnquiries">Weekly multi-channel enquiries (Phone, WhatsApp, Web)</label>
+              <span class="slider-val" id="valEnquiries">45 / week</span>
+            </div>
+            <input type="range" id="slEnquiries" min="15" max="120" step="5" value="45">
+            <div class="slider-hint">Combined new implant, sedation, restorative, and general enquiries across all channels.</div>
+          </div>
+
+          <div class="slider-group">
+            <div class="slider-head">
+              <label for="slMinutes">Manual back-and-forth saved per enquiry</label>
+              <span class="slider-val" id="valMinutes">12 mins</span>
+            </div>
+            <input type="range" id="slMinutes" min="5" max="25" step="1" value="12">
+            <div class="slider-hint">Time currently spent clarifying consultation-based fees, finance, sedation suitability, and clinician fit.</div>
+          </div>
+
+          <div class="slider-group">
+            <div class="slider-head">
+              <label for="slCases">Additional implant or restorative cases booked / month</label>
+              <span class="slider-val" id="valCases">2 cases</span>
+            </div>
+            <input type="range" id="slCases" min="1" max="8" step="1" value="2">
+            <div class="slider-hint">Conservative estimate from faster evening/weekend triage and structured TCO follow-up.</div>
+          </div>
+
+          <div class="slider-group" style="margin-bottom: 0;">
+            <div class="slider-head">
+              <label for="slCaseValue">Average implant / restorative case value</label>
+              <span class="slider-val" id="valCaseValue">&pound;2,950</span>
+            </div>
+            <input type="range" id="slCaseValue" min="1800" max="6000" step="50" value="2950">
+            <div class="slider-hint">Typical UK private Straumann implant or multi-tooth restorative treatment plan.</div>
+          </div>
+        </div>
+
+        <div>
+          <div class="results-grid">
+            <div class="metric-card">
+              <div class="metric-label">Reception &amp; TCO Time Saved</div>
+              <div class="metric-num" id="resHours">39 hrs/mo</div>
+              <div class="metric-sub" id="resFte">Approx. 24% of a full-time coordinator role</div>
+            </div>
+
+            <div class="metric-card">
+              <div class="metric-label">Recovered Case Value / Month</div>
+              <div class="metric-num" id="resMonthly">&pound;5,900</div>
+              <div class="metric-sub">From enquiries that previously cooled off</div>
+            </div>
+
+            <div class="metric-card highlight">
+              <div class="metric-label">Annualised Case Recovery</div>
+              <div class="metric-num" id="resAnnual">&pound;70,800</div>
+              <div class="metric-sub">Before counting referrals or Denplan retention</div>
+            </div>
+
+            <div class="metric-card">
+              <div class="metric-label">Equivalent Admin Capacity Relief</div>
+              <div class="metric-num" id="resSalaryRelief">&pound;7,200/yr</div>
+              <div class="metric-sub">Benchmarked against &pound;25k-&pound;35.6k/yr Leeds TCO hire</div>
+            </div>
+          </div>
+
+          <div class="relief-box">
+            <strong>Coordinator Workload Relief Benchmark (&pound;25,000 - &pound;35,600/yr Leeds Hiring Range)</strong>
+            <div class="bar-track">
+              <div class="bar-fill" id="reliefBar" style="width: 24%;"></div>
+            </div>
+            <div id="reliefCaption">
+              Freeing <strong>39 hours per month</strong> lets your Front of House and Treatment Coordinator focus on warm patient conversations rather than repetitive intake admin.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      Prepared specifically for Dr. Mohsin Patel &amp; the Infinity Dental Clinic team (Leeds) by Himanshu.
+      <a href="./audit.html">Read the 1-page Executive Brief</a>
+    </footer>
+  </main>
+
+  <script>
+    const SCENARIOS = {
+      implant: {
+        message: "Hi, I lost a back molar last year and read that you offer Straumann dental implants. Could I ask roughly how consultations work and whether monthly finance is available?",
+        clinician: "Dr. Mohsin Patel",
+        role: "BDS MJDF RCS Eng - Founder, Straumann Implants & Oral Surgery",
+        badges: [
+          { text: "Priority: Straumann Implant", cls: "badge-green" },
+          { text: "Finance Interest Detected", cls: "badge-blue" },
+          { text: "Consultation-Based Pricing", cls: "badge-teal" }
+        ],
+        need: "Single-tooth Straumann dental implant assessment (missing posterior molar)",
+        tone: "Information-seeking; wants clarity on consultation steps and monthly payment options",
+        finance: "Flexible patient finance options to be shared during Treatment Coordinator call",
+        nextStep: "Offer implant consultation slot with Dr. Mohsin Patel and send pre-visit overview",
+        reply: "Hello! Thank you for messaging Infinity Dental Clinic in Leeds. Dr. Mohsin Patel leads our Straumann dental implant consultations, and we offer flexible monthly finance plans once your clinical assessment is complete. Would mornings or afternoons suit you best for a quick call with our Treatment Coordinator?"
+      },
+      sedation: {
+        message: "Hello, I have avoided the dentist for years due to severe anxiety, and I now need two failing teeth replaced. Do you offer sedation for implant consultations and treatment?",
+        clinician: "Dr. Hannah Wilson",
+        role: "Dentist, Implantologist & Sedationist",
+        badges: [
+          { text: "Flag: Dental Anxiety / Sedation", cls: "badge-amber" },
+          { text: "Multi-Tooth Implant Case", cls: "badge-green" },
+          { text: "Gentle Callback Tone", cls: "badge-teal" }
+        ],
+        need: "Replacement of two failing teeth with dental sedation support",
+        tone: "Anxious patient returning after years away; prioritise reassurance and unhurried pacing",
+        finance: "Discuss consultation fee clearly and outline flexible finance options gently if asked",
+        nextStep: "Schedule calm introductory chat + sedation-friendly assessment with Dr. Hannah Wilson",
+        reply: "Hello, thank you for reaching out - we completely understand how daunting visiting the dentist can feel. Dr. Hannah Wilson is our dedicated implantologist and sedationist here in Leeds, and your first visit is simply a relaxed chat with no pressure. Would you prefer a gentle phone call or to keep messaging on WhatsApp for now?"
+      },
+      restorative: {
+        message: "Hi team, two of my upper front teeth are chipped and worn down. I am looking for natural restorative options and would like to know if Denplan or staged payments apply.",
+        clinician: "Dr. James David",
+        role: "Restorative Dentist",
+        badges: [
+          { text: "Restorative / Aesthetic", cls: "badge-blue" },
+          { text: "Denplan / Staged Payment Query", cls: "badge-teal" },
+          { text: "Consultation-Based Pricing", cls: "badge-green" }
+        ],
+        need: "Restorative assessment for chipped and worn upper anterior teeth",
+        tone: "Proactive cosmetic/restorative patient seeking natural finish and clear payment structure",
+        finance: "Explain Denplan membership eligibility alongside flexible finance options",
+        nextStep: "Book restorative consultation with Dr. James David and confirm preferred clinic days",
+        reply: "Hello! Thank you for getting in touch with Infinity Dental Clinic. Dr. James David specialises in natural restorative dentistry and can walk through the best options for chipped or worn front teeth at a consultation. We also have Denplan schemes and flexible finance available. When would be a good time for our team to arrange your appointment?"
+      }
+    };
+
+    let activeChannel = "WhatsApp (07572 297968)";
+
+    const channelTabs = document.getElementById("channelTabs");
+    const scenarioList = document.getElementById("scenarioList");
+    const customMessage = document.getElementById("customMessage");
+    const runTriageBtn = document.getElementById("runTriageBtn");
+    const copyBtn = document.getElementById("copyBtn");
+    const copyStatus = document.getElementById("copyStatus");
+
+    function renderHandover(data) {
+      document.getElementById("outClinician").textContent = data.clinician;
+      document.getElementById("outClinicianRole").textContent = data.role;
+      document.getElementById("outChannel").textContent = activeChannel;
+      document.getElementById("outNeed").textContent = data.need;
+      document.getElementById("outTone").textContent = data.tone;
+      document.getElementById("outFinance").textContent = data.finance;
+      document.getElementById("outNextStep").textContent = data.nextStep;
+      document.getElementById("outReply").textContent = '"' + data.reply + '"';
+
+      const badgesEl = document.getElementById("outBadges");
+      badgesEl.innerHTML = "";
+      data.badges.forEach(function (b) {
+        const span = document.createElement("span");
+        span.className = "badge " + b.cls;
+        span.textContent = b.text;
+        badgesEl.appendChild(span);
+      });
+      copyStatus.textContent = "Ready to paste into clinic notes or WhatsApp";
+    }
+
+    function analyseFreeText(text) {
+      const lower = text.toLowerCase();
+      const hasSedation = /sedat|nervous|anxious|anxiety|scared|terrified|phobia|fear|asleep|sleep/.test(lower);
+      const hasImplantOrSurgery = /implant|straumann|oral surgery|wisdom|extract|missing tooth|missing teeth|molar|denture|all-on|bone graft|bridge/.test(lower);
+      const hasRestorative = /restor|crown|veneer|chip|worn|broken|cosmetic|whiten|composite|bonding|filling|smile/.test(lower);
+      const hasFinance = /finance|monthly|spread|payment|cost|price|fee|denplan|budget|pay/.test(lower);
+
+      if (hasSedation) {
+        return {
+          clinician: "Dr. Hannah Wilson",
+          role: "Dentist, Implantologist & Sedationist",
+          badges: [
+            { text: "Flag: Dental Anxiety / Sedation", cls: "badge-amber" },
+            { text: hasImplantOrSurgery ? "Implant / Surgical Need" : "Gentle Care Pathway", cls: "badge-green" },
+            { text: hasFinance ? "Finance / Fee Question" : "Consultation-Based Pricing", cls: "badge-blue" }
+          ],
+          need: hasImplantOrSurgery
+            ? "Implant or surgical assessment with dental sedation support"
+            : "Sedation-supported dental consultation for a nervous patient",
+          tone: "Anxiety cues detected; use calm, reassuring language and offer text/WhatsApp preference",
+          finance: hasFinance
+            ? "Patient asked about cost/payments; share transparent consultation info and flexible finance options"
+            : "Introduce consultation pathway first; mention Denplan and flexible finance if helpful",
+          nextStep: "Arrange unhurried Treatment Coordinator intro and book sedation-friendly consultation with Dr. Hannah Wilson",
+          reply: "Hello, thank you for messaging Infinity Dental Clinic in Leeds. We look after many nervous patients here, and Dr. Hannah Wilson is our dedicated sedationist and implantologist. Your first visit is simply a calm conversation with no pressure. Would you prefer to chat by WhatsApp or arrange a gentle callback?"
+        };
+      }
+
+      if (hasImplantOrSurgery || !hasRestorative) {
+        return {
+          clinician: "Dr. Mohsin Patel",
+          role: "BDS MJDF RCS Eng - Founder, Straumann Implants & Oral Surgery",
+          badges: [
+            { text: "Priority: Implants / Oral Surgery", cls: "badge-green" },
+            { text: hasFinance ? "Finance / Denplan Mentioned" : "Consultation-Based Pricing", cls: "badge-blue" },
+            { text: "Leeds Specialist Routing", cls: "badge-teal" }
+          ],
+          need: "Straumann dental implant or oral surgery assessment based on patient message",
+          tone: "Direct enquiry; patient looking for clear clinical guidance and next steps",
+          finance: hasFinance
+            ? "Highlight flexible patient finance and Denplan options during Treatment Coordinator follow-up"
+            : "Confirm consultation-based treatment plan tailored after clinical assessment",
+          nextStep: "Offer implant / oral surgery consultation with Dr. Mohsin Patel and confirm preferred time window",
+          reply: "Hello! Thank you for contacting Infinity Dental Clinic in Leeds. Dr. Mohsin Patel leads our Straumann dental implant and oral surgery consultations, and we also offer flexible finance options following your assessment. Would morning or afternoon work best for our Treatment Coordinator to give you a quick call?"
+        };
+      }
+
+      return {
+        clinician: "Dr. James David",
+        role: "Restorative Dentist",
+        badges: [
+          { text: "Restorative / Cosmetic Care", cls: "badge-blue" },
+          { text: hasFinance ? "Denplan / Finance Interest" : "Consultation-Based Pricing", cls: "badge-teal" },
+          { text: "New Patient Enquiry", cls: "badge-green" }
+        ],
+        need: "Restorative or cosmetic dental assessment based on patient enquiry",
+        tone: "Aesthetic/functional improvement enquiry; focus on natural results and tailored options",
+        finance: hasFinance
+          ? "Outline Denplan schemes and flexible finance plans during TCO follow-up"
+          : "Explain tailored consultation process and available payment plans",
+        nextStep: "Book restorative consultation with Dr. James David and send Armley Ridge Road arrival notes",
+        reply: "Hello! Thank you for reaching out to Infinity Dental Clinic in Leeds. Dr. James David focuses on natural restorative and cosmetic dentistry and would be glad to talk through your options at a consultation. We also offer Denplan schemes and flexible finance. What days usually suit you best?"
+      };
+    }
+
+    channelTabs.addEventListener("click", function (e) {
+      const btn = e.target.closest(".channel-btn");
+      if (!btn) return;
+      channelTabs.querySelectorAll(".channel-btn").forEach(function (b) { b.classList.remove("active"); });
+      btn.classList.add("active");
+      activeChannel = btn.getAttribute("data-channel");
+      document.getElementById("outChannel").textContent = activeChannel;
+    });
+
+    scenarioList.addEventListener("click", function (e) {
+      const btn = e.target.closest(".scenario-btn");
+      if (!btn) return;
+      scenarioList.querySelectorAll(".scenario-btn").forEach(function (b) { b.classList.remove("selected"); });
+      btn.classList.add("selected");
+      const key = btn.getAttribute("data-scenario");
+      const data = SCENARIOS[key];
+      customMessage.value = data.message;
+      renderHandover(data);
+    });
+
+    runTriageBtn.addEventListener("click", function () {
+      const text = customMessage.value.trim();
+      if (!text) {
+        customMessage.focus();
+        return;
+      }
+      scenarioList.querySelectorAll(".scenario-btn").forEach(function (b) { b.classList.remove("selected"); });
+      const result = analyseFreeText(text);
+      renderHandover(result);
+    });
+
+    copyBtn.addEventListener("click", function () {
+      const summary = [
+        "Infinity Dental Clinic (Leeds) - TCO Handover Summary",
+        "Channel: " + document.getElementById("outChannel").textContent,
+        "Assigned Clinician: " + document.getElementById("outClinician").textContent + " (" + document.getElementById("outClinicianRole").textContent + ")",
+        "Clinical Need: " + document.getElementById("outNeed").textContent,
+        "Tone & Care Notes: " + document.getElementById("outTone").textContent,
+        "Finance / Denplan: " + document.getElementById("outFinance").textContent,
+        "Next Step: " + document.getElementById("outNextStep").textContent,
+        "Suggested Opener: " + document.getElementById("outReply").textContent
+      ].join("\n");
+
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(summary).then(function () {
+          copyStatus.textContent = "Copied to clipboard!";
+        }).catch(function () {
+          copyStatus.textContent = "Summary prepared - copy manually if blocked by browser.";
+        });
+      } else {
+        copyStatus.textContent = "Summary ready in card above.";
+      }
+    });
+
+    /* Calculator Logic */
+    const slEnquiries = document.getElementById("slEnquiries");
+    const slMinutes = document.getElementById("slMinutes");
+    const slCases = document.getElementById("slCases");
+    const slCaseValue = document.getElementById("slCaseValue");
+
+    function formatGBP(num) {
+      return "\u00A3" + Math.round(num).toLocaleString("en-GB");
+    }
+
+    function updateCalculator() {
+      const weeklyEnq = parseInt(slEnquiries.value, 10);
+      const minsSaved = parseInt(slMinutes.value, 10);
+      const recoveredCases = parseInt(slCases.value, 10);
+      const avgCaseVal = parseInt(slCaseValue.value, 10);
+
+      document.getElementById("valEnquiries").textContent = weeklyEnq + " / week";
+      document.getElementById("valMinutes").textContent = minsSaved + " mins";
+      document.getElementById("valCases").textContent = recoveredCases + (recoveredCases === 1 ? " case" : " cases");
+      document.getElementById("valCaseValue").textContent = formatGBP(avgCaseVal);
+
+      const monthlyHours = Math.round((weeklyEnq * 4.33 * minsSaved) / 60);
+      const ftePct = Math.min(100, Math.round((monthlyHours / 160) * 100));
+      const monthlyRecovered = recoveredCases * avgCaseVal;
+      const annualRecovered = monthlyRecovered * 12;
+      const avgLeedsTcoSalary = 30300; // Midpoint of £25,000-£35,600/yr
+      const annualAdminRelief = Math.round((ftePct / 100) * avgLeedsTcoSalary);
+
+      document.getElementById("resHours").textContent = monthlyHours + " hrs/mo";
+      document.getElementById("resFte").textContent = "Approx. " + ftePct + "% of a full-time coordinator role";
+      document.getElementById("resMonthly").textContent = formatGBP(monthlyRecovered);
+      document.getElementById("resAnnual").textContent = formatGBP(annualRecovered);
+      document.getElementById("resSalaryRelief").textContent = formatGBP(annualAdminRelief) + "/yr";
+      document.getElementById("reliefBar").style.width = Math.max(8, ftePct) + "%";
+      document.getElementById("reliefCaption").innerHTML =
+        "Freeing <strong>" + monthlyHours + " hours per month</strong> lets your Front of House and Treatment Coordinator focus on warm patient conversations rather than repetitive intake admin.";
+    }
+
+    [slEnquiries, slMinutes, slCases, slCaseValue].forEach(function (el) {
+      el.addEventListener("input", updateCalculator);
+    });
+
+    // Initialise defaults
+    customMessage.value = SCENARIOS.implant.message;
+    renderHandover(SCENARIOS.implant);
+    updateCalculator();
+  </script>
+</body>
+</html>

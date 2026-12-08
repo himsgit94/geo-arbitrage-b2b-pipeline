@@ -1,0 +1,67 @@
+{
+  "slug": "cosmetic-smile-clinic-birmingham",
+  "company_name": "The Cosmetic Smile Clinic",
+  "street_address": "1st Floor, 13e Pitsford Street, Jewellery Quarter, Birmingham, B18 6LJ",
+  "phone": "07592 822626",
+  "email": "hello@cosmeticsmileclinic.co.uk",
+  "opening_hours": "By appointment at Jewellery Quarter, Birmingham (enquiries handled via phone/WhatsApp 07592 822626, email hello@cosmeticsmileclinic.co.uk, and online booking for Free 30-min E-Consultations and £20 In-Clinic Assessments)",
+  "coverage_gap_summary": "Evening and weekend cosmetic researchers browsing bonding, veneer, and aligner pricing cannot calculate Tabeo 0% monthly payments on the spot or see whether they fit the Free 30-min E-Consult or the £20 In-Clinic Assessment. As a result, Dr. Kanani's free 30-minute video slots risk absorbing repetitive price queries while ready-to-book patients wait for manual WhatsApp or email replies.",
+  "team_roster": [
+    {
+      "name": "Dr. Hassan Kanani",
+      "role": "Lead Cosmetic Dentist",
+      "specialty": "Composite bonding, ultra-thin porcelain veneers with trial smile, all-inclusive clear aligners, and smile makeovers"
+    },
+    {
+      "name": "Dr. Muhammad Adnan",
+      "role": "CQC Provider",
+      "specialty": "Clinical governance, CQC compliance, and clinic operations"
+    }
+  ],
+  "signature_tech_and_differentiators": [
+    "Free 30-minute E-Consultation (video or phone)",
+    "£20 In-Clinic Assessment with Dr. Kanani (45 mins, includes X-rays & written treatment plan)",
+    "Single-visit Composite Bonding at £300 per tooth",
+    "Ultra-Thin Porcelain Veneers at £750-£850 per tooth including trial smile",
+    "All-Inclusive Clear Aligners at £3,000 (upper & lower, includes whitening, retainers, scale & polish)",
+    "0% Interest-Free Finance via Tabeo",
+    "Jewellery Quarter, Birmingham boutique clinic location"
+  ],
+  "published_fees_or_pricing": [
+    "Free 30-min E-Consultation (video or phone): £0",
+    "In-Clinic Assessment with Dr. Kanani (45 mins, X-rays & written plan): £20",
+    "Composite Bonding (single visit): £300 per tooth",
+    "Ultra-Thin Porcelain Veneers (includes trial smile): £750-£850 per tooth",
+    "All-Inclusive Clear Aligners (upper & lower, whitening, retainers, scale & polish): £3,000",
+    "Professional Teeth Whitening: £300",
+    "0% Interest-Free Finance: available via Tabeo"
+  ],
+  "intake_channels": [
+    "Phone & WhatsApp: 07592 822626",
+    "Email: hello@cosmeticsmileclinic.co.uk",
+    "Website enquiry / consultation booking: https://cosmeticsmileclinic.co.uk"
+  ],
+  "existing_chat_or_booking_widgets": [
+    "WhatsApp direct messaging (07592 822626)",
+    "Standard website enquiry and consultation booking flow (no interactive Tabeo estimator or pre-consult triage widget detected)"
+  ],
+  "has_modern_ai_widget": false,
+  "buying_intent_signals": [
+    {
+      "signal_type": "high_growth_expansion",
+      "evidence": "Actively promotes Free 30-min E-Consultations, £20 In-Clinic Assessments with Dr. Kanani, transparent per-tooth pricing, and Tabeo 0% interest-free finance to attract new cosmetic dentistry cases in Birmingham."
+    },
+    {
+      "signal_type": "website_friction",
+      "evidence": "Free 30-min E-Consultations risk filling Dr. Kanani's calendar with unqualified price-shoppers unless patients are pre-qualified with clear Tabeo monthly estimates and routed appropriately between the Free E-Consult and the £20 In-Clinic Assessment."
+    }
+  ],
+  "decision_maker_contact": {
+    "name": "Dr. Hassan Kanani",
+    "role": "Lead Cosmetic Dentist",
+    "linkedin_url": null,
+    "direct_email": "hello@cosmeticsmileclinic.co.uk"
+  },
+  "recommended_offer_angle": "ai_intake_concierge",
+  "hyper_personalization_hook": "Protect Dr. Kanani's Free 30-min E-Consultation slots by giving patients instant Tabeo 0% monthly estimates grounded in your exact published fees (£300/tooth bonding, £750-£850 veneers, £3,000 aligners) and routing ready local patients straight to the £20 In-Clinic Assessment with a clean pre-consult brief."
+}

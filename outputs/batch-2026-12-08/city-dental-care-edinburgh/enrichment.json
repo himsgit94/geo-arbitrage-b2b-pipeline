@@ -1,0 +1,73 @@
+{
+  "slug": "city-dental-care-edinburgh",
+  "company_name": "City Dental Care",
+  "street_address": "9 Earl Grey Street, Tollcross, Edinburgh, EH3 9BN",
+  "phone": "0131 228 2442",
+  "email": "info@citydentalcare.co.uk",
+  "opening_hours": "Mon-Thu 08:30-20:00, Fri 08:30-17:00, Closed Saturday & Sunday",
+  "coverage_gap_summary": "Closed for 63.5 consecutive hours every weekend from Friday 17:00 to Monday 08:30. Prospective patients messaging the WhatsApp line (07352 038861) or browsing the website for Invisalign, veneer, or implant estimates over the weekend wait until Monday morning for a reply.",
+  "team_roster": [
+    {
+      "name": "Dr. Amir Hussein Shahrbabaki",
+      "role": "GDC-Registered Dentist",
+      "specialty": "General & Cosmetic Dentistry"
+    },
+    {
+      "name": "6 Additional GDC-Registered Dentists",
+      "role": "Associate Dental Team",
+      "specialty": "Invisalign, Veneers, Implants, Composite Bonding & General Care"
+    },
+    {
+      "name": "2 Dental Therapists",
+      "role": "Hygiene & Preventive Team",
+      "specialty": "Guided Biofilm Therapy (GBT) Hygiene & Preventive Care"
+    }
+  ],
+  "signature_tech_and_differentiators": [
+    "7 GDC-registered dentists and 2 dental therapists in Tollcross, Edinburgh",
+    "Late evening weekday appointments Mon-Thu until 20:00",
+    "Free initial consultations for Invisalign, veneers, composite bonding, and whitening (deposit credited or refunded)",
+    "0% finance available from £250 to £5,000",
+    "Guided Biofilm Therapy (GBT) hygiene care",
+    "Dedicated WhatsApp line (07352 038861) for quick cost estimates"
+  ],
+  "published_fees_or_pricing": [
+    "Free initial consultations for Invisalign, veneers, composite bonding & whitening (deposit credited/refunded)",
+    "Invisalign Lite from £1,900 (1 arch) / Invisalign Full up to £3,499 (both arches)",
+    "Veneers from £650 per tooth",
+    "Single Dental Implant (including crown) from £1,450",
+    "New Patient Exam (including X-rays) £85",
+    "GBT Hygiene £110",
+    "Practice Plan from £19.50/month",
+    "0% Finance available from £250 to £5,000"
+  ],
+  "intake_channels": [
+    "Phone (0131 228 2442)",
+    "WhatsApp estimate line (07352 038861)",
+    "Email (info@citydentalcare.co.uk)",
+    "Website enquiry form (https://citydentalcare.co.uk)"
+  ],
+  "existing_chat_or_booking_widgets": [
+    "WhatsApp estimate line (07352 038861)",
+    "Website enquiry form"
+  ],
+  "has_modern_ai_widget": false,
+  "buying_intent_signals": [
+    {
+      "signal_type": "high_growth_expansion",
+      "evidence": "Multi-chair 7-dentist clinic actively offering free cosmetic consultations, 0% finance (£250-£5,000), and a dedicated WhatsApp line (07352 038861) for quick cost estimates."
+    },
+    {
+      "signal_type": "website_friction",
+      "evidence": "Closed all weekend (Fri 17:00 to Mon 08:30), leaving weekend Invisalign, veneer, and implant WhatsApp and web estimate requests unanswered until Monday morning."
+    }
+  ],
+  "decision_maker_contact": {
+    "name": "Dr. Amir Hussein Shahrbabaki",
+    "role": "GDC-Registered Dentist / Clinical Team",
+    "linkedin_url": null,
+    "direct_email": "info@citydentalcare.co.uk"
+  },
+  "recommended_offer_angle": "ai_intake_concierge",
+  "hyper_personalization_hook": "City Dental Care already publishes clear Invisalign (£1,900-£3,499), veneer (£650/tooth), and implant (£1,450) fees alongside 0% finance and a WhatsApp estimate line (07352 038861), yet closes Friday 17:00 to Monday 08:30 - leaving weekend enquiries waiting until Monday morning."
+}

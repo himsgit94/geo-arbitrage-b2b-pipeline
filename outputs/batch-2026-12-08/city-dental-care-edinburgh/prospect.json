@@ -1,0 +1,34 @@
+{
+  "niche_id": "cosmetic-dental-uk",
+  "prospects": [
+    {
+      "slug": "city-dental-care-edinburgh",
+      "company_name": "City Dental Care",
+      "website": "https://citydentalcare.co.uk",
+      "location": "9 Earl Grey Street, Tollcross, Edinburgh, EH3 9BN",
+      "country": "United Kingdom",
+      "services": [
+        "Invisalign Clear Aligners",
+        "Porcelain Veneers",
+        "Composite Bonding",
+        "Teeth Whitening",
+        "Dental Implants",
+        "Guided Biofilm Therapy (GBT) Hygiene",
+        "New Patient Examinations",
+        "Practice Membership Plan"
+      ],
+      "contact_channels": {
+        "email": "info@citydentalcare.co.uk",
+        "contact_page": "https://citydentalcare.co.uk/contact/",
+        "phone": "0131 228 2442",
+        "decision_maker": "Dr. Amir Hussein Shahrbabaki & Practice Management Team"
+      },
+      "observable_gaps": [
+        "Closed for 63.5 consecutive hours every weekend (Friday 17:00 to Monday 08:30), leaving weekend Invisalign, veneer, and implant enquiries on WhatsApp (07352 038861) and the website unanswered until Monday morning.",
+        "Patients checking published fees or 0% finance eligibility (£250 to £5,000) outside weekday hours receive no instant guidance on free cosmetic consultations or refundable deposits.",
+        "No automated weekend intake summary to organise Monday morning callbacks across the 7 GDC-registered dentists and 2 dental therapists."
+      ],
+      "evidence_notes": "Established multi-chair private dental practice at 9 Earl Grey Street, Tollcross, Edinburgh, EH3 9BN (tel 0131 228 2442, WhatsApp 07352 038861, email info@citydentalcare.co.uk) with 7 GDC-registered dentists (including Dr. Amir Hussein Shahrbabaki) and 2 dental therapists. Open Mon-Thu 08:30-20:00, Fri 08:30-17:00, closed Saturday and Sunday. Publishes clear treatment fees (Invisalign Lite from £1,900, Invisalign Full up to £3,499, veneers from £650/tooth, single implant incl. crown from £1,450, new patient exam £85, GBT hygiene £110, Practice Plan from £19.50/mo), free initial cosmetic consultations (deposit credited/refunded), and 0% finance from £250 to £5,000."
+    }
+  ]
+}

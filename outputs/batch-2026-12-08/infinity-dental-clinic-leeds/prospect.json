@@ -1,0 +1,34 @@
+{
+  "niche_id": "cosmetic-implant-dental-uk",
+  "prospects": [
+    {
+      "slug": "infinity-dental-clinic-leeds",
+      "company_name": "Infinity Dental Clinic",
+      "website": "https://infinitydentalclinic.co.uk",
+      "location": "97 Armley Ridge Road, Leeds, LS12 3PE",
+      "country": "United Kingdom",
+      "services": [
+        "Straumann Dental Implants",
+        "Oral Surgery",
+        "Dental Sedation",
+        "Restorative Dentistry",
+        "Cosmetic Dentistry",
+        "Denplan Schemes",
+        "Flexible Patient Finance"
+      ],
+      "contact_channels": {
+        "email": "info@infinitydentalclinic.co.uk",
+        "contact_page": "https://infinitydentalclinic.co.uk/contact/",
+        "phone": "0113 263 3199",
+        "whatsapp": "07572 297968",
+        "decision_maker": "Dr. Mohsin Patel (BDS MJDF RCS Eng, Founder)"
+      },
+      "observable_gaps": [
+        "Active hiring on Indeed for Front of House / Receptionist and Treatment Coordinator / New Patient Conversion Specialist roles in Leeds (£25,000-£35,600/yr) highlights heavy multi-channel phone, email, and WhatsApp enquiry volume.",
+        "Consultation-based pricing requires manual back-and-forth over phone, email, or WhatsApp for every new Straumann implant, sedation, or restorative enquiry before a patient reaches the right clinician.",
+        "No automated triage layer currently routes incoming patient enquiries between Dr. Mohsin Patel (Straumann Dental Implants and Oral Surgery), Dr. Hannah Wilson (Implants and Dental Sedation), and Dr. James David (Restorative Dentistry)."
+      ],
+      "evidence_notes": "Established private dental clinic at 97 Armley Ridge Road, Leeds, LS12 3PE (phone 0113 263 3199, WhatsApp 07572 297968, email info@infinitydentalclinic.co.uk). Founded by Dr. Mohsin Patel (BDS MJDF RCS Eng), a leading UK Straumann Dental Implants provider and oral surgeon, alongside Dr. Hannah Wilson (Dentist, Implantologist and Sedationist) and Dr. James David (Restorative Dentist). Actively recruiting Front of House and Treatment Coordinator roles in Leeds (£25,000-£35,600/yr) to manage multi-channel patient enquiries."
+    }
+  ]
+}

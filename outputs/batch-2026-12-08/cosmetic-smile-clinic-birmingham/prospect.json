@@ -1,0 +1,33 @@
+{
+  "niche_id": "cosmetic-dentistry-uk",
+  "prospects": [
+    {
+      "slug": "cosmetic-smile-clinic-birmingham",
+      "company_name": "The Cosmetic Smile Clinic",
+      "website": "https://cosmeticsmileclinic.co.uk",
+      "location": "1st Floor, 13e Pitsford Street, Jewellery Quarter, Birmingham, B18 6LJ",
+      "country": "United Kingdom",
+      "services": [
+        "Free 30-min E-Consultation (video or phone)",
+        "£20 In-Clinic Assessment with Dr. Hassan Kanani (45 mins, includes X-rays & written plan)",
+        "Composite Bonding (£300 per tooth, single visit)",
+        "Ultra-Thin Porcelain Veneers (£750-£850 per tooth, includes trial smile)",
+        "All-Inclusive Clear Aligners (£3,000 upper & lower, includes whitening, retainers, scale & polish)",
+        "Professional Teeth Whitening (£300)",
+        "0% Interest-Free Finance via Tabeo"
+      ],
+      "contact_channels": {
+        "email": "hello@cosmeticsmileclinic.co.uk",
+        "contact_page": "https://cosmeticsmileclinic.co.uk",
+        "phone": "07592 822626",
+        "decision_maker": "Dr. Hassan Kanani (Lead Cosmetic Dentist) & Dr. Muhammad Adnan (CQC Provider)"
+      },
+      "observable_gaps": [
+        "Actively promoting Free 30-min E-Consultations risks filling Dr. Kanani's diary with unqualified price-shoppers who have not yet seen ballpark treatment costs or Tabeo 0% monthly figures.",
+        "Prospective patients comparing composite bonding (£300/tooth), ultra-thin porcelain veneers (£750-£850/tooth), and all-inclusive clear aligners (£3,000) have no interactive way on the site to estimate monthly Tabeo payments before messaging WhatsApp (07592 822626) or emailing hello@cosmeticsmileclinic.co.uk.",
+        "No guided pre-consultation triage on cosmeticsmileclinic.co.uk to steer budget-ready local patients straight to the £20 In-Clinic Assessment (45 mins with X-rays and written plan) while keeping the Free 30-min E-Consultation for genuinely undecided or remote enquiries."
+      ],
+      "evidence_notes": "Verified from cosmeticsmileclinic.co.uk: located at 1st Floor, 13e Pitsford Street, Jewellery Quarter, Birmingham, B18 6LJ; email hello@cosmeticsmileclinic.co.uk; phone/WhatsApp 07592 822626; team includes Dr. Hassan Kanani (Lead Cosmetic Dentist) and Dr. Muhammad Adnan (CQC Provider). Published fees include Free 30-min E-Consultation, £20 In-Clinic Assessment (45 mins with X-rays & written plan), Composite Bonding at £300/tooth (single visit), Ultra-Thin Porcelain Veneers at £750-£850/tooth (with trial smile), All-Inclusive Clear Aligners at £3,000 (upper & lower with whitening, retainers, scale & polish), Professional Teeth Whitening at £300, and 0% Interest-Free Finance via Tabeo."
+    }
+  ]
+}
