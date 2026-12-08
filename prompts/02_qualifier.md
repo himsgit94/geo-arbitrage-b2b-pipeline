@@ -13,7 +13,8 @@ Evaluate each prospect honestly on 4 dimensions:
 ## Qualification Threshold & Smart Guardrails
 - `qualified = true` if `icp_score >= 65`.
 - **Widget Guardrail:** If `enrichment.has_modern_ai_widget == true`, DO NOT pitch a generic chat widget—either pivot `micro_demo_concept` to `missed_call_sms_recovery` or `lead_reactivation_engine`, or disqualify if no other clear leak exists.
-- **Buying-Intent Priority Boost:** Verified `review_complaint`, `active_ad_spend`, or `hiring_front_desk` signals in `enrichment.buying_intent_signals` should increase `automation_gap` and anchor the ROI audit.
+- **Buying-Intent Priority Boost:** Verified `review_complaint`, `active_ad_spend`, `hiring_front_desk`, or `high_growth_expansion` signals in `enrichment.buying_intent_signals` should increase `automation_gap` and anchor the ROI audit.
+- **Angle Calibration (Growth vs. Front-Desk Relief):** Never assume reduced hours automatically mean a clinic wants more volume. Pitch **lead/revenue recovery** to growth-intent businesses (running ads, expanding, adding clinicians), and pitch **front-desk time savings & higher-margin case filtering** to established busy practices.
 
 ## ROI Math Guidelines
 - Be conservative and credible — US/UK business owners ignore inflated numbers.
