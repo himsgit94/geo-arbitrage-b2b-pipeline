@@ -6,8 +6,8 @@
       "label": "US/UK Private Dental & MedSpa Clinics",
       "target_regions": ["United States", "United Kingdom"],
       "avg_deal_value_usd": 2200,
-      "suggested_retainer_usd": 2000,
-      "setup_fee_usd": 1500,
+      "suggested_retainer_usd": 750,
+      "setup_fee_usd": 500,
       "demo_template_type": "ai_patient_concierge_booking",
       "search_queries": [
         "private cosmetic dental clinic Austin Texas book consultation",
@@ -26,8 +26,8 @@
       "label": "US/UK High-Ticket Home Services (HVAC, Roofing, Plumbing)",
       "target_regions": ["United States", "United Kingdom"],
       "avg_deal_value_usd": 3500,
-      "suggested_retainer_usd": 2500,
-      "setup_fee_usd": 1500,
+      "suggested_retainer_usd": 800,
+      "setup_fee_usd": 500,
       "demo_template_type": "ai_emergency_quote_dispatcher",
       "search_queries": [
         "family owned HVAC repair Dallas Texas request quote",
@@ -45,8 +45,8 @@
       "label": "US/UK Boutique B2B Agencies (Recruiting, Marketing, Accounting)",
       "target_regions": ["United States", "United Kingdom", "EU"],
       "avg_deal_value_usd": 4000,
-      "suggested_retainer_usd": 3000,
-      "setup_fee_usd": 2000,
+      "suggested_retainer_usd": 800,
+      "setup_fee_usd": 500,
       "demo_template_type": "ai_lead_enrichment_audit_dashboard",
       "search_queries": [
         "boutique B2B recruiting agency London tech hiring contact",

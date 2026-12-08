@@ -3,9 +3,9 @@
     "runs":  [
                  {
                      "run_id":  "batch-2026-12-08",
-                     "created_at":  "2026-12-08T11:45:00",
+                     "created_at":  "2026-12-08T12:25:00",
                      "niche_id":  "us_uk_medspa_dental",
-                     "niche_label":  "Batch #2 - Growth-Intent UK Clinics (Agent 05 Revised)",
+                     "niche_label":  "Batch #2 - Growth-Intent UK Clinics (£595 / $750 mo)",
                      "engine":  "antigravity-v2-agent05-reviewed",
                      "scouted_count":  3,
                      "qualified_count":  3,
@@ -59,8 +59,8 @@
                                                                              "Evening and weekend enquiries sent via WhatsApp (07572 297968) or the website wait until reception reopens, increasing drop-off among anxious sedation and implant patients."
                                                                          ],
                                                      "estimated_monthly_leak_usd":  7500,
-                                                     "recommended_retainer_usd":  2500,
-                                                     "recommended_setup_fee_usd":  1500,
+                                                     "recommended_retainer_usd":  750,
+                                                     "recommended_setup_fee_usd":  500,
                                                      "micro_demo_concept":  "Interactive Patient Triage and Treatment Coordinator Assistant for Infinity Dental Clinic Leeds that unifies phone, WhatsApp, and web enquiries, routes patients to Dr. Mohsin Patel, Dr. Hannah Wilson, or Dr. James David, produces a structured Treatment Coordinator Handover Card, and includes a Reception Time Saved and Implant Recovery Calculator.",
                                                      "deliverable_scope_14_days":  [
                                                                                        "Unified intake triage assistant embedded on infinitydentalclinic.co.uk and linked with WhatsApp (07572 297968) enquiry flows.",
@@ -211,8 +211,8 @@
                                                                              "Ready-to-proceed Birmingham patients often default to a Free 30-min E-Consult instead of booking the £20 In-Clinic Assessment (45 mins with X-rays and written plan), adding an extra step before treatment starts."
                                                                          ],
                                                      "estimated_monthly_leak_usd":  6400,
-                                                     "recommended_retainer_usd":  2000,
-                                                     "recommended_setup_fee_usd":  1500,
+                                                     "recommended_retainer_usd":  750,
+                                                     "recommended_setup_fee_usd":  500,
                                                      "micro_demo_concept":  "Interactive Patient Triage \u0026 Tabeo 0% Monthly Finance Estimator grounded in The Cosmetic Smile Clinic\u0027s exact published fees (£300/tooth bonding, £750-£850 veneers, £3,000 aligners, £300 whitening) that recommends either the Free 30-min E-Consult or the £20 In-Clinic Assessment and produces a live Pre-Consult Summary for Dr. Kanani.",
                                                      "deliverable_scope_14_days":  [
                                                                                        "Day 1-3: Configure fee-grounded triage logic with exact Cosmetic Smile Clinic pricing, Tabeo 0% finance estimates, and clear clinical disclaimers.",
@@ -360,8 +360,8 @@
                                                                              "Monday morning reception bottleneck: front-desk staff return at 08:30 to mixed urgent pain requests, £85 new patient exam bookings, £110 GBT hygiene enquiries, and cosmetic leads without pre-sorted clinical notes for the 7-dentist team."
                                                                          ],
                                                      "estimated_monthly_leak_usd":  6200,
-                                                     "recommended_retainer_usd":  2000,
-                                                     "recommended_setup_fee_usd":  1500,
+                                                     "recommended_retainer_usd":  750,
+                                                     "recommended_setup_fee_usd":  500,
                                                      "micro_demo_concept":  "Interactive Weekend \u0026 WhatsApp Enquiry Assistant tailored to City Dental Care\u0027s published fees (£1,900-£3,499 Invisalign, £650 veneers, £1,450 single implant incl. crown, £85 new patient exam, £110 GBT hygiene, 0% finance £250-£5,000) with a live Monday Morning Reception Summary for their 7-dentist team and a Weekend Enquiry Recovery Calculator.",
                                                      "deliverable_scope_14_days":  [
                                                                                        "Map City Dental Care\u0027s exact published fee guide, free cosmetic consultation deposit terms, and 0% finance rules (£250-£5,000) into a verified response library.",

@@ -1,28 +1,28 @@
 {
-  "slug": "city-dental-care-edinburgh",
-  "company_name": "City Dental Care",
-  "icp_score": 90,
-  "qualified": true,
-  "score_breakdown": {
-    "geo_ticket_fit": 27,
-    "automation_gap": 27,
-    "reachability": 18,
-    "demo_wow_factor": 18
-  },
-  "top_pain_points": [
-    "63.5-hour weekend coverage gap (Friday 17:00 to Monday 08:30): patients messaging WhatsApp (07352 038861) or checking fees on Saturday and Sunday wait until Monday morning, often enquiring with competing Edinburgh practices in the meantime.",
-    "Unanswered fee and finance questions out of hours: prospective patients comparing Invisalign (£1,900-£3,499), single implants (£1,450 incl. crown), or veneers (£650/tooth) with 0% finance (£250-£5,000) drop off without immediate clarity on free consultation deposits and next steps.",
-    "Monday morning reception bottleneck: front-desk staff return at 08:30 to mixed urgent pain requests, £85 new patient exam bookings, £110 GBT hygiene enquiries, and cosmetic leads without pre-sorted clinical notes for the 7-dentist team."
-  ],
-  "estimated_monthly_leak_usd": 6200,
-  "recommended_retainer_usd": 2000,
-  "recommended_setup_fee_usd": 1500,
-  "micro_demo_concept": "Interactive Weekend & WhatsApp Enquiry Assistant tailored to City Dental Care's published fees (£1,900-£3,499 Invisalign, £650 veneers, £1,450 single implant incl. crown, £85 new patient exam, £110 GBT hygiene, 0% finance £250-£5,000) with a live Monday Morning Reception Summary for their 7-dentist team and a Weekend Enquiry Recovery Calculator.",
-  "deliverable_scope_14_days": [
-    "Map City Dental Care's exact published fee guide, free cosmetic consultation deposit terms, and 0% finance rules (£250-£5,000) into a verified response library.",
-    "Deploy a 24/7 website and WhatsApp weekend enquiry assistant covering Friday 17:00 through Monday 08:30 and busy weekday periods.",
-    "Configure treatment-aware triage separating Invisalign, veneers, implants, £85 new patient exams, £110 GBT hygiene, and urgent Monday morning slots.",
-    "Automate a structured Monday 08:00 Reception Summary digest for the front desk and 7-dentist clinical team with patient preferences and evening slot requests (Mon-Thu until 20:00).",
-    "Run a 14-day live pilot with weekly reporting on weekend enquiries captured, consultations booked, and response-time improvements."
-  ]
+    "slug":  "city-dental-care-edinburgh",
+    "company_name":  "City Dental Care",
+    "icp_score":  90,
+    "qualified":  true,
+    "score_breakdown":  {
+                            "geo_ticket_fit":  27,
+                            "automation_gap":  27,
+                            "reachability":  18,
+                            "demo_wow_factor":  18
+                        },
+    "top_pain_points":  [
+                            "63.5-hour weekend coverage gap (Friday 17:00 to Monday 08:30): patients messaging WhatsApp (07352 038861) or checking fees on Saturday and Sunday wait until Monday morning, often enquiring with competing Edinburgh practices in the meantime.",
+                            "Unanswered fee and finance questions out of hours: prospective patients comparing Invisalign (£1,900-£3,499), single implants (£1,450 incl. crown), or veneers (£650/tooth) with 0% finance (£250-£5,000) drop off without immediate clarity on free consultation deposits and next steps.",
+                            "Monday morning reception bottleneck: front-desk staff return at 08:30 to mixed urgent pain requests, £85 new patient exam bookings, £110 GBT hygiene enquiries, and cosmetic leads without pre-sorted clinical notes for the 7-dentist team."
+                        ],
+    "estimated_monthly_leak_usd":  6200,
+    "recommended_retainer_usd":  750,
+    "recommended_setup_fee_usd":  500,
+    "micro_demo_concept":  "Interactive Weekend \u0026 WhatsApp Enquiry Assistant tailored to City Dental Care\u0027s published fees (£1,900-£3,499 Invisalign, £650 veneers, £1,450 single implant incl. crown, £85 new patient exam, £110 GBT hygiene, 0% finance £250-£5,000) with a live Monday Morning Reception Summary for their 7-dentist team and a Weekend Enquiry Recovery Calculator.",
+    "deliverable_scope_14_days":  [
+                                      "Map City Dental Care\u0027s exact published fee guide, free cosmetic consultation deposit terms, and 0% finance rules (£250-£5,000) into a verified response library.",
+                                      "Deploy a 24/7 website and WhatsApp weekend enquiry assistant covering Friday 17:00 through Monday 08:30 and busy weekday periods.",
+                                      "Configure treatment-aware triage separating Invisalign, veneers, implants, £85 new patient exams, £110 GBT hygiene, and urgent Monday morning slots.",
+                                      "Automate a structured Monday 08:00 Reception Summary digest for the front desk and 7-dentist clinical team with patient preferences and evening slot requests (Mon-Thu until 20:00).",
+                                      "Run a 14-day live pilot with weekly reporting on weekend enquiries captured, consultations booked, and response-time improvements."
+                                  ]
 }

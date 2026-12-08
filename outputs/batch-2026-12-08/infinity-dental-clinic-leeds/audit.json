@@ -1,29 +1,29 @@
 {
-  "slug": "infinity-dental-clinic-leeds",
-  "company_name": "Infinity Dental Clinic",
-  "icp_score": 94,
-  "qualified": true,
-  "score_breakdown": {
-    "geo_ticket_fit": 28,
-    "automation_gap": 28,
-    "reachability": 19,
-    "demo_wow_factor": 19
-  },
-  "top_pain_points": [
-    "Active recruitment for Front of House / Receptionist and Treatment Coordinator roles (£25,000-£35,600/yr in Leeds) shows front-desk capacity is stretched across phone, email, and WhatsApp.",
-    "Consultation-based pricing triggers repetitive manual back-and-forth on Denplan, flexible finance, and treatment suitability before a new patient ever sits in the chair.",
-    "Multi-specialist routing across Dr. Mohsin Patel (Straumann implants and oral surgery), Dr. Hannah Wilson (implants and dental sedation), and Dr. James David (restorative dentistry) depends on manual staff judgement.",
-    "Evening and weekend enquiries sent via WhatsApp (07572 297968) or the website wait until reception reopens, increasing drop-off among anxious sedation and implant patients."
-  ],
-  "estimated_monthly_leak_usd": 7500,
-  "recommended_retainer_usd": 2500,
-  "recommended_setup_fee_usd": 1500,
-  "micro_demo_concept": "Interactive Patient Triage and Treatment Coordinator Assistant for Infinity Dental Clinic Leeds that unifies phone, WhatsApp, and web enquiries, routes patients to Dr. Mohsin Patel, Dr. Hannah Wilson, or Dr. James David, produces a structured Treatment Coordinator Handover Card, and includes a Reception Time Saved and Implant Recovery Calculator.",
-  "deliverable_scope_14_days": [
-    "Unified intake triage assistant embedded on infinitydentalclinic.co.uk and linked with WhatsApp (07572 297968) enquiry flows.",
-    "Clinician routing ruleset matching implant/oral surgery cases to Dr. Mohsin Patel, sedation/nervous implant cases to Dr. Hannah Wilson, and restorative/cosmetic cases to Dr. James David.",
-    "Structured Treatment Coordinator Handover Card sent directly to reception with clinical intent, anxiety flags, Denplan/finance interest, and preferred callback window.",
-    "Out-of-hours acknowledgement and pre-consultation guidance for evening and weekend enquiries so nervous patients feel supported immediately.",
-    "14-day live tracking dashboard measuring reception hours saved and booked implant, sedation, and restorative consultations."
-  ]
+    "slug":  "infinity-dental-clinic-leeds",
+    "company_name":  "Infinity Dental Clinic",
+    "icp_score":  94,
+    "qualified":  true,
+    "score_breakdown":  {
+                            "geo_ticket_fit":  28,
+                            "automation_gap":  28,
+                            "reachability":  19,
+                            "demo_wow_factor":  19
+                        },
+    "top_pain_points":  [
+                            "Active recruitment for Front of House / Receptionist and Treatment Coordinator roles (£25,000-£35,600/yr in Leeds) shows front-desk capacity is stretched across phone, email, and WhatsApp.",
+                            "Consultation-based pricing triggers repetitive manual back-and-forth on Denplan, flexible finance, and treatment suitability before a new patient ever sits in the chair.",
+                            "Multi-specialist routing across Dr. Mohsin Patel (Straumann implants and oral surgery), Dr. Hannah Wilson (implants and dental sedation), and Dr. James David (restorative dentistry) depends on manual staff judgement.",
+                            "Evening and weekend enquiries sent via WhatsApp (07572 297968) or the website wait until reception reopens, increasing drop-off among anxious sedation and implant patients."
+                        ],
+    "estimated_monthly_leak_usd":  7500,
+    "recommended_retainer_usd":  750,
+    "recommended_setup_fee_usd":  500,
+    "micro_demo_concept":  "Interactive Patient Triage and Treatment Coordinator Assistant for Infinity Dental Clinic Leeds that unifies phone, WhatsApp, and web enquiries, routes patients to Dr. Mohsin Patel, Dr. Hannah Wilson, or Dr. James David, produces a structured Treatment Coordinator Handover Card, and includes a Reception Time Saved and Implant Recovery Calculator.",
+    "deliverable_scope_14_days":  [
+                                      "Unified intake triage assistant embedded on infinitydentalclinic.co.uk and linked with WhatsApp (07572 297968) enquiry flows.",
+                                      "Clinician routing ruleset matching implant/oral surgery cases to Dr. Mohsin Patel, sedation/nervous implant cases to Dr. Hannah Wilson, and restorative/cosmetic cases to Dr. James David.",
+                                      "Structured Treatment Coordinator Handover Card sent directly to reception with clinical intent, anxiety flags, Denplan/finance interest, and preferred callback window.",
+                                      "Out-of-hours acknowledgement and pre-consultation guidance for evening and weekend enquiries so nervous patients feel supported immediately.",
+                                      "14-day live tracking dashboard measuring reception hours saved and booked implant, sedation, and restorative consultations."
+                                  ]
 }
