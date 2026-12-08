@@ -20,5 +20,5 @@ Find real boutique US/UK/AU B2B agencies, inspect their exact portfolio/niche, a
    - `sample.html`: Clean, mobile-friendly, filterable table/cards of the **10 REAL target companies** prepared specifically for `[Agency Name]`, with a prominent **Download CSV** button, clear plain-English header (*"10 Real [Niche] Prospects Researched for [Agency Name]"*), and a simple footer explaining the weekly service ($1,000/mo for 25/week or $1,500/mo for 50/week, cancel anytime).
    - `leads.csv`: Clean UTF-8 CSV of the exact same 10 leads.
 4. **Draft Human Outreach (`outreach.json`):**
-   - Under 85 words, plain ASCII punctuation (ZERO em-dashes `—`, ZERO AI clichés), signed off as **Himanshu**.
+   - Under 85 words, plain ASCII punctuation (ZERO em-dashes `—`, ZERO AI clichés), signed off as **Monika**.
    - Offer to send the 10-lead sheet for free, zero pressure (*"Happy to send the sheet over if useful, free to use either way."*).
