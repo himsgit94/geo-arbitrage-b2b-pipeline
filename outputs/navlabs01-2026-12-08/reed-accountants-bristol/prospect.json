@@ -1,0 +1,33 @@
+{
+  "niche_id": "uk-chartered-accountants-smb",
+  "prospects": [
+    {
+      "slug": "reed-accountants-bristol",
+      "company_name": "Reed Accountants (Reed & Co.)",
+      "website": "https://reedaccountants.co.uk",
+      "location": "Bristol, Bath & Gloucester",
+      "country": "United Kingdom",
+      "services": [
+        "Small Business Accounting",
+        "Limited Company Accounts",
+        "Corporation Tax & Self-Assessment",
+        "VAT Returns",
+        "Payroll",
+        "Xero / QuickBooks / Sage Cloud Accounting"
+      ],
+      "contact_channels": {
+        "email": "info@reedaccountants.co.uk",
+        "contact_page": "https://reedaccountants.co.uk/contact/",
+        "phone": "0117 251 1000",
+        "decision_maker": null
+      },
+      "observable_gaps": [
+        "Website layout feels dated on mobile devices compared to modern UK advisory firms",
+        "No interactive monthly fee estimator for prospective sole traders, landlords, or limited companies",
+        "No frictionless 15-minute discovery call booking prompt above the fold",
+        "Xero, QuickBooks, and Sage cloud accounting credentials are not highlighted prominently in the hero flow"
+      ],
+      "evidence_notes": "Verified UK accountancy practice operating across Bristol, Bath, and Gloucester (tel: 0117 251 1000, info@reedaccountants.co.uk) focused on small business accounts, corporation tax, self-assessment, VAT, payroll, and cloud accounting."
+    }
+  ]
+}

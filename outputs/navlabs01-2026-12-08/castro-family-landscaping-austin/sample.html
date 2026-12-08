@@ -1,0 +1,1700 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Castro Family Landscaping | Austin Landscaping, Hardscapes &amp; Drainage</title>
+  <meta name="description" content="Family-owned in Austin since 2015. Patios, hardscapes, drainage and grading, retaining walls, sod installation, tree services, and lawn maintenance across Central Texas.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --forest: #1b3a2d;
+      --forest-dark: #12281f;
+      --forest-soft: #264d3c;
+      --stone: #f6f4ef;
+      --stone-alt: #ece8df;
+      --surface: #ffffff;
+      --accent: #c47a34;
+      --accent-hover: #a86526;
+      --accent-soft: #f7ece0;
+      --ink: #1a2420;
+      --ink-muted: #52615a;
+      --border: #ddd7ca;
+      --radius-sm: 10px;
+      --radius-md: 16px;
+      --radius-lg: 24px;
+      --shadow-sm: 0 4px 16px rgba(18, 40, 31, 0.06);
+      --shadow-md: 0 14px 36px rgba(18, 40, 31, 0.10);
+      --max-w: 1180px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      color: var(--ink);
+      background-color: var(--stone);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2, h3, .font-serif {
+      font-family: 'Fraunces', Georgia, serif;
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+      margin: 0;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Subtle Preview Bar */
+    .preview-bar {
+      background-color: var(--forest-dark);
+      color: rgba(246, 244, 239, 0.88);
+      font-size: 13px;
+      text-align: center;
+      padding: 8px 16px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .preview-bar strong {
+      color: #ffffff;
+      font-weight: 600;
+    }
+
+    .preview-bar .dot {
+      display: inline-block;
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background-color: var(--accent);
+      margin-right: 8px;
+      vertical-align: middle;
+    }
+
+    /* Sticky Navbar */
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background-color: rgba(246, 244, 239, 0.94);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 74px;
+      gap: 16px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-shrink: 0;
+    }
+
+    .brand-mark {
+      width: 40px;
+      height: 40px;
+      border-radius: 12px;
+      background-color: var(--forest);
+      display: grid;
+      place-items: center;
+      color: var(--stone);
+      flex-shrink: 0;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .brand-name {
+      font-family: 'Fraunces', Georgia, serif;
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--forest);
+      line-height: 1.1;
+    }
+
+    .brand-sub {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--ink-muted);
+      font-weight: 600;
+      margin-top: 2px;
+    }
+
+    .nav-links {
+      display: none;
+      align-items: center;
+      gap: 28px;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--ink-muted);
+    }
+
+    .nav-links a:hover {
+      color: var(--forest);
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .phone-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--forest);
+      padding: 9px 12px;
+      border-radius: 999px;
+      transition: background-color 0.2s ease;
+    }
+
+    .phone-link:hover {
+      background-color: var(--stone-alt);
+    }
+
+    .phone-text {
+      display: none;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      font-family: inherit;
+      font-weight: 600;
+      font-size: 14px;
+      border-radius: 999px;
+      padding: 12px 22px;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: transform 0.15s ease, background-color 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+      white-space: nowrap;
+    }
+
+    .btn:active {
+      transform: translateY(1px);
+    }
+
+    .btn-primary {
+      background-color: var(--accent);
+      color: #ffffff;
+      box-shadow: 0 6px 18px rgba(196, 122, 52, 0.25);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--accent-hover);
+    }
+
+    .btn-forest {
+      background-color: var(--forest);
+      color: #ffffff;
+    }
+
+    .btn-forest:hover {
+      background-color: var(--forest-dark);
+    }
+
+    .btn-outline {
+      background-color: transparent;
+      border-color: var(--forest);
+      color: var(--forest);
+    }
+
+    .btn-outline:hover {
+      background-color: var(--forest);
+      color: #ffffff;
+    }
+
+    .btn-sm {
+      padding: 10px 16px;
+      font-size: 13px;
+    }
+
+    .menu-toggle {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background-color: var(--surface);
+      color: var(--forest);
+      cursor: pointer;
+    }
+
+    .mobile-drawer {
+      display: none;
+      padding: 14px 20px 20px;
+      background-color: var(--surface);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .mobile-drawer.open {
+      display: block;
+    }
+
+    .mobile-drawer a {
+      display: block;
+      padding: 11px 0;
+      font-weight: 600;
+      color: var(--ink);
+      border-bottom: 1px solid var(--stone-alt);
+    }
+
+    .mobile-drawer a:last-child {
+      border-bottom: none;
+    }
+
+    /* Hero Section */
+    .hero {
+      padding: 44px 0 56px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 36px;
+      align-items: center;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background-color: var(--accent-soft);
+      color: #8c5019;
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 18px;
+    }
+
+    .hero h1 {
+      font-size: clamp(34px, 6vw, 56px);
+      color: var(--forest);
+      font-weight: 600;
+      margin-bottom: 18px;
+    }
+
+    .hero-lead {
+      font-size: 17px;
+      color: var(--ink-muted);
+      max-width: 560px;
+      margin: 0 0 28px;
+    }
+
+    .hero-cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+
+    .hero-note {
+      font-size: 13px;
+      color: var(--ink-muted);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    /* Architectural Showcase Card in Hero */
+    .hero-showcase {
+      background: linear-gradient(155deg, var(--forest) 0%, var(--forest-dark) 100%);
+      color: var(--stone);
+      border-radius: var(--radius-lg);
+      padding: 26px;
+      position: relative;
+      box-shadow: var(--shadow-md);
+      overflow: hidden;
+    }
+
+    .hero-showcase::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image:
+        radial-gradient(circle at 88% 14%, rgba(196, 122, 52, 0.28), transparent 46%),
+        radial-gradient(circle at 12% 92%, rgba(246, 244, 239, 0.08), transparent 40%);
+      pointer-events: none;
+    }
+
+    .showcase-top {
+      position: relative;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 18px;
+      font-size: 12px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: rgba(246, 244, 239, 0.78);
+    }
+
+    .showcase-pill {
+      background-color: rgba(196, 122, 52, 0.22);
+      border: 1px solid rgba(196, 122, 52, 0.45);
+      color: #f6c99b;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-weight: 600;
+    }
+
+    .showcase-visual {
+      position: relative;
+      border-radius: var(--radius-md);
+      background-color: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      padding: 18px;
+      margin-bottom: 18px;
+    }
+
+    .showcase-visual svg {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .showcase-metrics {
+      position: relative;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+    }
+
+    .metric-box {
+      background-color: rgba(255, 255, 255, 0.07);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: var(--radius-sm);
+      padding: 12px;
+    }
+
+    .metric-val {
+      font-family: 'Fraunces', Georgia, serif;
+      font-size: 20px;
+      font-weight: 600;
+      color: #ffffff;
+      display: block;
+    }
+
+    .metric-label {
+      font-size: 11px;
+      color: rgba(246, 244, 239, 0.76);
+      display: block;
+      margin-top: 2px;
+    }
+
+    /* Trust Bar */
+    .trust-bar {
+      background-color: var(--forest);
+      color: var(--stone);
+      padding: 18px 0;
+    }
+
+    .trust-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 14px 32px;
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    .trust-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+    }
+
+    .trust-item svg {
+      color: var(--accent);
+      flex-shrink: 0;
+    }
+
+    /* Section Defaults */
+    .section {
+      padding: 72px 0;
+    }
+
+    .section-alt {
+      background-color: var(--stone-alt);
+    }
+
+    .section-head {
+      max-width: 660px;
+      margin-bottom: 40px;
+    }
+
+    .section-kicker {
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--accent);
+      margin-bottom: 10px;
+      display: block;
+    }
+
+    .section-head h2 {
+      font-size: clamp(28px, 4.2vw, 40px);
+      color: var(--forest);
+      margin-bottom: 12px;
+    }
+
+    .section-head p {
+      margin: 0;
+      color: var(--ink-muted);
+      font-size: 16px;
+    }
+
+    /* 6-Card Services Grid */
+    .services-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+
+    .service-card {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 26px;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+    }
+
+    .service-card:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-sm);
+      border-color: rgba(196, 122, 52, 0.45);
+    }
+
+    .service-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 12px;
+      background-color: var(--stone);
+      color: var(--forest);
+      display: grid;
+      place-items: center;
+      margin-bottom: 18px;
+      border: 1px solid var(--border);
+    }
+
+    .service-card h3 {
+      font-size: 21px;
+      color: var(--forest);
+      margin-bottom: 10px;
+    }
+
+    .service-card p {
+      margin: 0 0 18px;
+      font-size: 14.5px;
+      color: var(--ink-muted);
+      flex-grow: 1;
+    }
+
+    .service-link {
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--accent);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .service-link:hover {
+      color: var(--accent-hover);
+    }
+
+    /* 30-Second Project Estimate Calculator */
+    .calc-shell {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-md);
+      overflow: hidden;
+      display: grid;
+      grid-template-columns: 1fr;
+    }
+
+    .calc-inputs {
+      padding: 28px 24px;
+    }
+
+    .calc-step {
+      margin-bottom: 26px;
+    }
+
+    .calc-step:last-child {
+      margin-bottom: 0;
+    }
+
+    .step-label {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--forest);
+      margin-bottom: 12px;
+    }
+
+    .step-num {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background-color: var(--forest);
+      color: #ffffff;
+      font-size: 12px;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    .option-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    .option-btn {
+      text-align: left;
+      padding: 14px;
+      border-radius: var(--radius-sm);
+      border: 1.5px solid var(--border);
+      background-color: var(--stone);
+      color: var(--ink);
+      font-family: inherit;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+
+    .option-btn:hover {
+      border-color: var(--forest-soft);
+    }
+
+    .option-btn.active {
+      border-color: var(--forest);
+      background-color: #ebf2ee;
+      box-shadow: inset 0 0 0 1px var(--forest);
+    }
+
+    .option-title {
+      display: block;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--forest);
+    }
+
+    .option-sub {
+      display: block;
+      font-size: 12px;
+      color: var(--ink-muted);
+      margin-top: 3px;
+    }
+
+    .size-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+    }
+
+    .size-btn {
+      text-align: center;
+      padding: 14px 10px;
+      border-radius: var(--radius-sm);
+      border: 1.5px solid var(--border);
+      background-color: var(--stone);
+      font-family: inherit;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+
+    .size-btn:hover {
+      border-color: var(--forest-soft);
+    }
+
+    .size-btn.active {
+      border-color: var(--accent);
+      background-color: var(--accent-soft);
+      box-shadow: inset 0 0 0 1px var(--accent);
+    }
+
+    .size-name {
+      display: block;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--forest);
+    }
+
+    .size-scope {
+      display: block;
+      font-size: 11.5px;
+      color: var(--ink-muted);
+      margin-top: 3px;
+    }
+
+    .city-select {
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: var(--radius-sm);
+      border: 1.5px solid var(--border);
+      background-color: var(--stone);
+      font-family: inherit;
+      font-size: 14px;
+      color: var(--ink);
+      font-weight: 500;
+    }
+
+    .calc-result {
+      background-color: var(--forest);
+      color: var(--stone);
+      padding: 28px 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .result-kicker {
+      font-size: 11.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: #f3c18f;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    .result-price {
+      font-family: 'Fraunces', Georgia, serif;
+      font-size: clamp(32px, 5vw, 42px);
+      font-weight: 600;
+      color: #ffffff;
+      margin-bottom: 6px;
+    }
+
+    .result-meta {
+      font-size: 13.5px;
+      color: rgba(246, 244, 239, 0.82);
+      margin-bottom: 18px;
+    }
+
+    .result-list {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 22px;
+      display: grid;
+      gap: 8px;
+      font-size: 13.5px;
+      color: rgba(246, 244, 239, 0.9);
+    }
+
+    .result-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+    }
+
+    .result-list svg {
+      color: var(--accent);
+      flex-shrink: 0;
+      margin-top: 3px;
+    }
+
+    .quote-form {
+      background-color: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: var(--radius-md);
+      padding: 18px;
+    }
+
+    .quote-form h3 {
+      font-size: 18px;
+      color: #ffffff;
+      margin-bottom: 4px;
+    }
+
+    .quote-form .form-sub {
+      font-size: 12.5px;
+      color: rgba(246, 244, 239, 0.78);
+      margin: 0 0 14px;
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    .form-input {
+      width: 100%;
+      padding: 11px 13px;
+      border-radius: 10px;
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      background-color: rgba(18, 40, 31, 0.72);
+      color: #ffffff;
+      font-family: inherit;
+      font-size: 14px;
+    }
+
+    .form-input::placeholder {
+      color: rgba(246, 244, 239, 0.56);
+    }
+
+    .form-input:focus {
+      outline: 2px solid var(--accent);
+      border-color: transparent;
+    }
+
+    .form-submit {
+      width: 100%;
+      padding: 13px 18px;
+      font-size: 14.5px;
+    }
+
+    .quote-confirm {
+      display: none;
+      background-color: rgba(196, 122, 52, 0.18);
+      border: 1px solid rgba(243, 193, 143, 0.45);
+      border-radius: var(--radius-md);
+      padding: 18px;
+      color: #ffffff;
+    }
+
+    .quote-confirm.visible {
+      display: block;
+    }
+
+    .quote-confirm h3 {
+      font-size: 19px;
+      margin-bottom: 8px;
+      color: #ffffff;
+    }
+
+    .quote-confirm p {
+      margin: 0 0 12px;
+      font-size: 13.5px;
+      color: rgba(246, 244, 239, 0.9);
+    }
+
+    /* Why Us / Pillars */
+    .pillars-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+
+    .pillar-card {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 26px;
+    }
+
+    .pillar-num {
+      font-family: 'Fraunces', Georgia, serif;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--accent);
+      margin-bottom: 10px;
+      display: block;
+    }
+
+    .pillar-card h3 {
+      font-size: 20px;
+      color: var(--forest);
+      margin-bottom: 10px;
+    }
+
+    .pillar-card p {
+      margin: 0;
+      font-size: 14.5px;
+      color: var(--ink-muted);
+    }
+
+    /* Service Area Strip */
+    .area-strip {
+      background-color: var(--forest);
+      color: var(--stone);
+      padding: 56px 0;
+    }
+
+    .area-inner {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+      align-items: center;
+    }
+
+    .area-inner h2 {
+      font-size: clamp(26px, 4vw, 34px);
+      color: #ffffff;
+      margin-bottom: 8px;
+    }
+
+    .area-inner p {
+      margin: 0;
+      color: rgba(246, 244, 239, 0.8);
+      font-size: 15px;
+    }
+
+    .area-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .area-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 10px 16px;
+      border-radius: 999px;
+      background-color: rgba(255, 255, 255, 0.09);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      color: #ffffff;
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    .area-pill span {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background-color: var(--accent);
+    }
+
+    /* Footer */
+    .footer {
+      background-color: var(--forest-dark);
+      color: rgba(246, 244, 239, 0.82);
+      padding: 54px 0 28px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 32px;
+      padding-bottom: 36px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .footer h3 {
+      font-size: 17px;
+      color: #ffffff;
+      margin-bottom: 12px;
+    }
+
+    .footer p, .footer li {
+      font-size: 14px;
+      margin: 0;
+    }
+
+    .footer ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: grid;
+      gap: 8px;
+    }
+
+    .footer a:hover {
+      color: #f3c18f;
+    }
+
+    .footer-bottom {
+      padding-top: 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      font-size: 12.5px;
+      color: rgba(246, 244, 239, 0.65);
+    }
+
+    .navlabs-note {
+      display: inline-block;
+      padding: 6px 12px;
+      border-radius: 8px;
+      background-color: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      color: rgba(246, 244, 239, 0.85);
+    }
+
+    /* Responsive Breakpoints */
+    @media (min-width: 640px) {
+      .phone-text {
+        display: inline;
+      }
+
+      .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .form-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1.4fr 1fr 1fr;
+      }
+    }
+
+    @media (min-width: 960px) {
+      .nav-links {
+        display: flex;
+      }
+
+      .menu-toggle {
+        display: none;
+      }
+
+      .hero {
+        padding: 64px 0 76px;
+      }
+
+      .hero-grid {
+        grid-template-columns: 1.12fr 0.88fr;
+        gap: 48px;
+      }
+
+      .services-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+
+      .calc-shell {
+        grid-template-columns: 1.08fr 0.92fr;
+      }
+
+      .calc-inputs, .calc-result {
+        padding: 36px;
+      }
+
+      .pillars-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+
+      .area-inner {
+        grid-template-columns: 1fr 1.2fr;
+      }
+
+      .footer-bottom {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="preview-bar">
+    <span class="dot" aria-hidden="true"></span>
+    Website Redesign Preview prepared for <strong>Castro Family Landscaping</strong> by <strong>Navlabs</strong>
+  </div>
+
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Castro Family Landscaping Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 22v-9"></path>
+            <path d="M12 13C7.5 13 4 9.8 4 5.5c4.3 0 8 3.2 8 7.5z"></path>
+            <path d="M12 13c4.5 0 8-3.2 8-7.5-4.3 0-8 3.2-8 7.5z"></path>
+            <path d="M5 22h14"></path>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">Castro Family</span>
+          <span class="brand-sub">Landscaping | Austin, TX</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#services">Services</a>
+        <a href="#calculator">Estimate Calculator</a>
+        <a href="#why-us">Why Castro</a>
+        <a href="#areas">Service Areas</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="tel:5123376335" class="phone-link" aria-label="Call Castro Family Landscaping at (512) 337-6335">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+          </svg>
+          <span class="phone-text">(512) 337-6335</span>
+        </a>
+        <a href="#calculator" class="btn btn-primary btn-sm">Get Free Estimate</a>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobileDrawer">
+      <a href="#services">Services</a>
+      <a href="#calculator">30-Second Estimate Calculator</a>
+      <a href="#why-us">Why Castro Family</a>
+      <a href="#areas">Central Texas Service Areas</a>
+      <a href="tel:5123376335">Call (512) 337-6335</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">Family-Owned in Austin Since 2015</span>
+          <h1>Austin Landscaping, Hardscapes &amp; Drainage Built to Last</h1>
+          <p class="hero-lead">
+            From custom limestone patios and structural retaining walls to proper yard grading and fresh Texas sod, Castro Family Landscaping builds outdoor spaces engineered for Central Texas soil and weather.
+          </p>
+          <div class="hero-cta-row">
+            <a href="#calculator" class="btn btn-primary">Try 30-Second Estimate</a>
+            <a href="tel:5123376335" class="btn btn-outline">Call (512) 337-6335</a>
+          </div>
+          <div class="hero-note">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#c47a34" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="20 6 9 17 4 12"></polyline>
+            </svg>
+            <span>Free on-site walkthroughs across Austin, Round Rock, Cedar Park, Pflugerville, Manor &amp; Elgin.</span>
+          </div>
+        </div>
+
+        <div class="hero-showcase" aria-label="Central Texas Landscape Craftsmanship Overview">
+          <div class="showcase-top">
+            <span>Central Texas Outdoor Craft</span>
+            <span class="showcase-pill">Est. 2015</span>
+          </div>
+          <div class="showcase-visual">
+            <svg viewBox="0 0 420 220" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Stylized illustration of a terraced Austin limestone patio, retaining wall, and lush lawn">
+              <rect width="420" height="220" rx="12" fill="#173227"/>
+              <circle cx="348" cy="48" r="28" fill="#c47a34" fill-opacity="0.28"/>
+              <circle cx="348" cy="48" r="14" fill="#c47a34" fill-opacity="0.72"/>
+              <path d="M0 148C78 122 146 130 228 144C298 156 364 134 420 118V220H0V148Z" fill="#234838"/>
+              <path d="M0 170C84 156 172 164 256 176C328 186 382 174 420 166V220H0V170Z" fill="#2c5845"/>
+              <!-- Limestone Retaining Wall -->
+              <rect x="26" y="138" width="164" height="16" rx="3" fill="#e6dfd1"/>
+              <rect x="26" y="157" width="178" height="16" rx="3" fill="#d8cfbe"/>
+              <line x1="78" y1="138" x2="78" y2="154" stroke="#b9ae9a" stroke-width="2"/>
+              <line x1="132" y1="138" x2="132" y2="154" stroke="#b9ae9a" stroke-width="2"/>
+              <line x1="102" y1="157" x2="102" y2="173" stroke="#b9ae9a" stroke-width="2"/>
+              <line x1="158" y1="157" x2="158" y2="173" stroke="#b9ae9a" stroke-width="2"/>
+              <!-- Flagstone Patio Steps -->
+              <rect x="224" y="152" width="168" height="12" rx="3" fill="#c47a34" fill-opacity="0.88"/>
+              <rect x="238" y="168" width="144" height="14" rx="3" fill="#e6dfd1"/>
+              <rect x="256" y="186" width="114" height="14" rx="3" fill="#d8cfbe"/>
+              <!-- Native Live Oak Silhouette -->
+              <path d="M98 138V92" stroke="#d8cfbe" stroke-width="5" stroke-linecap="round"/>
+              <circle cx="84" cy="82" r="24" fill="#3a6f57"/>
+              <circle cx="112" cy="78" r="26" fill="#468267"/>
+              <circle cx="98" cy="64" r="22" fill="#539376"/>
+              <!-- Agave Accent -->
+              <path d="M210 152L202 126M210 152L210 120M210 152L219 126M210 152L194 134M210 152L226 134" stroke="#8fc0a7" stroke-width="3" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div class="showcase-metrics">
+            <div class="metric-box">
+              <span class="metric-val">10+ Yrs</span>
+              <span class="metric-label">Austin Experience</span>
+            </div>
+            <div class="metric-box">
+              <span class="metric-val">6 Cities</span>
+              <span class="metric-label">Central TX Area</span>
+            </div>
+            <div class="metric-box">
+              <span class="metric-val">30 Sec</span>
+              <span class="metric-label">Instant Ballpark</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust Bar -->
+    <div class="trust-bar" aria-label="Company Credentials">
+      <div class="container trust-grid">
+        <div class="trust-item">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+          </svg>
+          <span>Family-Owned Since 2015</span>
+        </div>
+        <div class="trust-item">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+            <circle cx="12" cy="10" r="3"></circle>
+          </svg>
+          <span>Austin, Round Rock &amp; Cedar Park</span>
+        </div>
+        <div class="trust-item">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="20 6 9 17 4 12"></polyline>
+          </svg>
+          <span>Licensed &amp; Insured</span>
+        </div>
+        <div class="trust-item">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="10"></circle>
+            <polyline points="12 6 12 12 16 14"></polyline>
+          </svg>
+          <span>Fast On-Site Estimates</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 6-Card Services Grid -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Our Services</span>
+          <h2>Complete Outdoor Construction &amp; Care</h2>
+          <p>Every yard in Central Texas has unique elevation, clay soil, and sun exposure. We handle both the heavy structural work and the finishing greenery under one family-run team.</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="3" width="8" height="8" rx="1.5"></rect>
+                <rect x="13" y="3" width="8" height="8" rx="1.5"></rect>
+                <rect x="3" y="13" width="8" height="8" rx="1.5"></rect>
+                <rect x="13" y="13" width="8" height="8" rx="1.5"></rect>
+              </svg>
+            </div>
+            <h3>Patios &amp; Hardscapes</h3>
+            <p>Flagstone patios, paver walkways, fire pits, and outdoor seating areas set on compacted limestone bases so they stay level for years.</p>
+            <a href="#calculator" class="service-link" data-pick-service="patio">Estimate patio project &rarr;</a>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path>
+              </svg>
+            </div>
+            <h3>Drainage &amp; Grading</h3>
+            <p>French drains, catch basins, downspout routing, and precision yard re-grading to protect your foundation from Austin flash rains.</p>
+            <a href="#calculator" class="service-link" data-pick-service="drainage">Estimate drainage project &rarr;</a>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="5" width="18" height="5" rx="1"></rect>
+                <rect x="3" y="10" width="9" height="5" rx="1"></rect>
+                <rect x="12" y="10" width="9" height="5" rx="1"></rect>
+                <rect x="3" y="15" width="18" height="5" rx="1"></rect>
+              </svg>
+            </div>
+            <h3>Retaining Walls</h3>
+            <p>Limestone block and segmental retaining walls engineered with proper gravel backfill and weep drainage to tame sloped backyards.</p>
+            <a href="#calculator" class="service-link" data-pick-service="wall">Estimate retaining wall &rarr;</a>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 19h16"></path>
+                <path d="M7 19c0-5 2-9 5-12"></path>
+                <path d="M12 19c0-6 2.5-10 6-12"></path>
+                <path d="M16 19c0-3.5 1.5-6.5 3.5-8"></path>
+                <path d="M5 19c0-3 1-5.5 2.5-7"></path>
+              </svg>
+            </div>
+            <h3>Sod Installation</h3>
+            <p>Old turf removal, fresh topsoil prep, and tight-seam installation of Zoysia, Bermuda, or St. Augustine sod ready to root quickly.</p>
+            <a href="#calculator" class="service-link" data-pick-service="sod">Estimate sod installation &rarr;</a>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22v-8"></path>
+                <path d="M12 14C7.5 14 4 10.5 4 6c4.5 0 8 3.5 8 8z"></path>
+                <path d="M12 14c4.5 0 8-3.5 8-8-4.5 0-8 3.5-8 8z"></path>
+              </svg>
+            </div>
+            <h3>Landscape Design</h3>
+            <p>Native Central Texas plantings, stone bed edging, xeriscaping, and river rock accents that boost curb appeal with lower water use.</p>
+            <a href="#calculator" class="service-link" data-pick-service="patio">Request design quote &rarr;</a>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="9" r="5"></circle>
+                <path d="M12 14v8"></path>
+                <path d="M9 22h6"></path>
+              </svg>
+            </div>
+            <h3>Tree &amp; Lawn Care</h3>
+            <p>Canopy trimming, storm cleanup, seasonal mulching, and dependable recurring lawn maintenance to keep your property sharp all year.</p>
+            <a href="#calculator" class="service-link" data-pick-service="sod">Schedule property walk &rarr;</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 30-Second Project Estimate Calculator -->
+    <section class="section section-alt" id="calculator">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Instant Ballpark Tool</span>
+          <h2>30-Second Project Estimate Calculator</h2>
+          <p>Select your project type and approximate size to see an honest Austin ballpark range right away, then request an exact on-site quote with zero obligation.</p>
+        </div>
+
+        <div class="calc-shell">
+          <div class="calc-inputs">
+            <div class="calc-step">
+              <div class="step-label">
+                <span class="step-num">1</span>
+                <span>Choose your primary project</span>
+              </div>
+              <div class="option-grid" id="serviceOptions" role="group" aria-label="Project Service Type">
+                <button type="button" class="option-btn active" data-service="patio">
+                  <span class="option-title">Patio &amp; Hardscape</span>
+                  <span class="option-sub">Flagstone, pavers, seating</span>
+                </button>
+                <button type="button" class="option-btn" data-service="sod">
+                  <span class="option-title">Sod Installation</span>
+                  <span class="option-sub">Zoysia, Bermuda, St. Augustine</span>
+                </button>
+                <button type="button" class="option-btn" data-service="wall">
+                  <span class="option-title">Retaining Wall</span>
+                  <span class="option-sub">Limestone or structural block</span>
+                </button>
+                <button type="button" class="option-btn" data-service="drainage">
+                  <span class="option-title">Drainage &amp; Grading</span>
+                  <span class="option-sub">French drains &amp; slope fixes</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="calc-step">
+              <div class="step-label">
+                <span class="step-num">2</span>
+                <span>Select yard or project size</span>
+              </div>
+              <div class="size-grid" id="sizeOptions" role="group" aria-label="Project Size">
+                <button type="button" class="size-btn" data-size="small">
+                  <span class="size-name">Small</span>
+                  <span class="size-scope" id="scopeSmall">150 to 250 sq ft</span>
+                </button>
+                <button type="button" class="size-btn active" data-size="medium">
+                  <span class="size-name">Medium</span>
+                  <span class="size-scope" id="scopeMedium">250 to 450 sq ft</span>
+                </button>
+                <button type="button" class="size-btn" data-size="large">
+                  <span class="size-name">Large</span>
+                  <span class="size-scope" id="scopeLarge">450 to 800+ sq ft</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="calc-step">
+              <div class="step-label">
+                <span class="step-num">3</span>
+                <span>Where is your property located?</span>
+              </div>
+              <select id="citySelect" class="city-select" aria-label="Property City">
+                <option value="Austin">Austin, TX</option>
+                <option value="Round Rock">Round Rock, TX</option>
+                <option value="Cedar Park">Cedar Park, TX</option>
+                <option value="Pflugerville">Pflugerville, TX</option>
+                <option value="Manor">Manor, TX</option>
+                <option value="Elgin">Elgin, TX</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="calc-result">
+            <div>
+              <div class="result-kicker" id="resultKicker">Estimated Ballpark | Patio &amp; Hardscape (Medium)</div>
+              <div class="result-price" id="resultPrice">$6,500 - $11,500</div>
+              <div class="result-meta" id="resultTimeline">Typical install time: 3 to 5 days | Austin area</div>
+
+              <ul class="result-list" id="resultIncludes">
+                <li>
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Excavation, compacted crushed limestone base, and leveling</span>
+                </li>
+                <li>
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Material delivery, clean stone cutting, and polymeric sand</span>
+                </li>
+                <li>
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Full haul-off and site cleanup after completion</span>
+                </li>
+              </ul>
+            </div>
+
+            <form class="quote-form" id="quoteForm">
+              <h3>Request Exact On-Site Quote</h3>
+              <p class="form-sub">Lock in a free walkthrough with exact measurements and material options.</p>
+              <div class="form-grid">
+                <input type="text" class="form-input" id="leadName" name="name" placeholder="Your Name" required>
+                <input type="tel" class="form-input" id="leadPhone" name="phone" placeholder="Phone Number" required>
+              </div>
+              <div style="margin-bottom: 12px;">
+                <input type="email" class="form-input" id="leadEmail" name="email" placeholder="Email Address (optional)">
+              </div>
+              <button type="submit" class="btn btn-primary form-submit">Request Exact On-Site Quote</button>
+            </form>
+
+            <div class="quote-confirm" id="quoteConfirm" role="status" aria-live="polite">
+              <h3>Quote Request Received</h3>
+              <p id="confirmSummary"></p>
+              <p style="margin-bottom: 14px;">Need to talk sooner? Call us directly at <a href="tel:5123376335" style="text-decoration: underline; color: #f3c18f;">(512) 337-6335</a>.</p>
+              <button type="button" class="btn btn-outline btn-sm" id="resetQuoteBtn" style="border-color: rgba(255,255,255,0.4); color: #ffffff;">Estimate Another Project</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Castro Family Landscaping -->
+    <section class="section" id="why-us">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Why Homeowners Choose Us</span>
+          <h2>Built for Central Texas Soil, Backed by Our Family Name</h2>
+          <p>We do not cut corners on base prep or drainage, because our reputation in Austin has been built yard by yard since 2015.</p>
+        </div>
+
+        <div class="pillars-grid">
+          <div class="pillar-card">
+            <span class="pillar-num">01 / ENGINEERING</span>
+            <h3>Proper Prep Underneath</h3>
+            <p>Austin clay expands and shifts. We excavate to proper depth, compact limestone base in lifts, and route runoff away from slabs before laying a single stone or pallet of sod.</p>
+          </div>
+          <div class="pillar-card">
+            <span class="pillar-num">02 / ACCOUNTABILITY</span>
+            <h3>Direct Family Crew</h3>
+            <p>You speak directly with the people planning and building your yard. No mystery sub-crews, clear daily progress, and a spotless clean-up before we wrap.</p>
+          </div>
+          <div class="pillar-card">
+            <span class="pillar-num">03 / CLARITY</span>
+            <h3>Straightforward Pricing</h3>
+            <p>Start with our honest ballpark calculator online, then get a written itemized quote after our free on-site walk so there are zero surprise add-ons.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Service Area Strip -->
+    <section class="area-strip" id="areas">
+      <div class="container area-inner">
+        <div>
+          <span class="section-kicker" style="color: #f3c18f;">Central Texas Coverage</span>
+          <h2>Proudly Serving Greater Austin</h2>
+          <p>Residential and commercial landscaping, hardscaping, and drainage crews working daily across six Central Texas communities.</p>
+        </div>
+        <div class="area-pills" aria-label="Cities Served">
+          <span class="area-pill"><span></span>Austin</span>
+          <span class="area-pill"><span></span>Pflugerville</span>
+          <span class="area-pill"><span></span>Round Rock</span>
+          <span class="area-pill"><span></span>Cedar Park</span>
+          <span class="area-pill"><span></span>Manor</span>
+          <span class="area-pill"><span></span>Elgin</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>Castro Family Landscaping</h3>
+          <p style="max-width: 340px; margin-bottom: 14px;">
+            Family-owned Austin landscaping, hardscape construction, drainage, and lawn care serving Central Texas homeowners since 2015.
+          </p>
+          <p><a href="tel:5123376335" style="color: #ffffff; font-weight: 700;">(512) 337-6335</a></p>
+          <p><a href="mailto:admin@ctxlandscaping.com" style="color: #f3c18f;">admin@ctxlandscaping.com</a></p>
+        </div>
+
+        <div>
+          <h3>Core Services</h3>
+          <ul>
+            <li><a href="#services">Patios &amp; Hardscapes</a></li>
+            <li><a href="#services">Drainage &amp; Grading</a></li>
+            <li><a href="#services">Retaining Walls</a></li>
+            <li><a href="#services">Sod Installation</a></li>
+            <li><a href="#services">Landscape Design &amp; Tree Care</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3>Service Areas</h3>
+          <ul>
+            <li>Austin, TX</li>
+            <li>Round Rock &amp; Cedar Park</li>
+            <li>Pflugerville, Manor &amp; Elgin</li>
+            <li><a href="#calculator" style="color: #f3c18f; font-weight: 600;">Get a 30-Second Estimate &rarr;</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2015-2026 Castro Family Landscaping | Austin, TX</span>
+        <span class="navlabs-note">Redesign concept by Navlabs - $950 one-time to launch on ctxlandscaping.com + $150/mo optional care</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var PRICING = {
+        patio: {
+          label: 'Patio & Hardscape',
+          scopes: {
+            small: '150 to 250 sq ft',
+            medium: '250 to 450 sq ft',
+            large: '450 to 800+ sq ft'
+          },
+          ranges: {
+            small: '$3,800 - $6,500',
+            medium: '$6,500 - $11,500',
+            large: '$11,500 - $21,000'
+          },
+          timelines: {
+            small: '2 to 3 days',
+            medium: '3 to 5 days',
+            large: '5 to 8 days'
+          },
+          includes: [
+            'Excavation, compacted crushed limestone base, and leveling',
+            'Material delivery, clean stone cutting, and polymeric sand',
+            'Full haul-off and site cleanup after completion'
+          ]
+        },
+        sod: {
+          label: 'Sod Installation',
+          scopes: {
+            small: 'Up to 1,200 sq ft',
+            medium: '1,200 to 3,000 sq ft',
+            large: '3,000 to 6,000+ sq ft'
+          },
+          ranges: {
+            small: '$1,400 - $2,400',
+            medium: '$2,400 - $5,200',
+            large: '$5,200 - $9,800'
+          },
+          timelines: {
+            small: '1 day',
+            medium: '1 to 2 days',
+            large: '2 to 3 days'
+          },
+          includes: [
+            'Old turf and weed removal plus fresh topsoil grading',
+            'Fresh Texas-grown Zoysia, Bermuda, or St. Augustine pallets',
+            'Tight-seam laying, lawn rolling, and starter watering guide'
+          ]
+        },
+        wall: {
+          label: 'Retaining Wall',
+          scopes: {
+            small: '20 to 35 linear ft',
+            medium: '35 to 65 linear ft',
+            large: '65 to 110+ linear ft'
+          },
+          ranges: {
+            small: '$3,200 - $5,800',
+            medium: '$5,800 - $10,800',
+            large: '$10,800 - $19,500'
+          },
+          timelines: {
+            small: '2 to 3 days',
+            medium: '3 to 5 days',
+            large: '5 to 7 days'
+          },
+          includes: [
+            'Trench footing with compacted road-base foundation',
+            'Austin limestone or structural block wall construction',
+            'Perforated drainage pipe and washed gravel backfill'
+          ]
+        },
+        drainage: {
+          label: 'Drainage & Grading',
+          scopes: {
+            small: 'Single zone / 40-70 ft',
+            medium: 'Side + backyard / 70-140 ft',
+            large: 'Full yard re-grade + drains'
+          },
+          ranges: {
+            small: '$1,800 - $3,400',
+            medium: '$3,400 - $6,400',
+            large: '$6,400 - $11,500'
+          },
+          timelines: {
+            small: '1 to 2 days',
+            medium: '2 to 3 days',
+            large: '3 to 5 days'
+          },
+          includes: [
+            'Laser slope check and foundation water-flow assessment',
+            'Heavy-duty French drains, catch basins, and pop-up emitters',
+            'Washed gravel, filter fabric, and neat turf restoration'
+          ]
+        }
+      };
+
+      var state = {
+        service: 'patio',
+        size: 'medium',
+        city: 'Austin'
+      };
+
+      var serviceBtns = document.querySelectorAll('#serviceOptions .option-btn');
+      var sizeBtns = document.querySelectorAll('#sizeOptions .size-btn');
+      var citySelect = document.getElementById('citySelect');
+      var scopeSmall = document.getElementById('scopeSmall');
+      var scopeMedium = document.getElementById('scopeMedium');
+      var scopeLarge = document.getElementById('scopeLarge');
+      var resultKicker = document.getElementById('resultKicker');
+      var resultPrice = document.getElementById('resultPrice');
+      var resultTimeline = document.getElementById('resultTimeline');
+      var resultIncludes = document.getElementById('resultIncludes');
+      var quoteForm = document.getElementById('quoteForm');
+      var quoteConfirm = document.getElementById('quoteConfirm');
+      var confirmSummary = document.getElementById('confirmSummary');
+      var resetQuoteBtn = document.getElementById('resetQuoteBtn');
+
+      function capitalize(str) {
+        return str.charAt(0).toUpperCase() + str.slice(1);
+      }
+
+      function renderCalculator() {
+        var cfg = PRICING[state.service];
+        scopeSmall.textContent = cfg.scopes.small;
+        scopeMedium.textContent = cfg.scopes.medium;
+        scopeLarge.textContent = cfg.scopes.large;
+
+        resultKicker.textContent = 'Estimated Ballpark | ' + cfg.label + ' (' + capitalize(state.size) + ')';
+        resultPrice.textContent = cfg.ranges[state.size];
+        resultTimeline.textContent = 'Typical install time: ' + cfg.timelines[state.size] + ' | ' + state.city + ', TX';
+
+        resultIncludes.innerHTML = cfg.includes.map(function (item) {
+          return '<li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg><span>' + item + '</span></li>';
+        }).join('');
+
+        serviceBtns.forEach(function (btn) {
+          btn.classList.toggle('active', btn.getAttribute('data-service') === state.service);
+        });
+        sizeBtns.forEach(function (btn) {
+          btn.classList.toggle('active', btn.getAttribute('data-size') === state.size);
+        });
+      }
+
+      serviceBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          state.service = btn.getAttribute('data-service');
+          renderCalculator();
+        });
+      });
+
+      sizeBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          state.size = btn.getAttribute('data-size');
+          renderCalculator();
+        });
+      });
+
+      citySelect.addEventListener('change', function () {
+        state.city = citySelect.value;
+        renderCalculator();
+      });
+
+      document.querySelectorAll('[data-pick-service]').forEach(function (link) {
+        link.addEventListener('click', function () {
+          var picked = link.getAttribute('data-pick-service');
+          if (PRICING[picked]) {
+            state.service = picked;
+            renderCalculator();
+          }
+        });
+      });
+
+      quoteForm.addEventListener('submit', function (e) {
+        e.preventDefault();
+        var name = document.getElementById('leadName').value.trim();
+        var phone = document.getElementById('leadPhone').value.trim();
+        var cfg = PRICING[state.service];
+        confirmSummary.textContent = 'Thanks, ' + name + '. We logged your ' + cfg.label + ' (' + capitalize(state.size) + ', ballpark ' + cfg.ranges[state.size] + ') inquiry in ' + state.city + '. Our team will reach out to ' + phone + ' to schedule your free on-site walkthrough.';
+        quoteForm.style.display = 'none';
+        quoteConfirm.classList.add('visible');
+      });
+
+      resetQuoteBtn.addEventListener('click', function () {
+        quoteForm.reset();
+        quoteForm.style.display = 'block';
+        quoteConfirm.classList.remove('visible');
+      });
+
+      // Mobile menu toggle
+      var menuToggle = document.getElementById('menuToggle');
+      var mobileDrawer = document.getElementById('mobileDrawer');
+      menuToggle.addEventListener('click', function () {
+        var isOpen = mobileDrawer.classList.toggle('open');
+        menuToggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      });
+      mobileDrawer.querySelectorAll('a').forEach(function (a) {
+        a.addEventListener('click', function () {
+          mobileDrawer.classList.remove('open');
+          menuToggle.setAttribute('aria-expanded', 'false');
+        });
+      });
+
+      renderCalculator();
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,1627 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Il Porcino | Authentic Neighborhood Italian in Muswell Hill, N8</title>
+  <meta name="description" content="Il Porcino at 179 Priory Road, Muswell Hill, London N8 8NB. Authentic neighborhood Italian dining, fresh pasta, seasonal secondi, Italian wines, and private dining.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --espresso: #1f1916;
+      --espresso-soft: #2e2521;
+      --cream: #faf6f0;
+      --cream-warm: #f2eadf;
+      --cream-card: #fffdf9;
+      --olive: #4a5d3f;
+      --olive-light: #edf1ea;
+      --terracotta: #a8442a;
+      --terracotta-dark: #8c351e;
+      --terracotta-soft: #f7e9e4;
+      --ink: #2c2420;
+      --muted: #6e625b;
+      --border: #e4d9cc;
+      --radius-sm: 8px;
+      --radius-md: 14px;
+      --radius-lg: 22px;
+      --shadow-soft: 0 12px 32px rgba(31, 25, 22, 0.07);
+      --shadow-card: 0 4px 18px rgba(31, 25, 22, 0.05);
+      --font-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+      --font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font-sans);
+      background-color: var(--cream);
+      color: var(--ink);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button, input, select, textarea {
+      font-family: inherit;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Top Preview Banner */
+    .preview-bar {
+      background-color: var(--espresso);
+      color: #e6dcd2;
+      font-size: 0.78rem;
+      letter-spacing: 0.02em;
+      text-align: center;
+      padding: 9px 16px;
+      border-bottom: 1px solid rgba(250, 246, 240, 0.12);
+    }
+
+    .preview-bar strong {
+      color: #faf6f0;
+      font-weight: 600;
+    }
+
+    /* Sticky Navbar */
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(250, 246, 240, 0.94);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .navbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      min-height: 68px;
+    }
+
+    .brand {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.05;
+    }
+
+    .brand-name {
+      font-family: var(--font-serif);
+      font-size: 1.7rem;
+      font-weight: 700;
+      color: var(--espresso);
+      letter-spacing: 0.01em;
+    }
+
+    .brand-sub {
+      font-size: 0.68rem;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: var(--olive);
+      font-weight: 600;
+      margin-top: 2px;
+    }
+
+    .nav-links {
+      display: none;
+      align-items: center;
+      gap: 28px;
+      font-size: 0.92rem;
+      font-weight: 500;
+      color: var(--ink);
+    }
+
+    .nav-links a {
+      position: relative;
+      padding: 4px 0;
+      transition: color 0.2s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--terracotta);
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .nav-phone-pill {
+      display: none;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--espresso);
+      padding: 8px 12px;
+      border-radius: 999px;
+      background: var(--cream-warm);
+      border: 1px solid var(--border);
+      transition: background 0.2s ease;
+    }
+
+    .nav-phone-pill:hover {
+      background: #e9dfd1;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 11px 18px;
+      border-radius: 999px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: transform 0.15s ease, background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+      white-space: nowrap;
+    }
+
+    .btn:active {
+      transform: translateY(1px);
+    }
+
+    .btn-primary {
+      background-color: var(--terracotta);
+      color: #fffdf9;
+    }
+
+    .btn-primary:hover {
+      background-color: var(--terracotta-dark);
+    }
+
+    .btn-outline {
+      background-color: transparent;
+      border-color: var(--espresso);
+      color: var(--espresso);
+    }
+
+    .btn-outline:hover {
+      background-color: var(--espresso);
+      color: var(--cream);
+    }
+
+    .btn-light {
+      background-color: var(--cream);
+      color: var(--espresso);
+    }
+
+    .btn-light:hover {
+      background-color: #efe5d8;
+    }
+
+    /* Mobile Quick Links Bar */
+    .mobile-subnav {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding: 0 20px 10px;
+      scrollbar-width: none;
+    }
+
+    .mobile-subnav::-webkit-scrollbar {
+      display: none;
+    }
+
+    .mobile-subnav a {
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--espresso);
+      background: var(--cream-warm);
+      border: 1px solid var(--border);
+      padding: 6px 12px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    /* Hero Section */
+    .hero {
+      position: relative;
+      background:
+        radial-gradient(circle at 85% 20%, rgba(168, 68, 42, 0.22), transparent 46%),
+        radial-gradient(circle at 12% 88%, rgba(74, 93, 63, 0.26), transparent 48%),
+        linear-gradient(145deg, #1f1916 0%, #2a211d 55%, #1d1714 100%);
+      color: var(--cream);
+      padding: 52px 0 46px;
+      overflow: hidden;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 32px;
+      align-items: center;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: #e4bfa8;
+      font-weight: 600;
+      margin-bottom: 14px;
+    }
+
+    .eyebrow-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background-color: var(--terracotta);
+    }
+
+    .hero h1 {
+      font-family: var(--font-serif);
+      font-size: clamp(2.35rem, 6.2vw, 3.85rem);
+      font-weight: 600;
+      line-height: 1.07;
+      margin: 0 0 18px;
+      color: #fffaf2;
+    }
+
+    .hero h1 em {
+      font-style: italic;
+      color: #e7c7ae;
+      font-weight: 500;
+    }
+
+    .hero-lead {
+      font-size: 1.02rem;
+      color: #ddd2c6;
+      max-width: 560px;
+      margin: 0 0 26px;
+    }
+
+    .hero-cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 28px;
+    }
+
+    .hero-meta-strip {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+      padding-top: 22px;
+      border-top: 1px solid rgba(250, 246, 240, 0.14);
+    }
+
+    .hero-meta-item span {
+      display: block;
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: #b8aba0;
+      margin-bottom: 3px;
+    }
+
+    .hero-meta-item strong {
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: #faf6f0;
+    }
+
+    .hero-editorial-card {
+      background: rgba(250, 246, 240, 0.06);
+      border: 1px solid rgba(250, 246, 240, 0.14);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+    }
+
+    .card-kicker {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.15em;
+      color: #c7d4be;
+      font-weight: 600;
+      margin-bottom: 10px;
+    }
+
+    .hero-editorial-card h2 {
+      font-family: var(--font-serif);
+      font-size: 1.75rem;
+      font-weight: 600;
+      margin: 0 0 10px;
+      color: #fffaf2;
+      line-height: 1.15;
+    }
+
+    .hero-editorial-card p {
+      margin: 0 0 18px;
+      font-size: 0.92rem;
+      color: #d6cabf;
+    }
+
+    .highlight-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      gap: 10px;
+    }
+
+    .highlight-list li {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      padding-bottom: 10px;
+      border-bottom: 1px dashed rgba(250, 246, 240, 0.16);
+      font-size: 0.9rem;
+    }
+
+    .highlight-list li:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .highlight-list .dish-name {
+      font-family: var(--font-serif);
+      font-size: 1.15rem;
+      color: #fffaf2;
+    }
+
+    .highlight-list .dish-note {
+      font-size: 0.78rem;
+      color: #c2b5a8;
+    }
+
+    /* Section Defaults */
+    section {
+      padding: 58px 0;
+    }
+
+    .section-head {
+      margin-bottom: 28px;
+    }
+
+    .section-kicker {
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: var(--olive);
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    .section-title {
+      font-family: var(--font-serif);
+      font-size: clamp(2rem, 4.5vw, 2.85rem);
+      font-weight: 600;
+      color: var(--espresso);
+      margin: 0 0 10px;
+      line-height: 1.1;
+    }
+
+    .section-subtitle {
+      margin: 0;
+      color: var(--muted);
+      max-width: 640px;
+      font-size: 0.97rem;
+    }
+
+    /* Digital Menu Section */
+    .menu-section {
+      background-color: var(--cream);
+    }
+
+    .sample-notice {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      background-color: var(--olive-light);
+      border: 1px solid #d5dfd0;
+      color: #2f3e27;
+      border-radius: var(--radius-md);
+      padding: 12px 16px;
+      font-size: 0.85rem;
+      margin-bottom: 24px;
+    }
+
+    .sample-notice-badge {
+      background-color: var(--olive);
+      color: #fffdf9;
+      font-size: 0.7rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      padding: 3px 8px;
+      border-radius: 999px;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .menu-controls {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      margin-bottom: 24px;
+    }
+
+    .category-tabs {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding-bottom: 4px;
+      scrollbar-width: none;
+    }
+
+    .category-tabs::-webkit-scrollbar {
+      display: none;
+    }
+
+    .cat-tab {
+      appearance: none;
+      border: 1px solid var(--border);
+      background-color: var(--cream-card);
+      color: var(--espresso);
+      padding: 10px 16px;
+      border-radius: 999px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: all 0.18s ease;
+    }
+
+    .cat-tab:hover {
+      border-color: var(--terracotta);
+      color: var(--terracotta);
+    }
+
+    .cat-tab.active {
+      background-color: var(--espresso);
+      border-color: var(--espresso);
+      color: var(--cream);
+    }
+
+    .filter-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .diet-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .diet-pill {
+      appearance: none;
+      border: 1px solid var(--border);
+      background-color: transparent;
+      color: var(--muted);
+      padding: 6px 13px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+
+    .diet-pill:hover {
+      border-color: var(--olive);
+      color: var(--olive);
+    }
+
+    .diet-pill.active {
+      background-color: var(--olive);
+      border-color: var(--olive);
+      color: #fffdf9;
+    }
+
+    .menu-count {
+      font-size: 0.82rem;
+      color: var(--muted);
+      font-weight: 500;
+    }
+
+    .menu-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+
+    .dish-card {
+      background-color: var(--cream-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 18px 20px;
+      box-shadow: var(--shadow-card);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 10px;
+      transition: border-color 0.2s ease, transform 0.18s ease;
+    }
+
+    .dish-card:hover {
+      border-color: #cfbda9;
+      transform: translateY(-2px);
+    }
+
+    .dish-top {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .dish-title {
+      font-family: var(--font-serif);
+      font-size: 1.38rem;
+      font-weight: 700;
+      color: var(--espresso);
+      margin: 0;
+      line-height: 1.18;
+    }
+
+    .dish-price {
+      font-weight: 700;
+      font-size: 0.98rem;
+      color: var(--terracotta);
+      white-space: nowrap;
+    }
+
+    .dish-desc {
+      margin: 0;
+      font-size: 0.9rem;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+
+    .dish-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 2px;
+    }
+
+    .tag {
+      font-size: 0.72rem;
+      font-weight: 600;
+      padding: 3px 9px;
+      border-radius: 999px;
+      letter-spacing: 0.02em;
+    }
+
+    .tag-v {
+      background-color: var(--olive-light);
+      color: var(--olive);
+    }
+
+    .tag-gf {
+      background-color: var(--terracotta-soft);
+      color: var(--terracotta-dark);
+    }
+
+    .tag-house {
+      background-color: var(--cream-warm);
+      color: var(--espresso);
+    }
+
+    .menu-empty {
+      background-color: var(--cream-card);
+      border: 1px dashed var(--border);
+      border-radius: var(--radius-md);
+      padding: 28px 20px;
+      text-align: center;
+      color: var(--muted);
+    }
+
+    /* Private Dining & Neighborhood Story */
+    .story-section {
+      background-color: var(--cream-warm);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .story-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+    }
+
+    .feature-card {
+      background-color: var(--cream-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 24px;
+      box-shadow: var(--shadow-card);
+    }
+
+    .feature-card h3 {
+      font-family: var(--font-serif);
+      font-size: 1.55rem;
+      margin: 0 0 8px;
+      color: var(--espresso);
+    }
+
+    .feature-card p {
+      margin: 0;
+      font-size: 0.93rem;
+      color: var(--muted);
+    }
+
+    /* Reservation & Private Dining Section */
+    .booking-section {
+      background-color: var(--cream);
+    }
+
+    .booking-wrap {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 28px;
+      align-items: start;
+    }
+
+    .booking-panel {
+      background-color: var(--cream-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+      box-shadow: var(--shadow-soft);
+    }
+
+    .mode-switch {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      background-color: var(--cream-warm);
+      padding: 5px;
+      border-radius: 999px;
+      margin-bottom: 22px;
+    }
+
+    .mode-btn {
+      appearance: none;
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      font-weight: 600;
+      font-size: 0.88rem;
+      padding: 10px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+
+    .mode-btn.active {
+      background-color: var(--espresso);
+      color: var(--cream);
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+
+    .field {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .field label {
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--espresso);
+    }
+
+    .field input,
+    .field select,
+    .field textarea {
+      width: 100%;
+      padding: 11px 13px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      background-color: #ffffff;
+      color: var(--ink);
+      font-size: 0.94rem;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .field input:focus,
+    .field select:focus,
+    .field textarea:focus {
+      outline: none;
+      border-color: var(--terracotta);
+      box-shadow: 0 0 0 3px rgba(168, 68, 42, 0.12);
+    }
+
+    .time-slots {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .time-slot {
+      appearance: none;
+      border: 1px solid var(--border);
+      background: var(--cream);
+      color: var(--espresso);
+      padding: 7px 12px;
+      border-radius: 8px;
+      font-size: 0.84rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .time-slot.active {
+      background-color: var(--terracotta);
+      border-color: var(--terracotta);
+      color: #fffdf9;
+    }
+
+    .confirmation-box {
+      display: none;
+      margin-top: 18px;
+      background-color: var(--olive-light);
+      border: 1px solid #c9d8c1;
+      border-radius: var(--radius-md);
+      padding: 18px;
+      color: #24331d;
+    }
+
+    .confirmation-box.visible {
+      display: block;
+    }
+
+    .confirmation-box h4 {
+      font-family: var(--font-serif);
+      font-size: 1.45rem;
+      margin: 0 0 6px;
+      color: var(--espresso);
+    }
+
+    .confirmation-box p {
+      margin: 0 0 10px;
+      font-size: 0.9rem;
+    }
+
+    .confirmation-box p:last-child {
+      margin-bottom: 0;
+    }
+
+    .info-sidebar {
+      background-color: var(--espresso);
+      color: var(--cream);
+      border-radius: var(--radius-lg);
+      padding: 26px;
+    }
+
+    .info-sidebar h3 {
+      font-family: var(--font-serif);
+      font-size: 1.85rem;
+      margin: 0 0 12px;
+      color: #fffaf2;
+    }
+
+    .info-sidebar p {
+      margin: 0 0 18px;
+      font-size: 0.92rem;
+      color: #d6cabf;
+    }
+
+    .info-list {
+      list-style: none;
+      margin: 0 0 22px;
+      padding: 0;
+      display: grid;
+      gap: 14px;
+    }
+
+    .info-list li {
+      border-bottom: 1px solid rgba(250, 246, 240, 0.12);
+      padding-bottom: 12px;
+    }
+
+    .info-list li:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .info-label {
+      display: block;
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: #c2b5a8;
+      margin-bottom: 3px;
+    }
+
+    .info-value {
+      font-size: 0.95rem;
+      color: #fffaf2;
+      font-weight: 500;
+    }
+
+    .info-value a {
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    /* Footer */
+    footer {
+      background-color: #171210;
+      color: #d6cabf;
+      padding: 44px 0 32px;
+      border-top: 1px solid rgba(250, 246, 240, 0.1);
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+      padding-bottom: 28px;
+      border-bottom: 1px solid rgba(250, 246, 240, 0.12);
+    }
+
+    .footer-brand {
+      font-family: var(--font-serif);
+      font-size: 1.85rem;
+      color: #fffaf2;
+      font-weight: 700;
+      margin: 0 0 6px;
+    }
+
+    .footer-col h4 {
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      letter-spacing: 0.15em;
+      color: #e4bfa8;
+      margin: 0 0 10px;
+    }
+
+    .footer-col p {
+      margin: 0 0 6px;
+      font-size: 0.9rem;
+    }
+
+    .footer-bottom {
+      padding-top: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      font-size: 0.82rem;
+      color: #a89b90;
+    }
+
+    .navlabs-note {
+      color: #d9cfc4;
+      background: rgba(250, 246, 240, 0.06);
+      border: 1px solid rgba(250, 246, 240, 0.12);
+      padding: 10px 14px;
+      border-radius: var(--radius-sm);
+      font-size: 0.8rem;
+    }
+
+    /* Responsive Breakpoints */
+    @media (min-width: 720px) {
+      .nav-links {
+        display: flex;
+      }
+
+      .nav-phone-pill {
+        display: inline-flex;
+      }
+
+      .mobile-subnav {
+        display: none;
+      }
+
+      .hero {
+        padding: 74px 0 68px;
+      }
+
+      .hero-grid {
+        grid-template-columns: 1.2fr 0.85fr;
+        gap: 44px;
+      }
+
+      .hero-meta-strip {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+
+      .menu-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px;
+      }
+
+      .story-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+
+      .booking-wrap {
+        grid-template-columns: 1.25fr 0.85fr;
+      }
+
+      .form-grid.two-col {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .footer-grid {
+        grid-template-columns: 1.3fr 1fr 1fr;
+      }
+
+      .footer-bottom {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="preview-bar">
+    Website &amp; Mobile Menu Preview prepared for <strong>Il Porcino</strong> by <strong>Navlabs</strong>
+  </div>
+
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a href="#top" class="brand" aria-label="Il Porcino Home">
+        <span class="brand-name">Il Porcino</span>
+        <span class="brand-sub">Muswell Hill &middot; N8</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#menu">View Menu</a>
+        <a href="#private-dining">Private Dining</a>
+        <a href="#reserve">Book a Table</a>
+        <a href="#visit">Visit Us</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="tel:+442046192189" class="nav-phone-pill">+44 20 4619 2189</a>
+        <a href="#reserve" class="btn btn-primary">Reserve a Table</a>
+      </div>
+    </div>
+
+    <div class="mobile-subnav" aria-label="Quick Mobile Navigation">
+      <a href="#menu">View Menu</a>
+      <a href="#private-dining">Private Dining</a>
+      <a href="tel:+442046192189">Call +44 20 4619 2189</a>
+      <a href="#visit">179 Priory Road</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            Independent Neighborhood Trattoria &middot; North London
+          </div>
+          <h1>Authentic Neighborhood Italian in the Heart of <em>Muswell Hill</em> - 179 Priory Road, N8</h1>
+          <p class="hero-lead">
+            Seasonal Italian cooking, fresh pasta made with care, and relaxed hospitality for weeknight suppers, Sunday family lunches, and celebratory evenings on Priory Road.
+          </p>
+          <div class="hero-cta-row">
+            <a href="#menu" class="btn btn-primary">Explore Tappable Menu</a>
+            <a href="#reserve" class="btn btn-light">Reserve a Table</a>
+          </div>
+          <div class="hero-meta-strip">
+            <div class="hero-meta-item">
+              <span>Address</span>
+              <strong>179 Priory Road, N8 8NB</strong>
+            </div>
+            <div class="hero-meta-item">
+              <span>Direct Bookings</span>
+              <strong><a href="tel:+442046192189">+44 20 4619 2189</a></strong>
+            </div>
+            <div class="hero-meta-item">
+              <span>Hospitality</span>
+              <strong>Walk-ins &amp; Group Tables</strong>
+            </div>
+          </div>
+        </div>
+
+        <aside class="hero-editorial-card" aria-label="Evening Highlights">
+          <div class="card-kicker">From Our Kitchen</div>
+          <h2>Warm Plates &amp; Classic Regional Flavours</h2>
+          <p>Browse our full mobile-friendly menu below without downloading or zooming into PDF files.</p>
+          <ul class="highlight-list">
+            <li>
+              <span class="dish-name">Tagliatelle ai Funghi Porcini</span>
+              <span class="dish-note">House favourite</span>
+            </li>
+            <li>
+              <span class="dish-name">Burrata di Puglia &amp; Datterini</span>
+              <span class="dish-note">Vegetarian</span>
+            </li>
+            <li>
+              <span class="dish-name">Branzino alla Griglia</span>
+              <span class="dish-note">GF Option</span>
+            </li>
+            <li>
+              <span class="dish-name">Tiramisu della Casa</span>
+              <span class="dish-note">Made daily</span>
+            </li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <section id="menu" class="menu-section">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker">Interactive Mobile Menu</div>
+          <h2 class="section-title">La Carta di Il Porcino</h2>
+          <p class="section-subtitle">
+            Tap any course below and filter by dietary preference. Fast to read on mobile phones with no PDF downloads required.
+          </p>
+        </div>
+
+        <div class="sample-notice" role="note">
+          <span class="sample-notice-badge">Sample Preview</span>
+          <div>
+            <strong>Illustrative menu items &amp; indicative Muswell Hill prices:</strong> These classic dishes demonstrate the mobile menu layout and are ready to swap with Il Porcino's exact current seasonal menu and pricing before launch.
+          </div>
+        </div>
+
+        <div class="menu-controls">
+          <div class="category-tabs" role="tablist" aria-label="Menu Categories">
+            <button type="button" class="cat-tab active" role="tab" aria-selected="true" data-category="antipasti">Antipasti</button>
+            <button type="button" class="cat-tab" role="tab" aria-selected="false" data-category="pasta">Pasta &amp; Risotto</button>
+            <button type="button" class="cat-tab" role="tab" aria-selected="false" data-category="secondi">Secondi</button>
+            <button type="button" class="cat-tab" role="tab" aria-selected="false" data-category="dolci">Dolci &amp; Wine</button>
+          </div>
+
+          <div class="filter-row">
+            <div class="diet-pills" role="group" aria-label="Dietary Filters">
+              <button type="button" class="diet-pill active" data-filter="all">All</button>
+              <button type="button" class="diet-pill" data-filter="vegetarian">Vegetarian</button>
+              <button type="button" class="diet-pill" data-filter="gf">Gluten-Free Option</button>
+            </div>
+            <div class="menu-count" id="menuCount">Showing 6 dishes</div>
+          </div>
+        </div>
+
+        <div class="menu-grid" id="menuGrid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section id="private-dining" class="story-section">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker">Private Dining &amp; Gatherings</div>
+          <h2 class="section-title">Made for Unhurried Evenings on Priory Road</h2>
+          <p class="section-subtitle">
+            From intimate two-tops over a bottle of Chianti to birthday dinners and family celebrations in Muswell Hill, our dining room is built around generous plates and warm service.
+          </p>
+        </div>
+
+        <div class="story-grid">
+          <article class="feature-card">
+            <h3>Family &amp; Birthday Tables</h3>
+            <p>Hosting 7 or more guests? We offer sharing antipasti platters and tailored set menus so everyone at the table can relax and enjoy the evening.</p>
+          </article>
+          <article class="feature-card">
+            <h3>Thoughtful Italian Wine List</h3>
+            <p>Regional bottles from Piedmont, Tuscany, Veneto, and Sicily chosen to pair naturally with wild mushroom pasta, grilled fish, and slow-cooked meats.</p>
+          </article>
+          <article class="feature-card">
+            <h3>Dietary Care Made Clear</h3>
+            <p>Vegetarian dishes and gluten-free pasta options are clearly highlighted on our menu. Let our team know about any allergies when you book.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="reserve" class="booking-section">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker">Table Reservations &amp; Enquiries</div>
+          <h2 class="section-title">Reserve a Table or Plan a Group Dinner</h2>
+          <p class="section-subtitle">
+            Choose your preferred date, time, and party size below, or call us directly on <a href="tel:+442046192189" style="text-decoration: underline;">+44 20 4619 2189</a> for same-day tables.
+          </p>
+        </div>
+
+        <div class="booking-wrap">
+          <div class="booking-panel">
+            <div class="mode-switch" role="tablist" aria-label="Enquiry Type">
+              <button type="button" class="mode-btn active" id="modeTable" data-mode="table">Reserve a Table</button>
+              <button type="button" class="mode-btn" id="modePrivate" data-mode="private">Private Dining (7+)</button>
+            </div>
+
+            <form id="bookingForm" novalidate>
+              <div class="form-grid two-col">
+                <div class="field">
+                  <label for="bookingDate">Preferred Date</label>
+                  <input type="date" id="bookingDate" name="date" required>
+                </div>
+
+                <div class="field">
+                  <label for="partySize">Party Size</label>
+                  <select id="partySize" name="partySize" required>
+                    <option value="2 guests">2 guests</option>
+                    <option value="3 guests">3 guests</option>
+                    <option value="4 guests" selected>4 guests</option>
+                    <option value="5 guests">5 guests</option>
+                    <option value="6 guests">6 guests</option>
+                    <option value="8-12 guests (Group Table)">8-12 guests (Group Table)</option>
+                    <option value="13-24 guests (Private Dining)">13-24 guests (Private Dining)</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="field" style="margin-top: 14px;">
+                <label>Preferred Sitting Time</label>
+                <div class="time-slots" id="timeSlots">
+                  <button type="button" class="time-slot" data-time="12:30">12:30</button>
+                  <button type="button" class="time-slot" data-time="13:30">13:30</button>
+                  <button type="button" class="time-slot" data-time="18:00">18:00</button>
+                  <button type="button" class="time-slot active" data-time="19:30">19:30</button>
+                  <button type="button" class="time-slot" data-time="20:30">20:30</button>
+                </div>
+              </div>
+
+              <div class="form-grid two-col" style="margin-top: 14px;">
+                <div class="field">
+                  <label for="guestName">Your Name</label>
+                  <input type="text" id="guestName" name="guestName" placeholder="e.g. Claire Bennett" required>
+                </div>
+                <div class="field">
+                  <label for="guestPhone">Phone Number</label>
+                  <input type="tel" id="guestPhone" name="guestPhone" placeholder="+44 7700 900123" required>
+                </div>
+              </div>
+
+              <div class="field" style="margin-top: 14px;">
+                <label for="guestEmail">Email Address</label>
+                <input type="email" id="guestEmail" name="guestEmail" placeholder="claire@example.co.uk" required>
+              </div>
+
+              <div class="field" style="margin-top: 14px;">
+                <label for="guestNotes">Occasion or Dietary Notes (Optional)</label>
+                <textarea id="guestNotes" name="guestNotes" rows="3" placeholder="Birthday table, high chair, gluten-free pasta request, or set menu enquiry..."></textarea>
+              </div>
+
+              <div style="margin-top: 18px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px;">
+                <button type="submit" class="btn btn-primary" id="submitBtn">Preview Instant Booking Confirmation</button>
+                <span style="font-size: 0.8rem; color: var(--muted);">Interactive preview - connects to info@ilporcino.co.uk on launch</span>
+              </div>
+            </form>
+
+            <div class="confirmation-box" id="confirmationBox" role="status" aria-live="polite">
+              <h4 id="confirmTitle">Booking Request Ready</h4>
+              <p id="confirmSummary"></p>
+              <p style="font-size: 0.82rem; color: #3c4d35;">
+                <strong>Preview Mode:</strong> On your live site, this submits directly to <strong>info@ilporcino.co.uk</strong> (or your booking provider) with an instant guest confirmation email. For real bookings today, please call <a href="tel:+442046192189" style="text-decoration: underline;">+44 20 4619 2189</a>.
+              </p>
+            </div>
+          </div>
+
+          <aside class="info-sidebar" id="visit">
+            <h3>Find Us in Muswell Hill</h3>
+            <p>Tucked along Priory Road, just a short walk from Muswell Hill Broadway and Alexandra Park.</p>
+            <ul class="info-list">
+              <li>
+                <span class="info-label">Address</span>
+                <span class="info-value">179 Priory Road, Muswell Hill, London, N8 8NB</span>
+              </li>
+              <li>
+                <span class="info-label">Telephone</span>
+                <span class="info-value"><a href="tel:+442046192189">+44 20 4619 2189</a></span>
+              </li>
+              <li>
+                <span class="info-label">Email</span>
+                <span class="info-value"><a href="mailto:info@ilporcino.co.uk">info@ilporcino.co.uk</a></span>
+              </li>
+              <li>
+                <span class="info-label">Nearest Transport</span>
+                <span class="info-value">W7 &amp; 144 buses along Priory Road; Highgate &amp; Hornsey nearby</span>
+              </li>
+            </ul>
+            <a href="tel:+442046192189" class="btn btn-light" style="width: 100%;">Call to Book: +44 20 4619 2189</a>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-brand">Il Porcino</p>
+          <p style="margin: 0; font-size: 0.9rem; max-width: 320px;">
+            Independent neighborhood Italian restaurant serving Muswell Hill and North London.
+          </p>
+        </div>
+        <div class="footer-col">
+          <h4>Location</h4>
+          <p>179 Priory Road</p>
+          <p>Muswell Hill, London N8 8NB</p>
+          <p>United Kingdom</p>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <p><a href="tel:+442046192189">+44 20 4619 2189</a></p>
+          <p><a href="mailto:info@ilporcino.co.uk">info@ilporcino.co.uk</a></p>
+          <p><a href="https://ilporcino.co.uk" target="_blank" rel="noopener">ilporcino.co.uk</a></p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>&copy; Il Porcino, Muswell Hill, London</div>
+        <div class="navlabs-note">
+          Redesign concept by Navlabs - £750 one-time to launch on ilporcino.co.uk + £120/mo optional menu &amp; site updates
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const MENU_ITEMS = {
+        antipasti: [
+          {
+            name: "Bruschetta al Pomodoro & Basilico",
+            price: "£7.50",
+            desc: "Chargrilled sourdough topped with sweet vine tomatoes, garlic, fresh basil, and cold-pressed Sicilian olive oil.",
+            vegetarian: true,
+            gf: true,
+            house: false
+          },
+          {
+            name: "Burrata di Puglia & Datterini",
+            price: "£11.50",
+            desc: "Creamy Apulian burrata with roasted datterini tomatoes, aged Modena balsamic, and toasted pine nuts.",
+            vegetarian: true,
+            gf: true,
+            house: true
+          },
+          {
+            name: "Calamari Fritti",
+            price: "£10.95",
+            desc: "Crisp semolina-dusted squid rings served with charred Amalfi lemon and homemade garlic aioli.",
+            vegetarian: false,
+            gf: false,
+            house: false
+          },
+          {
+            name: "Funghi Porcini Trifolati",
+            price: "£10.50",
+            desc: "Wild porcini and chestnut mushrooms sauteed with garlic, flat-leaf parsley, and white wine over warm polenta.",
+            vegetarian: true,
+            gf: true,
+            house: true
+          },
+          {
+            name: "Prosciutto di Parma & Melone",
+            price: "£11.25",
+            desc: "24-month aged Parma ham paired with chilled Cantaloupe melon, wild rocket, and cracked black pepper.",
+            vegetarian: false,
+            gf: true,
+            house: false
+          },
+          {
+            name: "Melanzane alla Parmigiana",
+            price: "£10.75",
+            desc: "Slow-baked aubergine layered with San Marzano tomato sauce, fior di latte mozzarella, and aged Parmigiano.",
+            vegetarian: true,
+            gf: true,
+            house: false
+          }
+        ],
+        pasta: [
+          {
+            name: "Tagliatelle ai Funghi Porcini",
+            price: "£17.95",
+            desc: "Fresh egg ribbon pasta tossed with fragrant wild porcini mushrooms, garlic, parsley, and a touch of truffle butter.",
+            vegetarian: true,
+            gf: true,
+            house: true
+          },
+          {
+            name: "Rigatoni al Ragu di Manzo",
+            price: "£16.95",
+            desc: "Six-hour slow-braised beef shin ragu with Chianti, rosemary, and 24-month Parmigiano Reggiano.",
+            vegetarian: false,
+            gf: true,
+            house: true
+          },
+          {
+            name: "Linguine alle Vongole Veraci",
+            price: "£19.50",
+            desc: "Palourde clams steamed in Pinot Grigio with garlic, mild Calabrian chilli, lemon zest, and extra virgin olive oil.",
+            vegetarian: false,
+            gf: true,
+            house: false
+          },
+          {
+            name: "Risotto Zafferano e Funghi",
+            price: "£17.50",
+            desc: "Carnaroli rice slowly simmered in vegetable stock with saffron threads, wild mushrooms, and aged Grana Padano.",
+            vegetarian: true,
+            gf: true,
+            house: false
+          },
+          {
+            name: "Spaghetti alla Carbonara Tradizionale",
+            price: "£15.95",
+            desc: "Crisp guanciale, rich free-range egg yolk emulsion, Pecorino Romano, and freshly cracked Tellicherry pepper.",
+            vegetarian: false,
+            gf: true,
+            house: false
+          },
+          {
+            name: "Ravioli Ricotta e Spinaci",
+            price: "£16.25",
+            desc: "Delicate handmade pasta parcels filled with sheep's ricotta and baby spinach in sage-infused brown butter.",
+            vegetarian: true,
+            gf: false,
+            house: false
+          }
+        ],
+        secondi: [
+          {
+            name: "Branzino alla Griglia",
+            price: "£23.50",
+            desc: "Chargrilled whole sea bass fillet with lemon, capers, Taggiasca olives, and roasted rosemary new potatoes.",
+            vegetarian: false,
+            gf: true,
+            house: true
+          },
+          {
+            name: "Pollo alla Milanese",
+            price: "£19.95",
+            desc: "Crisp golden pan-fried free-range chicken breast with wild rocket, shaved Parmigiano, and cherry tomatoes.",
+            vegetarian: false,
+            gf: false,
+            house: false
+          },
+          {
+            name: "Saltimbocca alla Romana",
+            price: "£24.50",
+            desc: "Tender pan-seared veal escalopes wrapped with Parma ham and fresh sage in a dry Marsala white wine jus.",
+            vegetarian: false,
+            gf: true,
+            house: true
+          },
+          {
+            name: "Tagliata di Manzo (250g)",
+            price: "£27.50",
+            desc: "Sliced chargrilled sirloin steak served medium-rare over peppery rocket, Parmigiano shavings, and aged balsamic.",
+            vegetarian: false,
+            gf: true,
+            house: false
+          },
+          {
+            name: "Capponata & Polenta Grigliata",
+            price: "£16.95",
+            desc: "Sweet-and-sour Sicilian aubergine, caper, and pine nut stew served over crisp rosemary-grilled polenta.",
+            vegetarian: true,
+            gf: true,
+            house: false
+          }
+        ],
+        dolci: [
+          {
+            name: "Tiramisu della Casa",
+            price: "£7.95",
+            desc: "Espresso-soaked savoiardi biscuits layered with whipped mascarpone cream and bitter cocoa powder.",
+            vegetarian: true,
+            gf: false,
+            house: true
+          },
+          {
+            name: "Panna Cotta alla Vaniglia",
+            price: "£7.50",
+            desc: "Silky Madagascar vanilla bean cream set softly and topped with warm wild berry compote.",
+            vegetarian: true,
+            gf: true,
+            house: false
+          },
+          {
+            name: "Affogato al Caffe & Amaretto",
+            price: "£7.25",
+            desc: "Artisan fior di latte gelato drowned in freshly pulled Italian espresso with an optional splash of Disaronno.",
+            vegetarian: true,
+            gf: true,
+            house: false
+          },
+          {
+            name: "Chianti Classico DOCG (175ml / Bottle)",
+            price: "£8.50 / £34",
+            desc: "Ruby-red Sangiovese from Tuscany with bright sour cherry, dried herbs, and balanced earthy tannins.",
+            vegetarian: true,
+            gf: true,
+            house: true
+          },
+          {
+            name: "Gavi di Gavi DOCG (175ml / Bottle)",
+            price: "£8.95 / £36",
+            desc: "Crisp, mineral-led Piedmontese white with notes of green apple, white peach, and citrus blossom.",
+            vegetarian: true,
+            gf: true,
+            house: false
+          },
+          {
+            name: "Negroni Classico",
+            price: "£11.00",
+            desc: "London dry gin, Campari, and sweet red vermouth stirred over hand-cut ice with fresh orange peel.",
+            vegetarian: true,
+            gf: true,
+            house: false
+          }
+        ]
+      };
+
+      let activeCategory = "antipasti";
+      let activeFilter = "all";
+
+      const menuGrid = document.getElementById("menuGrid");
+      const menuCount = document.getElementById("menuCount");
+      const catTabs = document.querySelectorAll(".cat-tab");
+      const dietPills = document.querySelectorAll(".diet-pill");
+
+      function renderMenu() {
+        const items = MENU_ITEMS[activeCategory] || [];
+        const filtered = items.filter(function (item) {
+          if (activeFilter === "vegetarian") return item.vegetarian;
+          if (activeFilter === "gf") return item.gf;
+          return true;
+        });
+
+        menuCount.textContent = "Showing " + filtered.length + (filtered.length === 1 ? " item" : " items");
+
+        if (filtered.length === 0) {
+          menuGrid.innerHTML = '<div class="menu-empty">No items match that filter in this section. Try switching to <strong>All</strong> or another course.</div>';
+          return;
+        }
+
+        menuGrid.innerHTML = filtered.map(function (item) {
+          const tags = [];
+          if (item.house) tags.push('<span class="tag tag-house">House Favourite</span>');
+          if (item.vegetarian) tags.push('<span class="tag tag-v">Vegetarian</span>');
+          if (item.gf) tags.push('<span class="tag tag-gf">GF Option</span>');
+
+          return (
+            '<article class="dish-card">' +
+              '<div>' +
+                '<div class="dish-top">' +
+                  '<h3 class="dish-title">' + item.name + '</h3>' +
+                  '<span class="dish-price">' + item.price + '</span>' +
+                '</div>' +
+                '<p class="dish-desc">' + item.desc + '</p>' +
+              '</div>' +
+              (tags.length ? '<div class="dish-tags">' + tags.join("") + '</div>' : '') +
+            '</article>'
+          );
+        }).join("");
+      }
+
+      catTabs.forEach(function (tab) {
+        tab.addEventListener("click", function () {
+          activeCategory = tab.getAttribute("data-category");
+          catTabs.forEach(function (t) {
+            t.classList.remove("active");
+            t.setAttribute("aria-selected", "false");
+          });
+          tab.classList.add("active");
+          tab.setAttribute("aria-selected", "true");
+          renderMenu();
+        });
+      });
+
+      dietPills.forEach(function (pill) {
+        pill.addEventListener("click", function () {
+          activeFilter = pill.getAttribute("data-filter");
+          dietPills.forEach(function (p) {
+            p.classList.remove("active");
+          });
+          pill.classList.add("active");
+          renderMenu();
+        });
+      });
+
+      renderMenu();
+
+      // Booking form interactivity
+      const bookingDate = document.getElementById("bookingDate");
+      const today = new Date();
+      const tomorrow = new Date(today.getFullYear(), today.getMonth(), today.getDate() + 1);
+      const yyyy = tomorrow.getFullYear();
+      const mm = String(tomorrow.getMonth() + 1).padStart(2, "0");
+      const dd = String(tomorrow.getDate()).padStart(2, "0");
+      bookingDate.value = yyyy + "-" + mm + "-" + dd;
+      bookingDate.min = yyyy + "-" + mm + "-" + dd;
+
+      let bookingMode = "table";
+      let selectedTime = "19:30";
+
+      const modeTable = document.getElementById("modeTable");
+      const modePrivate = document.getElementById("modePrivate");
+      const partySize = document.getElementById("partySize");
+      const submitBtn = document.getElementById("submitBtn");
+      const timeSlots = document.querySelectorAll(".time-slot");
+      const bookingForm = document.getElementById("bookingForm");
+      const confirmationBox = document.getElementById("confirmationBox");
+      const confirmTitle = document.getElementById("confirmTitle");
+      const confirmSummary = document.getElementById("confirmSummary");
+
+      function setMode(mode) {
+        bookingMode = mode;
+        modeTable.classList.toggle("active", mode === "table");
+        modePrivate.classList.toggle("active", mode === "private");
+        if (mode === "private") {
+          partySize.value = "8-12 guests (Group Table)";
+          submitBtn.textContent = "Preview Private Dining Enquiry";
+        } else {
+          partySize.value = "4 guests";
+          submitBtn.textContent = "Preview Instant Booking Confirmation";
+        }
+        confirmationBox.classList.remove("visible");
+      }
+
+      modeTable.addEventListener("click", function () { setMode("table"); });
+      modePrivate.addEventListener("click", function () { setMode("private"); });
+
+      timeSlots.forEach(function (slot) {
+        slot.addEventListener("click", function () {
+          selectedTime = slot.getAttribute("data-time");
+          timeSlots.forEach(function (s) { s.classList.remove("active"); });
+          slot.classList.add("active");
+        });
+      });
+
+      bookingForm.addEventListener("submit", function (event) {
+        event.preventDefault();
+        const name = (document.getElementById("guestName").value || "").trim() || "Guest";
+        const dateVal = bookingDate.value || "Upcoming evening";
+        const partyVal = partySize.value;
+        const notes = (document.getElementById("guestNotes").value || "").trim();
+
+        const label = bookingMode === "private" ? "Private Dining Enquiry" : "Table Reservation";
+        confirmTitle.textContent = label + " Preview for " + name;
+        confirmSummary.textContent =
+          "Party of " + partyVal + " requested for " + dateVal + " at " + selectedTime + " at Il Porcino, 179 Priory Road." +
+          (notes ? " Notes included: " + notes : "");
+        confirmationBox.classList.add("visible");
+        confirmationBox.scrollIntoView({ behavior: "smooth", block: "nearest" });
+      });
+    })();
+  </script>
+</body>
+</html>

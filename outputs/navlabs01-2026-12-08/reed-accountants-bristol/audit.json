@@ -1,0 +1,28 @@
+{
+  "slug": "reed-accountants-bristol",
+  "company_name": "Reed Accountants (Reed & Co.)",
+  "icp_score": 90,
+  "qualified": true,
+  "score_breakdown": {
+    "geo_ticket_fit": 28,
+    "automation_gap": 25,
+    "reachability": 19,
+    "demo_wow_factor": 18
+  },
+  "top_pain_points": [
+    "Prospective Bristol and Bath small business owners cannot gauge fixed monthly fees without calling or waiting on an email reply",
+    "Dated mobile web presentation reduces trust with founders comparing modern cloud-first UK accountants",
+    "High-intent visitors looking for Xero, QuickBooks, or Sage switches have no structured quote or 15-minute call capture flow"
+  ],
+  "estimated_monthly_leak_usd": 3000,
+  "recommended_retainer_usd": 190,
+  "recommended_setup_fee_usd": 1050,
+  "micro_demo_concept": "A crisp, mobile-first UK Chartered Accountants homepage redesign for reedaccountants.co.uk featuring an interactive GBP Monthly Fee Estimator (Business Type, Annual Turnover slider, VAT and Payroll add-ons) paired with an instant quote request and 15-minute call booking modal.",
+  "deliverable_scope_14_days": [
+    "Mobile-first homepage and core service pages built in a refined UK advisory design system",
+    "Interactive GBP Monthly Fee Estimator calibrated to Reed Accountants pricing bands",
+    "Structured quote request and 15-minute discovery call booking flow routed to info@reedaccountants.co.uk",
+    "Dedicated local SEO sections for Bristol, Bath, Gloucester, and remote UK consultations",
+    "Fast static/CMS deployment on reedaccountants.co.uk with analytics and form tracking"
+  ]
+}

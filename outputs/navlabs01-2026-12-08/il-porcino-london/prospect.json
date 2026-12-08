@@ -1,0 +1,31 @@
+{
+  "niche_id": "independent-restaurants-uk",
+  "prospects": [
+    {
+      "slug": "il-porcino-london",
+      "company_name": "Il Porcino",
+      "website": "https://ilporcino.co.uk",
+      "location": "179 Priory Road, Muswell Hill, London, N8 8NB",
+      "country": "United Kingdom",
+      "services": [
+        "Neighborhood Italian dining",
+        "Fresh pasta and classic secondi",
+        "Italian wines and dolci",
+        "Private dining and group bookings"
+      ],
+      "contact_channels": {
+        "email": "info@ilporcino.co.uk",
+        "contact_page": "https://ilporcino.co.uk",
+        "phone": "+44 20 4619 2189",
+        "decision_maker": null
+      },
+      "observable_gaps": [
+        "Mobile diners face clunky PDF menus that require pinching and zooming on phones",
+        "No tappable dietary filters (Vegetarian, Gluten-Free Option) for quick mobile browsing",
+        "Outdated mobile layout without a sticky Reserve a Table or direct tap-to-call button",
+        "No structured online private dining and group enquiry flow to capture larger bookings after hours"
+      ],
+      "evidence_notes": "Verified independent neighborhood Italian restaurant at 179 Priory Road, Muswell Hill, London, N8 8NB. Public contact channels confirmed: info@ilporcino.co.uk and +44 20 4619 2189. High local search intent in affluent North London catchment where mobile menu speed and easy table booking directly drive covers."
+    }
+  ]
+}

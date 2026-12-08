@@ -2,6 +2,261 @@
     "usd_to_inr":  84,
     "runs":  [
                  {
+                     "run_id":  "navlabs01-2026-12-08",
+                     "created_at":  "2026-12-08T17:32:00",
+                     "niche_id":  "navlabs_01_website_redesign",
+                     "niche_label":  "Navlabs #1: Modern Website Redesigns + Built-In Mini-Tools",
+                     "deliverable_type":  "Live Redesigned Website Preview",
+                     "engine":  "navlabs-playbook-01",
+                     "scouted_count":  3,
+                     "qualified_count":  3,
+                     "items":  [
+                                   {
+                                       "slug":  "castro-family-landscaping-austin",
+                                       "prospect":  {
+                                                        "slug":  "castro-family-landscaping-austin",
+                                                        "company_name":  "Castro Family Landscaping",
+                                                        "website":  "https://ctxlandscaping.com",
+                                                        "location":  "Austin, TX (serving Austin, Pflugerville, Manor, Round Rock, Elgin, Cedar Park)",
+                                                        "country":  "United States",
+                                                        "services":  [
+                                                                         "Landscape Installation",
+                                                                         "Drainage \u0026 Grading",
+                                                                         "Retaining Walls",
+                                                                         "Patios \u0026 Hardscapes",
+                                                                         "Sod Installation",
+                                                                         "Tree Services",
+                                                                         "Lawn Maintenance"
+                                                                     ],
+                                                        "contact_channels":  {
+                                                                                 "email":  "admin@ctxlandscaping.com",
+                                                                                 "contact_page":  "https://ctxlandscaping.com",
+                                                                                 "phone":  "(512) 337-6335",
+                                                                                 "decision_maker":  "Castro Family Landscaping Team"
+                                                                             },
+                                                        "observable_gaps":  [
+                                                                                "Outdated visual presentation that undersells high-ticket patio, hardscape, and retaining wall projects",
+                                                                                "No interactive project estimate calculator to qualify homeowners before an on-site visit",
+                                                                                "Weak mobile click-to-call and quote conversion flow for Austin-area homeowners browsing on phones",
+                                                                                "Service areas (Austin, Pflugerville, Round Rock, Cedar Park, Manor, Elgin) and since-2015 family credibility are not prominently structured for quick trust"
+                                                                            ],
+                                                        "evidence_notes":  "Verified Austin, TX family-owned landscaping and hardscaping contractor established in 2015 at https://ctxlandscaping.com with phone (512) 337-6335 and email admin@ctxlandscaping.com. Offers high-ticket outdoor construction including patios, hardscapes, retaining walls, drainage and grading, sod installation, tree services, and lawn maintenance across Central Texas."
+                                                    },
+                                       "audit":  {
+                                                     "slug":  "castro-family-landscaping-austin",
+                                                     "company_name":  "Castro Family Landscaping",
+                                                     "icp_score":  91,
+                                                     "qualified":  true,
+                                                     "score_breakdown":  {
+                                                                             "geo_ticket_fit":  28,
+                                                                             "automation_gap":  26,
+                                                                             "reachability":  19,
+                                                                             "demo_wow_factor":  18
+                                                                         },
+                                                     "top_pain_points":  [
+                                                                             "High-ticket Austin hardscape, retaining wall, and drainage shoppers bounce when a site feels dated on mobile",
+                                                                             "No instant ballpark estimate tool leads to tire-kicker calls and lost leads who prefer self-serve pricing ranges before booking an on-site walk",
+                                                                             "Core local trust signals (family-owned since 2015, licensed and insured, Central Texas coverage) are not anchored above the fold with a frictionless quote CTA"
+                                                                         ],
+                                                     "estimated_monthly_leak_usd":  3500,
+                                                     "recommended_retainer_usd":  150,
+                                                     "recommended_setup_fee_usd":  950,
+                                                     "micro_demo_concept":  "Mobile-first redesign preview of ctxlandscaping.com in an earthy luxury Texas landscaping aesthetic with sticky click-to-call, 6 structured service cards, and a working 30-second project estimate calculator for patios, sod, retaining walls, and drainage.",
+                                                     "deliverable_scope_14_days":  [
+                                                                                       "Launch modern mobile-first redesigned website on ctxlandscaping.com with earthy Texas luxury branding",
+                                                                                       "Deploy interactive 30-second project estimate calculator with instant ballpark ranges and on-site quote capture",
+                                                                                       "Add sticky click-to-call (512) 337-6335 header and dedicated service sections for patios, drainage, retaining walls, sod, landscaping, and tree care",
+                                                                                       "Configure local SEO metadata and service area coverage for Austin, Pflugerville, Round Rock, Cedar Park, Manor, and Elgin",
+                                                                                       "Connect quote form notifications directly to admin@ctxlandscaping.com and run mobile speed and conversion QA"
+                                                                                   ]
+                                                 },
+                                       "outreach":  {
+                                                        "slug":  "castro-family-landscaping-austin",
+                                                        "company_name":  "Castro Family Landscaping",
+                                                        "email_1":  {
+                                                                        "subject":  "Quick redesign idea for ctxlandscaping.com",
+                                                                        "body":  "Hi Castro Family Landscaping team,\n\nI was looking at ctxlandscaping.com and loved seeing a family-owned Austin crew doing patios, retaining walls, and drainage since 2015.\n\nI mocked up a clean, mobile-first redesign preview for your site with a working 30-second project estimate calculator so homeowners can check ballpark pricing and request an on-site quote.\n\nHappy to send the preview link over free to look at. Want me to share it?\n\nMonika\nNavlabs"
+                                                                    },
+                                                        "followup_1":  {
+                                                                           "subject":  "Re: Quick redesign idea for ctxlandscaping.com",
+                                                                           "body":  "Hi team,\n\nJust floating this back up in case it got buried during a busy week in the field.\n\nI already built the redesign preview for Castro Family Landscaping with your Austin service areas, click-to-call header, and an instant ballpark calculator for patios, sod, retaining walls, and drainage.\n\nNo pressure at all, just reply \"yes\" and I will send the link over so you can click through it.\n\nMonika\nNavlabs"
+                                                                       },
+                                                        "followup_2":  {
+                                                                           "subject":  "Closing the loop on the ctxlandscaping.com preview",
+                                                                           "body":  "Hi team,\n\nI will stop bugging you after this note. If you ever want a look at the ctxlandscaping.com redesign preview and estimate calculator I put together, just reply here and I will send it right over.\n\nWishing you a great season across Austin and Round Rock.\n\nMonika\nNavlabs"
+                                                                       },
+                                                        "dm_short":  "Hi Castro Family Landscaping team, I mocked up a clean mobile-first redesign preview for ctxlandscaping.com with a 30-second project estimate calculator for Austin homeowners. Happy to send the preview link free to check out if you want to see it. - Monika, Navlabs",
+                                                        "loom_script_60s":  "Hey Castro Family Landscaping team, Monika from Navlabs here. I took a look at ctxlandscaping.com and saw you have been handling hardscapes, drainage, retaining walls, and sod across Austin since 2015. Because most homeowners check landscapers on their phone before calling, I put together a quick redesign preview for you. Up top you have a clean sticky header with one-tap calling to 512-337-6335 and a clear free estimate button. Right below your six core services is a working 30-second project estimate calculator. A homeowner in Austin, Round Rock, or Cedar Park can pick Patio, Sod, Retaining Wall, or Drainage, select small, medium, or large, see an honest ballpark range, and submit their details for an exact on-site quote. If you like how it looks, we can launch it on ctxlandscaping.com for a flat $950 setup plus optional $150 monthly care. Reply and I will send the live preview link over."
+                                                    },
+                                       "files":  {
+                                                     "sample_html":  "../outputs/navlabs01-2026-12-08/castro-family-landscaping-austin/sample.html"
+                                                 },
+                                       "status":  "pending"
+                                   },
+                                   {
+                                       "slug":  "reed-accountants-bristol",
+                                       "prospect":  {
+                                                        "slug":  "reed-accountants-bristol",
+                                                        "company_name":  "Reed Accountants (Reed \u0026 Co.)",
+                                                        "website":  "https://reedaccountants.co.uk",
+                                                        "location":  "Bristol, Bath \u0026 Gloucester",
+                                                        "country":  "United Kingdom",
+                                                        "services":  [
+                                                                         "Small Business Accounting",
+                                                                         "Limited Company Accounts",
+                                                                         "Corporation Tax \u0026 Self-Assessment",
+                                                                         "VAT Returns",
+                                                                         "Payroll",
+                                                                         "Xero / QuickBooks / Sage Cloud Accounting"
+                                                                     ],
+                                                        "contact_channels":  {
+                                                                                 "email":  "info@reedaccountants.co.uk",
+                                                                                 "contact_page":  "https://reedaccountants.co.uk/contact/",
+                                                                                 "phone":  "0117 251 1000",
+                                                                                 "decision_maker":  null
+                                                                             },
+                                                        "observable_gaps":  [
+                                                                                "Website layout feels dated on mobile devices compared to modern UK advisory firms",
+                                                                                "No interactive monthly fee estimator for prospective sole traders, landlords, or limited companies",
+                                                                                "No frictionless 15-minute discovery call booking prompt above the fold",
+                                                                                "Xero, QuickBooks, and Sage cloud accounting credentials are not highlighted prominently in the hero flow"
+                                                                            ],
+                                                        "evidence_notes":  "Verified UK accountancy practice operating across Bristol, Bath, and Gloucester (tel: 0117 251 1000, info@reedaccountants.co.uk) focused on small business accounts, corporation tax, self-assessment, VAT, payroll, and cloud accounting."
+                                                    },
+                                       "audit":  {
+                                                     "slug":  "reed-accountants-bristol",
+                                                     "company_name":  "Reed Accountants (Reed \u0026 Co.)",
+                                                     "icp_score":  90,
+                                                     "qualified":  true,
+                                                     "score_breakdown":  {
+                                                                             "geo_ticket_fit":  28,
+                                                                             "automation_gap":  25,
+                                                                             "reachability":  19,
+                                                                             "demo_wow_factor":  18
+                                                                         },
+                                                     "top_pain_points":  [
+                                                                             "Prospective Bristol and Bath small business owners cannot gauge fixed monthly fees without calling or waiting on an email reply",
+                                                                             "Dated mobile web presentation reduces trust with founders comparing modern cloud-first UK accountants",
+                                                                             "High-intent visitors looking for Xero, QuickBooks, or Sage switches have no structured quote or 15-minute call capture flow"
+                                                                         ],
+                                                     "estimated_monthly_leak_usd":  3000,
+                                                     "recommended_retainer_usd":  190,
+                                                     "recommended_setup_fee_usd":  1050,
+                                                     "micro_demo_concept":  "A crisp, mobile-first UK Chartered Accountants homepage redesign for reedaccountants.co.uk featuring an interactive GBP Monthly Fee Estimator (Business Type, Annual Turnover slider, VAT and Payroll add-ons) paired with an instant quote request and 15-minute call booking modal.",
+                                                     "deliverable_scope_14_days":  [
+                                                                                       "Mobile-first homepage and core service pages built in a refined UK advisory design system",
+                                                                                       "Interactive GBP Monthly Fee Estimator calibrated to Reed Accountants pricing bands",
+                                                                                       "Structured quote request and 15-minute discovery call booking flow routed to info@reedaccountants.co.uk",
+                                                                                       "Dedicated local SEO sections for Bristol, Bath, Gloucester, and remote UK consultations",
+                                                                                       "Fast static/CMS deployment on reedaccountants.co.uk with analytics and form tracking"
+                                                                                   ]
+                                                 },
+                                       "outreach":  {
+                                                        "slug":  "reed-accountants-bristol",
+                                                        "company_name":  "Reed Accountants (Reed \u0026 Co.)",
+                                                        "email_1":  {
+                                                                        "subject":  "Quick redesign preview for reedaccountants.co.uk",
+                                                                        "body":  "Hi Reed Accountants team,\n\nI was looking at reedaccountants.co.uk and mocked up a clean, mobile-first redesign concept for Bristol and Bath small business clients.\n\nIt includes a built-in monthly fee estimator for sole traders, landlords, and limited companies so visitors can check indicative fees and request a quote straight away.\n\nHappy to send over the private preview link if you would like a quick look?\n\nMonika\nNavlabs"
+                                                                    },
+                                                        "followup_1":  {
+                                                                           "subject":  "Re: Quick redesign preview for reedaccountants.co.uk",
+                                                                           "body":  "Hi team,\n\nJust floating this back up in case it got buried. I already put the Reed Accountants homepage preview together with your Bristol, Bath, and Gloucester offices, Xero/QuickBooks/Sage strip, and a working monthly fee estimator.\n\nNo pitch deck or long call needed - let me know if you want the link to click through.\n\nMonika\nNavlabs"
+                                                                       },
+                                                        "followup_2":  {
+                                                                           "subject":  "Closing the loop on reedaccountants.co.uk preview",
+                                                                           "body":  "Hi team,\n\nLast note from me on this. If a site refresh is not on the cards right now, no problem at all.\n\nThe preview link will stay live for a few more days if anyone at Reed Accountants wants to take a look later.\n\nAll the best,\nMonika\nNavlabs"
+                                                                       },
+                                                        "dm_short":  "Hi Reed Accountants team, I mocked up a clean modern redesign preview for reedaccountants.co.uk with a built-in monthly fee estimator for Bristol and Bath small businesses. Happy to share the preview link if you would like a look? - Monika, Navlabs",
+                                                        "loom_script_60s":  "Hi Reed Accountants team, Monika here from Navlabs. I had a look at reedaccountants.co.uk and put together a quick redesign concept tailored for Bristol, Bath, and Gloucester small businesses. At the top, visitors immediately see your phone number, a free 15-minute call button, and your Xero, QuickBooks, and Sage cloud accounting focus. The main addition is this working monthly fee estimator: a prospect can pick Sole Trader, Limited Company, or Landlord, slide their annual turnover, tick VAT returns or monthly payroll, and see a clear indicative monthly range before requesting an exact quote. Everything is mobile-first and ready to launch cleanly on your domain. If you would like to test the link yourselves, just reply and I will send it straight across."
+                                                    },
+                                       "files":  {
+                                                     "sample_html":  "../outputs/navlabs01-2026-12-08/reed-accountants-bristol/sample.html"
+                                                 },
+                                       "status":  "pending"
+                                   },
+                                   {
+                                       "slug":  "il-porcino-london",
+                                       "prospect":  {
+                                                        "slug":  "il-porcino-london",
+                                                        "company_name":  "Il Porcino",
+                                                        "website":  "https://ilporcino.co.uk",
+                                                        "location":  "179 Priory Road, Muswell Hill, London, N8 8NB",
+                                                        "country":  "United Kingdom",
+                                                        "services":  [
+                                                                         "Neighborhood Italian dining",
+                                                                         "Fresh pasta and classic secondi",
+                                                                         "Italian wines and dolci",
+                                                                         "Private dining and group bookings"
+                                                                     ],
+                                                        "contact_channels":  {
+                                                                                 "email":  "info@ilporcino.co.uk",
+                                                                                 "contact_page":  "https://ilporcino.co.uk",
+                                                                                 "phone":  "+44 20 4619 2189",
+                                                                                 "decision_maker":  null
+                                                                             },
+                                                        "observable_gaps":  [
+                                                                                "Mobile diners face clunky PDF menus that require pinching and zooming on phones",
+                                                                                "No tappable dietary filters (Vegetarian, Gluten-Free Option) for quick mobile browsing",
+                                                                                "Outdated mobile layout without a sticky Reserve a Table or direct tap-to-call button",
+                                                                                "No structured online private dining and group enquiry flow to capture larger bookings after hours"
+                                                                            ],
+                                                        "evidence_notes":  "Verified independent neighborhood Italian restaurant at 179 Priory Road, Muswell Hill, London, N8 8NB. Public contact channels confirmed: info@ilporcino.co.uk and +44 20 4619 2189. High local search intent in affluent North London catchment where mobile menu speed and easy table booking directly drive covers."
+                                                    },
+                                       "audit":  {
+                                                     "slug":  "il-porcino-london",
+                                                     "company_name":  "Il Porcino",
+                                                     "icp_score":  89,
+                                                     "qualified":  true,
+                                                     "score_breakdown":  {
+                                                                             "geo_ticket_fit":  27,
+                                                                             "automation_gap":  25,
+                                                                             "reachability":  18,
+                                                                             "demo_wow_factor":  19
+                                                                         },
+                                                     "top_pain_points":  [
+                                                                             "PDF menus frustrate mobile visitors looking up dishes and prices on Priory Road or from Google Maps",
+                                                                             "Lost evening and weekend covers when diners cannot quickly reserve a table or submit group enquiries online",
+                                                                             "Menu updates require re-exporting and re-uploading PDFs instead of clean web menu edits",
+                                                                             "Website presentation does not reflect the warm, authentic quality of an independent Muswell Hill trattoria"
+                                                                         ],
+                                                     "estimated_monthly_leak_usd":  2500,
+                                                     "recommended_retainer_usd":  150,
+                                                     "recommended_setup_fee_usd":  950,
+                                                     "micro_demo_concept":  "Warm, editorial, mobile-first Italian trattoria website preview for Il Porcino featuring an interactive tappable menu (Antipasti, Pasta \u0026 Risotto, Secondi, Dolci \u0026 Wine) with dietary filter pills, sticky Reserve a Table CTA, and a clean table and private dining enquiry flow.",
+                                                     "deliverable_scope_14_days":  [
+                                                                                       "Mobile-first editorial website redesign tailored to Il Porcino at 179 Priory Road",
+                                                                                       "Full migration of current seasonal menus from PDF into a fast, tappable HTML menu with dietary tags",
+                                                                                       "Direct table reservation and private dining enquiry form routed to info@ilporcino.co.uk with tap-to-call fallback",
+                                                                                       "Local SEO structure for Muswell Hill and N8 Italian dining searches plus Google Business Profile link alignment",
+                                                                                       "Launch on ilporcino.co.uk with optional ongoing seasonal menu and site update support"
+                                                                                   ]
+                                                 },
+                                       "outreach":  {
+                                                        "slug":  "il-porcino-london",
+                                                        "company_name":  "Il Porcino",
+                                                        "email_1":  {
+                                                                        "subject":  "Quick mobile menu preview for Il Porcino",
+                                                                        "body":  "Hi Il Porcino team,\n\nI checked your website on my phone and noticed diners have to pinch and zoom through PDF menus.\n\nI put together a fast, mobile-first redesign preview for 179 Priory Road with a tappable menu and quick booking enquiry form so Muswell Hill locals can browse and book easily.\n\nHappy to send the link over if you would like a look?\n\nMonika\nNavlabs"
+                                                                    },
+                                                        "followup_1":  {
+                                                                           "subject":  "Re: Quick mobile menu preview for Il Porcino",
+                                                                           "body":  "Hi Il Porcino team,\n\nJust following up in case my earlier note got buried during service.\n\nThe preview replaces the PDF menu with tappable categories (Antipasti, Pasta \u0026 Risotto, Secondi, Dolci \u0026 Wine), dietary filters, and a simple table or private dining enquiry form.\n\nWould you like me to send the link across?\n\nMonika\nNavlabs"
+                                                                       },
+                                                        "followup_2":  {
+                                                                           "subject":  "Closing the loop - Il Porcino preview",
+                                                                           "body":  "Hi Il Porcino team,\n\nI will leave it here so I do not crowd your inbox. The mobile redesign preview for ilporcino.co.uk is ready whenever you want to take a peek, and there is zero obligation.\n\nWishing you a busy week on Priory Road.\n\nMonika\nNavlabs"
+                                                                       },
+                                                        "dm_short":  "Hi Il Porcino team, I put together a quick mobile-first website and tappable menu preview for 179 Priory Road so diners do not have to zoom into PDFs on their phones. Happy to send the link over if you\u0027d like to see it. - Monika, Navlabs",
+                                                        "loom_script_60s":  "Hi Il Porcino team, Monika here from Navlabs. Most locals looking up dinner in Muswell Hill check your site from Google Maps on their phone, and pinching through a PDF menu makes it easy for people to bounce before booking. I built a quick mobile-first preview for 179 Priory Road to show how it could look instead. Up top you have a sticky Reserve a Table button with tap-to-call to +44 20 4619 2189. Right below the hero is a real tappable digital menu split into Antipasti, Pasta and Risotto, Secondi, and Dolci and Wine, plus Vegetarian and Gluten-Free Option filters so diners find what they want in seconds. Underneath is a clean table and private dining enquiry form that sends bookings straight to your inbox. We can swap in your exact seasonal menu and launch it on ilporcino.co.uk in under two weeks. Let me know if you want to take a look."
+                                                    },
+                                       "files":  {
+                                                     "sample_html":  "../outputs/navlabs01-2026-12-08/il-porcino-london/sample.html"
+                                                 },
+                                       "status":  "pending"
+                                   }
+                               ]
+                 },
+                 {
                      "run_id":  "idea01-2026-12-08",
                      "created_at":  "2026-12-08T14:08:00",
                      "niche_id":  "idea_01_agency_lead_engine",

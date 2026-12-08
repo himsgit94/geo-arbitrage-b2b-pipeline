@@ -1,70 +1,63 @@
 {
-  "active_playbook": "idea_01_agency_lead_engine",
+  "firm_name": "Navlabs",
+  "sender_name": "Monika",
+  "sender_email": "navlabs.global@gmail.com",
+  "active_playbook": "navlabs_01_website_redesign",
   "usd_to_inr": 84,
   "playbooks": {
-    "idea_01_agency_lead_engine": {
-      "id": "idea_01_agency_lead_engine",
+    "navlabs_01_website_redesign": {
+      "id": "navlabs_01_website_redesign",
       "rank": 1,
       "status": "active",
-      "name": "Idea #1: Done-For-You Client-Finding Engine for B2B Agencies",
-      "target_buyer": "Boutique US/UK/AU B2B Agencies (Shopify/E-com, Paid Ads, SEO, Web/App Dev, Branding)",
-      "real_problem": "Agency founders need 2-3 new $3k-$10k/mo retainer clients per quarter, hate manual prospecting, and cannot justify $5k/mo for a local SDR.",
-      "real_sample_deliverable": "10 REAL, verified target companies matching that agency's exact portfolio niche, with observable site/marketing gaps, contact channels, and custom pitch angles (live table + downloadable CSV).",
-      "pricing_tiers_usd": {
-        "starter_monthly": 1000,
-        "growth_monthly": 1500,
-        "setup_fee": 0
-      },
-      "fulfillment_model": "Run the automated multi-agent scout + enricher weekly and deliver 25-50 verified leads into their Google Sheet/CRM every Monday.",
-      "prompt_file": "prompts/playbook_01_agency_leads.md"
+      "name": "Navlabs #1: Modern Website Redesign for Outdated SMB Sites",
+      "target_buyer": "Profitable US/UK/AU SMBs (accountants, contractors, architects, law firms, local restaurants, boutique hotels) with dated or non-mobile websites",
+      "real_sample_deliverable": "A complete, modern, mobile-first homepage redesign preview built with their real brand, services, address, and reviews.",
+      "pricing_usd": { "one_time": 1000, "monthly_care": 200 }
     },
-    "idea_02_recruiter_hiring_radar": {
-      "id": "idea_02_recruiter_hiring_radar",
+    "navlabs_02_quote_calculator": {
+      "id": "navlabs_02_quote_calculator",
       "rank": 2,
       "status": "queued",
-      "name": "Idea #2: Live Hiring-Company Radar for Boutique Recruiting Firms",
-      "target_buyer": "US/UK/SG niche recruiting & executive search firms (Tech, Finance, Healthcare, Engineering)",
-      "real_problem": "Recruiters win placements by spotting companies struggling to fill hard roles first, before competing agencies call the hiring manager.",
-      "real_sample_deliverable": "10 REAL companies actively hiring hard-to-fill roles in the recruiter's exact vertical, with role links, urgency clues, and outreach angles (table + CSV).",
-      "pricing_tiers_usd": {
-        "starter_monthly": 1200,
-        "growth_monthly": 2000,
-        "setup_fee": 0
-      },
-      "fulfillment_model": "Weekly automated job-board + funding + hiring-signal radar delivered to Google Sheets/Slack.",
-      "prompt_file": "prompts/00_opportunity_scout.md"
+      "name": "Navlabs #2: Instant Quote / Estimate Calculator Embed",
+      "target_buyer": "US/UK/AU landscapers, movers, roofers, kitchen remodelers, wedding venues, commercial cleaners & caterers",
+      "real_sample_deliverable": "A real working 30-second estimate calculator tailored to their actual services that captures lead email/phone.",
+      "pricing_usd": { "one_time": 800, "monthly_care": 150 }
     },
-    "idea_03_ecom_competitor_intel": {
-      "id": "idea_03_ecom_competitor_intel",
+    "navlabs_03_restaurant_mobile_menu": {
+      "id": "navlabs_03_restaurant_mobile_menu",
       "rank": 3,
       "status": "queued",
-      "name": "Idea #3: Weekly Competitor Price, Bundle & Offer Tracker for DTC Brands",
-      "target_buyer": "US/UK/AU Shopify & DTC e-commerce brands ($1M-$20M/yr)",
-      "real_problem": "Founders and growth managers lose margin or conversion when competitors change pricing, launch bundles, or tweak free-shipping thresholds without them noticing.",
-      "real_sample_deliverable": "Live comparison sheet of 5 REAL direct competitors' SKU prices, bundles, promos, shipping thresholds, and positioning gaps (table + CSV).",
-      "pricing_tiers_usd": {
-        "starter_monthly": 800,
-        "growth_monthly": 1200,
-        "setup_fee": 300
-      },
-      "fulfillment_model": "Automated weekly competitor scrape + diff alert sent via email/Telegram/Google Sheet.",
-      "prompt_file": "prompts/00_opportunity_scout.md"
+      "name": "Navlabs #3: Mobile-First Menu & Direct Catering/Booking Site",
+      "target_buyer": "Independent US/UK/AU restaurants, cafes, bakeries & caterers stuck with blurry PDF menus",
+      "real_sample_deliverable": "Fast, mobile-first visual menu + direct catering/table booking page built from their real menu items and prices.",
+      "pricing_usd": { "one_time": 900, "monthly_care": 150 }
     },
-    "idea_04_b2b_doc_ops_automation": {
-      "id": "idea_04_b2b_doc_ops_automation",
+    "navlabs_04_client_status_portal": {
+      "id": "navlabs_04_client_status_portal",
       "rank": 4,
       "status": "queued",
-      "name": "Idea #4: Back-Office PDF/Invoice/RFQ-to-Sheet Automation",
-      "target_buyer": "US/UK/EU freight forwarders, accounting firms, wholesale distributors & property managers",
-      "real_problem": "Teams spend 15-30 hours/week manually copying PDF invoices, Bills of Lading, RFQs, or client documents into Excel/ERP/accounting software.",
-      "real_sample_deliverable": "Working extraction showcase turning messy industry PDFs/emails into clean structured CSV/Excel rows with anomaly flags.",
-      "pricing_tiers_usd": {
-        "starter_monthly": 900,
-        "growth_monthly": 1500,
-        "setup_fee": 1000
-      },
-      "fulfillment_model": "Lightweight Python + Gemini structured extraction pipeline connected to their email/Drive/Sheets.",
-      "prompt_file": "prompts/00_opportunity_scout.md"
+      "name": "Navlabs #4: Branded Client Status & Document Portal",
+      "target_buyer": "Interior designers, home builders, boutique accounting/tax firms, immigration consultants & auto shops",
+      "real_sample_deliverable": "Clean branded project milestone & document upload page replacing repetitive status calls.",
+      "pricing_usd": { "one_time": 1200, "monthly_care": 250 }
+    },
+    "navlabs_05_solo_pro_website": {
+      "id": "navlabs_05_solo_pro_website",
+      "rank": 5,
+      "status": "queued",
+      "name": "Navlabs #5: Personal Brand & Booking Website for Solo Consultants",
+      "target_buyer": "Independent US/UK/AU fractional CFOs, coaches, therapists, architects & photographers with no modern site",
+      "real_sample_deliverable": "Clean, live 1-page portfolio & booking website built from their real bio and work.",
+      "pricing_usd": { "one_time": 900, "monthly_care": 150 }
+    },
+    "navlabs_06_review_booster_microsite": {
+      "id": "navlabs_06_review_booster_microsite",
+      "rank": 6,
+      "status": "queued",
+      "name": "Navlabs #6: Branded Google Review & Referral Micro-Site",
+      "target_buyer": "Great local US/UK/AU service businesses with < 40 Google reviews losing map rank to bigger competitors",
+      "real_sample_deliverable": "1-tap Review & QR Card page routing happy clients to Google Reviews and private feedback to the owner.",
+      "pricing_usd": { "one_time": 650, "monthly_care": 150 }
     }
   }
 }
