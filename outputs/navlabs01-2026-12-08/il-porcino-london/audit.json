@@ -1,29 +1,29 @@
 {
-  "slug": "il-porcino-london",
-  "company_name": "Il Porcino",
-  "icp_score": 89,
-  "qualified": true,
-  "score_breakdown": {
-    "geo_ticket_fit": 27,
-    "automation_gap": 25,
-    "reachability": 18,
-    "demo_wow_factor": 19
-  },
-  "top_pain_points": [
-    "PDF menus frustrate mobile visitors looking up dishes and prices on Priory Road or from Google Maps",
-    "Lost evening and weekend covers when diners cannot quickly reserve a table or submit group enquiries online",
-    "Menu updates require re-exporting and re-uploading PDFs instead of clean web menu edits",
-    "Website presentation does not reflect the warm, authentic quality of an independent Muswell Hill trattoria"
-  ],
-  "estimated_monthly_leak_usd": 2500,
-  "recommended_retainer_usd": 150,
-  "recommended_setup_fee_usd": 950,
-  "micro_demo_concept": "Warm, editorial, mobile-first Italian trattoria website preview for Il Porcino featuring an interactive tappable menu (Antipasti, Pasta & Risotto, Secondi, Dolci & Wine) with dietary filter pills, sticky Reserve a Table CTA, and a clean table and private dining enquiry flow.",
-  "deliverable_scope_14_days": [
-    "Mobile-first editorial website redesign tailored to Il Porcino at 179 Priory Road",
-    "Full migration of current seasonal menus from PDF into a fast, tappable HTML menu with dietary tags",
-    "Direct table reservation and private dining enquiry form routed to info@ilporcino.co.uk with tap-to-call fallback",
-    "Local SEO structure for Muswell Hill and N8 Italian dining searches plus Google Business Profile link alignment",
-    "Launch on ilporcino.co.uk with optional ongoing seasonal menu and site update support"
-  ]
+    "slug":  "il-porcino-london",
+    "company_name":  "Il Porcino",
+    "icp_score":  89,
+    "qualified":  true,
+    "score_breakdown":  {
+                            "geo_ticket_fit":  27,
+                            "automation_gap":  25,
+                            "reachability":  18,
+                            "demo_wow_factor":  19
+                        },
+    "top_pain_points":  [
+                            "PDF menus frustrate mobile visitors looking up dishes and prices on Priory Road or from Google Maps",
+                            "Lost evening and weekend covers when diners cannot quickly reserve a table or submit group enquiries online",
+                            "Menu updates require re-exporting and re-uploading PDFs instead of clean web menu edits",
+                            "Website presentation does not reflect the warm, authentic quality of an independent Muswell Hill trattoria"
+                        ],
+    "estimated_monthly_leak_usd":  2500,
+    "recommended_retainer_usd":  220,
+    "recommended_setup_fee_usd":  2100,
+    "micro_demo_concept":  "Warm, editorial, mobile-first Italian trattoria website preview for Il Porcino featuring an interactive tappable menu (Antipasti, Pasta \u0026 Risotto, Secondi, Dolci \u0026 Wine) with dietary filter pills, sticky Reserve a Table CTA, and a clean table and private dining enquiry flow.",
+    "deliverable_scope_14_days":  [
+                                      "Mobile-first editorial website redesign tailored to Il Porcino at 179 Priory Road",
+                                      "Full migration of current seasonal menus from PDF into a fast, tappable HTML menu with dietary tags",
+                                      "Direct table reservation and private dining enquiry form routed to info@ilporcino.co.uk with tap-to-call fallback",
+                                      "Local SEO structure for Muswell Hill and N8 Italian dining searches plus Google Business Profile link alignment",
+                                      "Launch on ilporcino.co.uk with optional ongoing seasonal menu and site update support"
+                                  ]
 }

@@ -1,28 +1,28 @@
 {
-  "slug": "castro-family-landscaping-austin",
-  "company_name": "Castro Family Landscaping",
-  "icp_score": 91,
-  "qualified": true,
-  "score_breakdown": {
-    "geo_ticket_fit": 28,
-    "automation_gap": 26,
-    "reachability": 19,
-    "demo_wow_factor": 18
-  },
-  "top_pain_points": [
-    "High-ticket Austin hardscape, retaining wall, and drainage shoppers bounce when a site feels dated on mobile",
-    "No instant ballpark estimate tool leads to tire-kicker calls and lost leads who prefer self-serve pricing ranges before booking an on-site walk",
-    "Core local trust signals (family-owned since 2015, licensed and insured, Central Texas coverage) are not anchored above the fold with a frictionless quote CTA"
-  ],
-  "estimated_monthly_leak_usd": 3500,
-  "recommended_retainer_usd": 150,
-  "recommended_setup_fee_usd": 950,
-  "micro_demo_concept": "Mobile-first redesign preview of ctxlandscaping.com in an earthy luxury Texas landscaping aesthetic with sticky click-to-call, 6 structured service cards, and a working 30-second project estimate calculator for patios, sod, retaining walls, and drainage.",
-  "deliverable_scope_14_days": [
-    "Launch modern mobile-first redesigned website on ctxlandscaping.com with earthy Texas luxury branding",
-    "Deploy interactive 30-second project estimate calculator with instant ballpark ranges and on-site quote capture",
-    "Add sticky click-to-call (512) 337-6335 header and dedicated service sections for patios, drainage, retaining walls, sod, landscaping, and tree care",
-    "Configure local SEO metadata and service area coverage for Austin, Pflugerville, Round Rock, Cedar Park, Manor, and Elgin",
-    "Connect quote form notifications directly to admin@ctxlandscaping.com and run mobile speed and conversion QA"
-  ]
+    "slug":  "castro-family-landscaping-austin",
+    "company_name":  "Castro Family Landscaping",
+    "icp_score":  91,
+    "qualified":  true,
+    "score_breakdown":  {
+                            "geo_ticket_fit":  28,
+                            "automation_gap":  26,
+                            "reachability":  19,
+                            "demo_wow_factor":  18
+                        },
+    "top_pain_points":  [
+                            "High-ticket Austin hardscape, retaining wall, and drainage shoppers bounce when a site feels dated on mobile",
+                            "No instant ballpark estimate tool leads to tire-kicker calls and lost leads who prefer self-serve pricing ranges before booking an on-site walk",
+                            "Core local trust signals (family-owned since 2015, licensed and insured, Central Texas coverage) are not anchored above the fold with a frictionless quote CTA"
+                        ],
+    "estimated_monthly_leak_usd":  3500,
+    "recommended_retainer_usd":  225,
+    "recommended_setup_fee_usd":  2200,
+    "micro_demo_concept":  "Mobile-first redesign preview of ctxlandscaping.com in an earthy luxury Texas landscaping aesthetic with sticky click-to-call, 6 structured service cards, and a working 30-second project estimate calculator for patios, sod, retaining walls, and drainage.",
+    "deliverable_scope_14_days":  [
+                                      "Launch modern mobile-first redesigned website on ctxlandscaping.com with earthy Texas luxury branding",
+                                      "Deploy interactive 30-second project estimate calculator with instant ballpark ranges and on-site quote capture",
+                                      "Add sticky click-to-call (512) 337-6335 header and dedicated service sections for patios, drainage, retaining walls, sod, landscaping, and tree care",
+                                      "Configure local SEO metadata and service area coverage for Austin, Pflugerville, Round Rock, Cedar Park, Manor, and Elgin",
+                                      "Connect quote form notifications directly to admin@ctxlandscaping.com and run mobile speed and conversion QA"
+                                  ]
 }

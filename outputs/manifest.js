@@ -59,8 +59,8 @@ window.PIPELINE_MANIFEST = {
                                                                              "Core local trust signals (family-owned since 2015, licensed and insured, Central Texas coverage) are not anchored above the fold with a frictionless quote CTA"
                                                                          ],
                                                      "estimated_monthly_leak_usd":  3500,
-                                                     "recommended_retainer_usd":  150,
-                                                     "recommended_setup_fee_usd":  950,
+                                                     "recommended_retainer_usd":  225,
+                                                     "recommended_setup_fee_usd":  2200,
                                                      "micro_demo_concept":  "Mobile-first redesign preview of ctxlandscaping.com in an earthy luxury Texas landscaping aesthetic with sticky click-to-call, 6 structured service cards, and a working 30-second project estimate calculator for patios, sod, retaining walls, and drainage.",
                                                      "deliverable_scope_14_days":  [
                                                                                        "Launch modern mobile-first redesigned website on ctxlandscaping.com with earthy Texas luxury branding",
@@ -86,7 +86,7 @@ window.PIPELINE_MANIFEST = {
                                                                            "body":  "Hi team,\n\nI will stop bugging you after this note. If you ever want a look at the ctxlandscaping.com redesign preview and estimate calculator I put together, just reply here and I will send it right over.\n\nWishing you a great season across Austin and Round Rock.\n\nMonika\nNavlabs"
                                                                        },
                                                         "dm_short":  "Hi Castro Family Landscaping team, I mocked up a clean mobile-first redesign preview for ctxlandscaping.com with a 30-second project estimate calculator for Austin homeowners. Happy to send the preview link free to check out if you want to see it. - Monika, Navlabs",
-                                                        "loom_script_60s":  "Hey Castro Family Landscaping team, Monika from Navlabs here. I took a look at ctxlandscaping.com and saw you have been handling hardscapes, drainage, retaining walls, and sod across Austin since 2015. Because most homeowners check landscapers on their phone before calling, I put together a quick redesign preview for you. Up top you have a clean sticky header with one-tap calling to 512-337-6335 and a clear free estimate button. Right below your six core services is a working 30-second project estimate calculator. A homeowner in Austin, Round Rock, or Cedar Park can pick Patio, Sod, Retaining Wall, or Drainage, select small, medium, or large, see an honest ballpark range, and submit their details for an exact on-site quote. If you like how it looks, we can launch it on ctxlandscaping.com for a flat $950 setup plus optional $150 monthly care. Reply and I will send the live preview link over."
+                                                        "loom_script_60s":  "Hey Castro Family Landscaping team, Monika from Navlabs here. I took a look at ctxlandscaping.com and saw you have been handling hardscapes, drainage, retaining walls, and sod across Austin since 2015. Because most homeowners check landscapers on their phone before calling, I put together a quick redesign preview for you. Up top you have a clean sticky header with one-tap calling to 512-337-6335 and a clear free estimate button. Right below your six core services is a working 30-second project estimate calculator. A homeowner in Austin, Round Rock, or Cedar Park can pick Patio, Sod, Retaining Wall, or Drainage, select small, medium, or large, see an honest ballpark range, and submit their details for an exact on-site quote. If you like how it looks, we can launch it on ctxlandscaping.com for a flat $2,200 setup plus optional $225 monthly care. Reply and I will send the live preview link over."
                                                     },
                                        "files":  {
                                                      "sample_html":  "../outputs/navlabs01-2026-12-08/castro-family-landscaping-austin/sample.html"
@@ -140,8 +140,8 @@ window.PIPELINE_MANIFEST = {
                                                                              "High-intent visitors looking for Xero, QuickBooks, or Sage switches have no structured quote or 15-minute call capture flow"
                                                                          ],
                                                      "estimated_monthly_leak_usd":  3000,
-                                                     "recommended_retainer_usd":  190,
-                                                     "recommended_setup_fee_usd":  1050,
+                                                     "recommended_retainer_usd":  235,
+                                                     "recommended_setup_fee_usd":  2350,
                                                      "micro_demo_concept":  "A crisp, mobile-first UK Chartered Accountants homepage redesign for reedaccountants.co.uk featuring an interactive GBP Monthly Fee Estimator (Business Type, Annual Turnover slider, VAT and Payroll add-ons) paired with an instant quote request and 15-minute call booking modal.",
                                                      "deliverable_scope_14_days":  [
                                                                                        "Mobile-first homepage and core service pages built in a refined UK advisory design system",
@@ -220,8 +220,8 @@ window.PIPELINE_MANIFEST = {
                                                                              "Website presentation does not reflect the warm, authentic quality of an independent Muswell Hill trattoria"
                                                                          ],
                                                      "estimated_monthly_leak_usd":  2500,
-                                                     "recommended_retainer_usd":  150,
-                                                     "recommended_setup_fee_usd":  950,
+                                                     "recommended_retainer_usd":  220,
+                                                     "recommended_setup_fee_usd":  2100,
                                                      "micro_demo_concept":  "Warm, editorial, mobile-first Italian trattoria website preview for Il Porcino featuring an interactive tappable menu (Antipasti, Pasta \u0026 Risotto, Secondi, Dolci \u0026 Wine) with dietary filter pills, sticky Reserve a Table CTA, and a clean table and private dining enquiry flow.",
                                                      "deliverable_scope_14_days":  [
                                                                                        "Mobile-first editorial website redesign tailored to Il Porcino at 179 Priory Road",

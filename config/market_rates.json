@@ -1,0 +1,92 @@
+{
+  "pricing_philosophy": "Price at credible local boutique-freelancer / mid-market rates (~40-50% below full-service local agencies) in the client's native currency so quotes feel trustworthy, high-craft, and clearly high-ROI.",
+  "regions": {
+    "US": {
+      "currency": "USD",
+      "symbol": "$",
+      "local_agency_benchmark": {
+        "smb_website_redesign": "$4,000 - $10,000",
+        "website_plus_custom_tool": "$5,000 - $12,000",
+        "restaurant_menu_site": "$2,500 - $6,000",
+        "client_status_portal": "$4,500 - $10,000",
+        "monthly_care_retainer": "$150 - $400/mo"
+      },
+      "navlabs_recommended": {
+        "navlabs_01_website_redesign": { "one_time": 2200, "monthly_care": 225 },
+        "navlabs_02_quote_calculator": { "one_time": 1600, "monthly_care": 175 },
+        "navlabs_03_restaurant_mobile_menu": { "one_time": 1800, "monthly_care": 195 },
+        "navlabs_04_client_status_portal": { "one_time": 2800, "monthly_care": 295 },
+        "navlabs_05_solo_pro_website": { "one_time": 1800, "monthly_care": 175 },
+        "navlabs_06_review_booster_microsite": { "one_time": 1200, "monthly_care": 175 }
+      }
+    },
+    "UK_LONDON": {
+      "currency": "GBP",
+      "symbol": "£",
+      "local_agency_benchmark": {
+        "smb_website_redesign": "£4,000 - £12,000",
+        "website_plus_custom_tool": "£5,000 - £15,000",
+        "restaurant_menu_site": "£1,500 - £6,000",
+        "client_status_portal": "£4,000 - £10,000",
+        "monthly_care_retainer": "£120 - £350/mo"
+      },
+      "navlabs_recommended": {
+        "navlabs_01_website_redesign": { "one_time": 2200, "monthly_care": 220 },
+        "navlabs_02_quote_calculator": { "one_time": 1450, "monthly_care": 165 },
+        "navlabs_03_restaurant_mobile_menu": { "one_time": 1650, "monthly_care": 175 },
+        "navlabs_04_client_status_portal": { "one_time": 2500, "monthly_care": 250 },
+        "navlabs_05_solo_pro_website": { "one_time": 1600, "monthly_care": 165 },
+        "navlabs_06_review_booster_microsite": { "one_time": 1000, "monthly_care": 150 }
+      }
+    },
+    "UK_REGIONAL": {
+      "currency": "GBP",
+      "symbol": "£",
+      "local_agency_benchmark": {
+        "smb_website_redesign": "£2,500 - £6,000",
+        "website_plus_custom_tool": "£3,000 - £8,000",
+        "restaurant_menu_site": "£1,250 - £3,000",
+        "client_status_portal": "£3,000 - £7,000",
+        "monthly_care_retainer": "£100 - £300/mo"
+      },
+      "navlabs_recommended": {
+        "navlabs_01_website_redesign": { "one_time": 1850, "monthly_care": 185 },
+        "navlabs_02_quote_calculator": { "one_time": 1250, "monthly_care": 150 },
+        "navlabs_03_restaurant_mobile_menu": { "one_time": 1400, "monthly_care": 150 },
+        "navlabs_04_client_status_portal": { "one_time": 2200, "monthly_care": 220 },
+        "navlabs_05_solo_pro_website": { "one_time": 1400, "monthly_care": 150 },
+        "navlabs_06_review_booster_microsite": { "one_time": 900, "monthly_care": 140 }
+      }
+    },
+    "AUSTRALIA": {
+      "currency": "AUD",
+      "symbol": "A$",
+      "local_agency_benchmark": {
+        "smb_website_redesign": "A$3,000 - A$10,000",
+        "website_plus_custom_tool": "A$5,000 - A$12,000",
+        "monthly_care_retainer": "A$100 - A$300/mo"
+      },
+      "navlabs_recommended": {
+        "navlabs_01_website_redesign": { "one_time": 2800, "monthly_care": 250 },
+        "navlabs_02_quote_calculator": { "one_time": 2000, "monthly_care": 200 },
+        "navlabs_03_restaurant_mobile_menu": { "one_time": 2400, "monthly_care": 220 },
+        "navlabs_04_client_status_portal": { "one_time": 3500, "monthly_care": 300 }
+      }
+    },
+    "UAE_DUBAI": {
+      "currency": "AED",
+      "symbol": "AED ",
+      "local_agency_benchmark": {
+        "smb_website_redesign": "AED 5,000 - AED 18,000",
+        "website_plus_custom_tool": "AED 10,000 - AED 25,000",
+        "monthly_care_retainer": "AED 500 - AED 1,500/mo"
+      },
+      "navlabs_recommended": {
+        "navlabs_01_website_redesign": { "one_time": 7500, "monthly_care": 850 },
+        "navlabs_02_quote_calculator": { "one_time": 5500, "monthly_care": 700 },
+        "navlabs_03_restaurant_mobile_menu": { "one_time": 6500, "monthly_care": 750 },
+        "navlabs_04_client_status_portal": { "one_time": 9500, "monthly_care": 1000 }
+      }
+    }
+  }
+}
