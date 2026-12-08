@@ -27,6 +27,7 @@ enricher_prompt_doc = (PROMPTS_DIR / "01b_enricher.md").read_text(encoding="utf-
 qualifier_prompt_doc = (PROMPTS_DIR / "02_qualifier.md").read_text(encoding="utf-8")
 builder_prompt_doc = (PROMPTS_DIR / "03_builder.md").read_text(encoding="utf-8")
 outreach_prompt_doc = (PROMPTS_DIR / "04_outreach.md").read_text(encoding="utf-8")
+reviewer_prompt_doc = (PROMPTS_DIR / "05_human_reviewer.md").read_text(encoding="utf-8")
 
 prospect_schema = json.loads((SCHEMAS_DIR / "prospect.schema.json").read_text(encoding="utf-8"))
 enrichment_schema = json.loads((SCHEMAS_DIR / "enrichment.schema.json").read_text(encoding="utf-8"))
@@ -180,6 +181,26 @@ Generate the hyper-personalized 3-touch email sequence, short DM, and 60s Loom s
     )
 
     (target_dir / "outreach.json").write_text(json.dumps(outreach, indent=2), encoding="utf-8")
+
+    # Stage 5: Human Customer-Perspective Reviewer ("5-Second Busy Owner Test")
+    review_notes = await agent(
+        f"""{reviewer_prompt_doc}
+
+---
+FILES TO REVIEW & SIMPLIFY IF NEEDED:
+1. {demo_path}
+2. {audit_html_path}
+3. {str(target_dir / "outreach.json")}
+
+Read these files as a busy {p['company_name']} owner opening them on your phone.
+Ensure there is a clear 3-step 'How to Try This in 15 Seconds' guide at the top of demo.html, warm human language, zero AI clichés, and zero encoding issues. Edit any file that needs improvement, then return a 1-sentence summary.
+""",
+        schema={"type": "string"},
+        role=f"Human Reviewer: {p['company_name']}",
+        model="flash",
+    )
+    outreach = json.loads((target_dir / "outreach.json").read_text(encoding="utf-8"))
+    log(f"Human Review ({p['company_name']}): {review_notes}")
 
     return {
         "slug": slug,

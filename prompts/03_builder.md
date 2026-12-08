@@ -11,7 +11,11 @@ Write two self-contained files into `outputs/<run_id>/<slug>/`:
 
 ### 1. `demo.html` (Interactive Micro-Demo)
 - Single self-contained HTML file (inline CSS + vanilla JS, no broken external CDN dependencies).
-- Branded with the prospect's **actual company name, street address, phone, opening hours, and real team/practitioner roster** from the Enrichment Dossier (`enrichment.json`), with a subtle top banner: *"Interactive Prototype prepared for [Company Name] — Live AI Workflow Preview"*.
+- Branded with the prospect's **actual company name, street address, phone, opening hours, and real team/practitioner roster** from the Enrichment Dossier (`enrichment.json`), with a subtle top banner: *"Interactive Preview prepared for [Company Name]"*.
+- **Mandatory 5-Second Clarity Strip (Right Below the Header):** Include a clean, plain-English 3-step visual strip so a busy owner on their phone immediately understands what they are looking at:
+  1. **Step 1 — Try as a Customer:** Tap a sample question below (what your website/WhatsApp visitor sees).
+  2. **Step 2 — See What Your Team Gets:** Watch the handover card fill in automatically for reception.
+  3. **Step 3 — Check the Value:** Adjust the sliders at the bottom with your own numbers.
 - Must include **two genuinely interactive modules**:
   1. **Interactive AI Intake & Qualification Concierge:** Lets the business owner click 3–4 hyper-specific customer scenarios grounded in their **real signature treatments, exact published fees (when available), and real opening-hours gap** (or type a custom inquiry), watch the AI triage the lead, route to the **exact right named practitioner/department**, and populate a live **CRM / Reception Triage Card**.
   2. **Live Missed-Lead Revenue Recovery Calculator:** Interactive sliders (monthly inquiries, after-hours/slow-reply drop-off %, average case/job value) showing real-time monthly & annual recovered revenue (in local currency + USD when outside the US) vs. retainer cost.

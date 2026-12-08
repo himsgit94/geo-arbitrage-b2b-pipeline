@@ -2,13 +2,14 @@
 
 A lean, small-to-medium **4-agent B2B client acquisition & micro-demo pipeline** built for India → US/UK/EU AI workflow retainers (\$1,500–\$4,000/month).
 
-## How It Works (5-Agent Pipeline)
-1. **Lead Scout (`prompts/01_scout.md`)** — Finds real, independent US/UK/EU SMBs and verifies concrete website/intake gaps.
-2. **Deep Site Enricher & Tailor (`prompts/01b_enricher.md`)** — Scrapes/researches each prospect's live domain (`site:<domain>`) to extract real team/doctor names, exact opening hours & coverage gaps, published fees, and signature differentiators (`enrichment.json`).
-3. **Qualifier & ROI Auditor (`prompts/02_qualifier.md`)** — Scores each enriched lead (0–100) and computes conservative monthly recovered-revenue math.
-4. **Micro-Project Builder (`prompts/03_builder.md`)** — Builds a hyper-personalized interactive `demo.html` (with real practitioner routing, real hours, and published fees) + 1-page `audit.html` for every qualified lead.
-5. **Outreach Copywriter (`prompts/04_outreach.md`)** — Drafts a natural 3-touch email sequence, LinkedIn/contact-form DM, and 60-second Loom script anchored to the enriched findings.
-6. **HITL Review Dashboard (`dashboard/index.html`)** — Open directly in your browser or on mobile via GitHub Pages to preview live demos, edit/approve drafts, and export approved leads to CSV.
+## How It Works (6-Agent Pipeline)
+1. **Lead Scout (`prompts/01_scout.md`)** — Finds real, independent US/UK/EU SMBs with verified growth-intent signals (active ads, hiring front desk, expanding, or review callback complaints).
+2. **Deep Site Enricher & Tailor (`prompts/01b_enricher.md`)** — Checks live website widgets + researches each prospect's domain to extract real team/doctor names, exact opening hours, published fees, and buying-intent signals (`enrichment.json`).
+3. **Qualifier & ROI Auditor (`prompts/02_qualifier.md`)** — Scores each enriched lead (0–100) and calibrates the angle (revenue recovery vs. front-desk relief).
+4. **Micro-Project Builder (`prompts/03_builder.md`)** — Builds a hyper-personalized, mobile-friendly interactive `demo.html` (with a 3-step 15-second guide) + 1-page `audit.html`.
+5. **Outreach Copywriter (`prompts/04_outreach.md`)** — Drafts natural, plain-ASCII human emails, short DM, and 60-second Loom script.
+6. **Human Customer-Perspective Reviewer (`prompts/05_human_reviewer.md`)** — Runs the "5-Second Busy Owner Test" on every demo, audit, and email to simplify UX and strip out any AI-sounding language before publishing.
+7. **HITL Review Dashboard (`dashboard/index.html`)** — Open directly in your browser or on mobile via GitHub Pages to preview live demos, copy subject/body separately, approve drafts, and export CSV.
 
 ## Running Modes (Hybrid)
 
