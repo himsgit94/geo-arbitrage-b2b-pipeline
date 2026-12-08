@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Executive Brief - City Dental Care, Edinburgh</title>
+  <title>1-Page Summary - City Dental Care, Edinburgh</title>
   <style>
     :root {
       --navy: #0f2942;
@@ -22,32 +22,27 @@
       background: var(--bg);
       color: var(--text);
       line-height: 1.5;
-      padding: 24px 16px;
+      padding: 20px 14px;
     }
 
     .sheet {
-      max-width: 860px;
+      max-width: 820px;
       margin: 0 auto;
       background: #ffffff;
       border: 1px solid var(--border);
       border-radius: 12px;
-      padding: 30px 34px;
+      padding: 28px 30px;
       box-shadow: 0 6px 24px rgba(15, 41, 66, 0.08);
     }
 
     .header {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: flex-start;
-      gap: 14px;
-      padding-bottom: 16px;
+      padding-bottom: 14px;
       border-bottom: 2px solid var(--navy);
       margin-bottom: 18px;
     }
 
     .header h1 {
-      font-size: 1.45rem;
+      font-size: 1.4rem;
       color: var(--navy);
       letter-spacing: -0.01em;
     }
@@ -55,29 +50,7 @@
     .subtitle {
       font-size: 0.86rem;
       color: var(--muted);
-      margin-top: 3px;
-    }
-
-    .score-box {
-      background: var(--navy);
-      color: #ffffff;
-      padding: 10px 16px;
-      border-radius: 10px;
-      text-align: right;
-      min-width: 150px;
-    }
-
-    .score-box .kicker {
-      font-size: 0.7rem;
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-      color: #99f6e4;
-    }
-
-    .score-box .score {
-      font-size: 1.45rem;
-      font-weight: 700;
-      line-height: 1.2;
+      margin-top: 4px;
     }
 
     .cta-banner {
@@ -90,13 +63,13 @@
       justify-content: space-between;
       align-items: center;
       gap: 12px;
-      margin-bottom: 20px;
+      margin-bottom: 18px;
     }
 
     .cta-banner p {
-      font-size: 0.88rem;
+      font-size: 0.9rem;
       color: var(--navy);
-      max-width: 560px;
+      max-width: 520px;
     }
 
     .btn-demo {
@@ -115,62 +88,6 @@
       background: #0f766e;
     }
 
-    .grid-2 {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 18px;
-      margin-bottom: 18px;
-    }
-
-    @media (max-width: 700px) {
-      .grid-2 { grid-template-columns: 1fr; }
-      .sheet { padding: 20px; }
-    }
-
-    .section-box {
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 14px 16px;
-    }
-
-    .section-box h2 {
-      font-size: 0.92rem;
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
-      color: var(--navy);
-      margin-bottom: 10px;
-      border-bottom: 1px solid var(--border);
-      padding-bottom: 6px;
-    }
-
-    ul.clean-list {
-      margin-left: 16px;
-      font-size: 0.86rem;
-      color: var(--text);
-    }
-
-    ul.clean-list li {
-      margin-bottom: 6px;
-    }
-
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      font-size: 0.84rem;
-    }
-
-    th, td {
-      text-align: left;
-      padding: 6px 8px;
-      border-bottom: 1px solid var(--border);
-    }
-
-    th {
-      color: var(--muted);
-      font-weight: 600;
-      background: #f8fafc;
-    }
-
     .metrics-row {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
@@ -178,8 +95,16 @@
       margin-bottom: 18px;
     }
 
-    @media (max-width: 600px) {
-      .metrics-row { grid-template-columns: 1fr; }
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      margin-bottom: 16px;
+    }
+
+    @media (max-width: 680px) {
+      .grid-2, .metrics-row { grid-template-columns: 1fr; }
+      .sheet { padding: 20px; }
     }
 
     .metric-pill {
@@ -198,10 +123,54 @@
     }
 
     .metric-pill .m-val {
-      font-size: 1.15rem;
+      font-size: 1.1rem;
       font-weight: 700;
       color: var(--navy);
       margin-top: 2px;
+    }
+
+    .section-box {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px 16px;
+    }
+
+    .section-box h2 {
+      font-size: 0.9rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--navy);
+      margin-bottom: 10px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 6px;
+    }
+
+    ul.clean-list {
+      margin-left: 16px;
+      font-size: 0.88rem;
+      color: var(--text);
+    }
+
+    ul.clean-list li {
+      margin-bottom: 7px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.85rem;
+    }
+
+    th, td {
+      text-align: left;
+      padding: 6px 8px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    th {
+      color: var(--muted);
+      font-weight: 600;
+      background: #f8fafc;
     }
 
     .footer {
@@ -213,7 +182,7 @@
       justify-content: space-between;
       align-items: center;
       gap: 8px;
-      font-size: 0.8rem;
+      font-size: 0.82rem;
       color: var(--muted);
     }
 
@@ -232,56 +201,49 @@
       body { background: #ffffff; padding: 0; }
       .sheet { border: none; box-shadow: none; padding: 0; max-width: 100%; }
       .print-btn { display: none; }
-      .cta-banner { break-inside: avoid; }
     }
   </style>
 </head>
 <body>
   <article class="sheet">
     <header class="header">
-      <div>
-        <h1>Executive Brief: City Dental Care, Edinburgh</h1>
-        <p class="subtitle">9 Earl Grey Street, Tollcross, Edinburgh, EH3 9BN | Tel: 0131 228 2442 | WhatsApp: 07352 038861 | info@citydentalcare.co.uk</p>
-        <p class="subtitle">Team: 7 GDC-registered dentists (including Dr. Amir Hussein Shahrbabaki) + 2 dental therapists | Hours: Mon-Thu 08:30-20:00, Fri 08:30-17:00, Closed Sat &amp; Sun</p>
-      </div>
-      <div class="score-box">
-        <div class="kicker">Practice Fit Score</div>
-        <div class="score">90 / 100</div>
-      </div>
+      <h1>Weekend Enquiry Summary: City Dental Care, Edinburgh</h1>
+      <p class="subtitle">9 Earl Grey Street, Tollcross, EH3 9BN | Tel: 0131 228 2442 | WhatsApp: 07352 038861</p>
+      <p class="subtitle">Team: 7 GDC-registered dentists (including Dr. Amir Hussein Shahrbabaki) + 2 dental therapists | Open Mon-Thu 8:30am-8pm, Fri 8:30am-5pm</p>
     </header>
 
     <div class="cta-banner">
-      <p><strong>Interactive Prototype Ready:</strong> Test how City Dental Care's published fees, 0% finance (£250-£5,000), and Monday 08:30 Reception Summary work on weekend WhatsApp and web enquiries.</p>
-      <a class="btn-demo" href="./demo.html">Open Interactive Demo</a>
+      <p><strong>Try the 15-Second Preview:</strong> See how weekend WhatsApp and website messages are answered with your exact fees and turned into a clean Monday 8:30am reception card.</p>
+      <a class="btn-demo" href="./demo.html">Open Live Demo</a>
     </div>
 
     <section class="metrics-row">
       <div class="metric-pill">
-        <div class="m-label">Weekend Unanswered Window</div>
-        <div class="m-val">63.5 Hours / Week</div>
+        <div class="m-label">Weekend Closed Window</div>
+        <div class="m-val">Fri 5pm - Mon 8:30am</div>
       </div>
       <div class="metric-pill">
-        <div class="m-label">Est. Monthly Missed Opportunity</div>
-        <div class="m-val">$6,200 (~£4,900)</div>
+        <div class="m-label">Est. Monthly Recovered Value</div>
+        <div class="m-val">~£4,000 / month</div>
       </div>
       <div class="metric-pill">
-        <div class="m-label">14-Day Rollout Investment</div>
-        <div class="m-val">$1,500 Setup | $2,000/mo</div>
+        <div class="m-label">14-Day Pilot Pricing</div>
+        <div class="m-val">£1,200 Setup | £1,550/mo</div>
       </div>
     </section>
 
     <section class="grid-2">
       <div class="section-box">
-        <h2>Key Findings &amp; Bottlenecks</h2>
+        <h2>What We Noticed</h2>
         <ul class="clean-list">
-          <li><strong>Strong existing funnel:</strong> Transparent fee guide, free cosmetic consultations (deposit credited/refunded), 0% finance (£250-£5,000), late Mon-Thu hours until 20:00, and a dedicated WhatsApp estimate line (07352 038861).</li>
-          <li><strong>Weekend conversion gap:</strong> Closing Friday 17:00 to Monday 08:30 leaves Saturday and Sunday Invisalign, veneer, and implant messages waiting over 60 hours for a first reply.</li>
-          <li><strong>Monday 08:30 reception rush:</strong> Front-desk staff face mixed urgent toothache calls, £85 new patient exams, £110 GBT hygiene bookings, and cosmetic enquiries without pre-sorted notes for the 7-dentist team.</li>
+          <li><strong>Clear, patient-friendly setup:</strong> Published fee guide, free cosmetic consultations (deposit credited/refunded), 0% finance (£250-£5,000), late Mon-Thu hours until 8pm, and a WhatsApp line (07352 038861).</li>
+          <li><strong>The weekend gap:</strong> Closing Friday 5pm to Monday 8:30am means Saturday and Sunday Invisalign, veneer, and implant questions wait over 60 hours for a reply.</li>
+          <li><strong>Monday morning pressure:</strong> Reception starts the week juggling urgent toothache calls, £85 exams, £110 GBT hygiene bookings, and cosmetic enquiries all at once.</li>
         </ul>
       </div>
 
       <div class="section-box">
-        <h2>Verified Published Fee Snapshot</h2>
+        <h2>Your Published Fees Used in the Demo</h2>
         <table>
           <thead>
             <tr><th>Treatment / Offer</th><th>Published Fee</th></tr>
@@ -298,36 +260,19 @@
       </div>
     </section>
 
-    <section class="grid-2" style="margin-bottom:0;">
-      <div class="section-box">
-        <h2>14-Day Pilot Scope</h2>
-        <ul class="clean-list">
-          <li>Load City Dental Care's exact published fee guide, refundable deposit terms, and 0% finance rules (£250-£5,000).</li>
-          <li>Launch 24/7 weekend and after-hours response across web and WhatsApp (Fri 17:00 - Mon 08:30).</li>
-          <li>Separate urgent Monday slots, £85 new patient exams, £110 GBT hygiene, and cosmetic/implant consultations.</li>
-          <li>Deliver an automated Monday 08:00 Reception Summary highlighting Mon-Thu evening (up to 20:00) requests for the 7-dentist team.</li>
-        </ul>
-      </div>
-
-      <div class="section-box">
-        <h2>Fit Score Breakdown (90 / 100)</h2>
-        <table>
-          <thead>
-            <tr><th>Dimension</th><th>Score</th></tr>
-          </thead>
-          <tbody>
-            <tr><td>Location &amp; Treatment Mix Fit (Edinburgh)</td><td>27 / 30</td></tr>
-            <tr><td>Weekend &amp; Intake Automation Gap</td><td>27 / 30</td></tr>
-            <tr><td>Direct Reachability (Email, Phone, WhatsApp)</td><td>18 / 20</td></tr>
-            <tr><td>Interactive Prototype Clarity &amp; Value</td><td>18 / 20</td></tr>
-          </tbody>
-        </table>
-      </div>
+    <section class="section-box">
+      <h2>What a 14-Day Pilot Covers</h2>
+      <ul class="clean-list">
+        <li>Load City Dental Care's exact published fee guide, refundable consultation deposit terms, and 0% finance rules (£250-£5,000).</li>
+        <li>Reply instantly to weekend and after-hours website and WhatsApp enquiries (Fri 5pm - Mon 8:30am).</li>
+        <li>Separate urgent Monday toothache requests from £85 new patient exams, £110 GBT hygiene, and cosmetic/implant consultations.</li>
+        <li>Send a clean Monday 8:30am reception summary highlighting Mon-Thu evening (until 8pm) requests for your 7-dentist team.</li>
+      </ul>
     </section>
 
     <footer class="footer">
-      <span>Prepared for City Dental Care, Edinburgh by Himanshu. *Free initial consultations for Invisalign, veneers, composite bonding, and whitening (deposit credited/refunded).</span>
-      <button class="print-btn" type="button" onclick="window.print()">Print 1-Page Brief</button>
+      <span>Prepared for Dr. Shahrbabaki and the City Dental Care team by Himanshu. *Free cosmetic consults for Invisalign, veneers, bonding, and whitening (deposit credited/refunded).</span>
+      <button class="print-btn" type="button" onclick="window.print()">Print Page</button>
     </footer>
   </article>
 </body>
