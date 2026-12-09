@@ -1,7 +1,7 @@
 window.NAVLABS_TRACKER = {
     "wave_id":  "navlabs-wave1-top10",
     "sender":  "Monika | Client Partnerships, Navlabs \u003cnavlabs.global@gmail.com\u003e",
-    "updated_at":  "2026-12-09T09:05:00+05:30",
+    "updated_at":  "2026-12-09T10:02:00+05:30",
     "emails":  [
                    {
                        "id":  1,
@@ -172,11 +172,12 @@ window.NAVLABS_TRACKER = {
                        "market_rate":  "A$3,500 + A$300/mo",
                        "preview_url":  "",
                        "preview_ready":  false,
-                       "status":  "Drafted",
-                       "sent_at":  "",
+                       "status":  "Sent",
+                       "sent_at":  "2026-12-09 10:01 IST",
                        "notes":  "Day 2 AU | Product: Branded Client Project-Status Portal + Quote Estimator",
                        "subject":  "Complimentary client portal preview for Beau Reno",
-                       "body":  "Hello Beau Reno Team,\n\nAt Navlabs, we build lightweight branded client portals and project estimate tools for residential design-and-build studios across Australia, the UK, and the US.\n\nAfter reviewing beaureno.com.au, we see a practical way to give your Eastern Suburbs renovation clients a private milestone and selections link so they can check progress anytime without chasing updates by email or phone. We would be glad to prepare a complimentary, tailored preview for Beau Reno with no obligation.\n\nWould you like us to share a private preview link?\n\nWarm regards,\n\nMonika\nClient Partnerships, Navlabs"
+                       "body":  "Hello Beau Reno Team,\n\nAt Navlabs, we build lightweight branded client portals and project estimate tools for residential design-and-build studios across Australia, the UK, and the US.\n\nAfter reviewing beaureno.com.au, we see a practical way to give your Eastern Suburbs renovation clients a private milestone and selections link so they can check progress anytime without chasing updates by email or phone. We would be glad to prepare a complimentary, tailored preview for Beau Reno with no obligation.\n\nWould you like us to share a private preview link?\n\nWarm regards,\n\nMonika\nClient Partnerships, Navlabs",
+                       "gmail_thread_id":  "1a25911d59caa9b7"
                    },
                    {
                        "id":  12,
@@ -187,11 +188,12 @@ window.NAVLABS_TRACKER = {
                        "market_rate":  "A$3,500 + A$300/mo",
                        "preview_url":  "",
                        "preview_ready":  false,
-                       "status":  "Drafted",
-                       "sent_at":  "",
+                       "status":  "Sent",
+                       "sent_at":  "2026-12-09 10:01 IST",
                        "notes":  "Day 2 AU | Product: Branded Client Project-Status \u0026 Document Portal",
                        "subject":  "Complimentary client portal preview for Scon Group",
-                       "body":  "Hello Scon Group Team,\n\nAt Navlabs, we build lightweight branded client portals and renovation scope estimators for home remodeling firms across Australia, the UK, and the US.\n\nAfter reviewing scongroup.com.au, we see a clear opportunity to give your Melbourne remodeling clients a clean milestone and document portal so they can track schedules and approvals in one place instead of scattered email threads. We would be glad to prepare a complimentary, tailored preview for Scon Group with no obligation.\n\nWould you like us to share a private preview link?\n\nWarm regards,\n\nMonika\nClient Partnerships, Navlabs"
+                       "body":  "Hello Scon Group Team,\n\nAt Navlabs, we build lightweight branded client portals and renovation scope estimators for home remodeling firms across Australia, the UK, and the US.\n\nAfter reviewing scongroup.com.au, we see a clear opportunity to give your Melbourne remodeling clients a clean milestone and document portal so they can track schedules and approvals in one place instead of scattered email threads. We would be glad to prepare a complimentary, tailored preview for Scon Group with no obligation.\n\nWould you like us to share a private preview link?\n\nWarm regards,\n\nMonika\nClient Partnerships, Navlabs",
+                       "gmail_thread_id":  "1a25911eba1d085b"
                    },
                    {
                        "id":  13,
@@ -202,11 +204,12 @@ window.NAVLABS_TRACKER = {
                        "market_rate":  "A$3,500 + A$300/mo",
                        "preview_url":  "",
                        "preview_ready":  false,
-                       "status":  "Drafted",
-                       "sent_at":  "",
+                       "status":  "Sent",
+                       "sent_at":  "2026-12-09 10:01 IST",
                        "notes":  "Day 2 AU | Product: Branded Client Milestone \u0026 Selections Portal",
                        "subject":  "Complimentary client portal preview for Cysha Design Studio",
-                       "body":  "Hello Cysha Design Studio Team,\n\nAt Navlabs, we design bespoke, lightweight client portals for boutique residential interior studios across Australia, the UK, and the US.\n\nAfter reviewing cysha.com.au, we see a refined way to give your North Shore renovation and new-build clients a private page for design milestones, finishes approvals, and key documents without bloated project software. We would be glad to prepare a complimentary, tailored preview for Cysha Design Studio with no obligation.\n\nWould you like us to share a private preview link?\n\nWarm regards,\n\nMonika\nClient Partnerships, Navlabs"
+                       "body":  "Hello Cysha Design Studio Team,\n\nAt Navlabs, we design bespoke, lightweight client portals for boutique residential interior studios across Australia, the UK, and the US.\n\nAfter reviewing cysha.com.au, we see a refined way to give your North Shore renovation and new-build clients a private page for design milestones, finishes approvals, and key documents without bloated project software. We would be glad to prepare a complimentary, tailored preview for Cysha Design Studio with no obligation.\n\nWould you like us to share a private preview link?\n\nWarm regards,\n\nMonika\nClient Partnerships, Navlabs",
+                       "gmail_thread_id":  "1a25912036601cc9"
                    },
                    {
                        "id":  14,
@@ -217,11 +220,12 @@ window.NAVLABS_TRACKER = {
                        "market_rate":  "A$3,500 + A$300/mo",
                        "preview_url":  "",
                        "preview_ready":  false,
-                       "status":  "Drafted",
-                       "sent_at":  "",
+                       "status":  "Sent",
+                       "sent_at":  "2026-12-09 10:01 IST",
                        "notes":  "Day 2 AU | Contact: James Cooper | Product: Branded Client Portal",
                        "subject":  "Complimentary client portal preview for Sanctum Design",
-                       "body":  "Hello James and Sanctum Design Team,\n\nAt Navlabs, we build lightweight branded client portals for residential interior and refurbishment studios across Australia, the UK, and the US.\n\nAfter reviewing sanctumdesign.com.au, we see a clean way to give your Sydney renovation clients a single private link to view project milestones, styling selections, and handover notes instead of chasing status updates. We would be glad to prepare a complimentary, tailored preview for Sanctum Design with no obligation.\n\nWould you like us to share a private preview link?\n\nWarm regards,\n\nMonika\nClient Partnerships, Navlabs"
+                       "body":  "Hello James and Sanctum Design Team,\n\nAt Navlabs, we build lightweight branded client portals for residential interior and refurbishment studios across Australia, the UK, and the US.\n\nAfter reviewing sanctumdesign.com.au, we see a clean way to give your Sydney renovation clients a single private link to view project milestones, styling selections, and handover notes instead of chasing status updates. We would be glad to prepare a complimentary, tailored preview for Sanctum Design with no obligation.\n\nWould you like us to share a private preview link?\n\nWarm regards,\n\nMonika\nClient Partnerships, Navlabs",
+                       "gmail_thread_id":  "1a259121c514db12"
                    },
                    {
                        "id":  15,
@@ -232,11 +236,12 @@ window.NAVLABS_TRACKER = {
                        "market_rate":  "A$3,500 + A$300/mo",
                        "preview_url":  "",
                        "preview_ready":  false,
-                       "status":  "Drafted",
-                       "sent_at":  "",
+                       "status":  "Sent",
+                       "sent_at":  "2026-12-09 10:01 IST",
                        "notes":  "Day 2 AU | Contact: Marisa | Product: Branded Client Portal + Scope Estimator",
                        "subject":  "Complimentary client portal preview for Savvy Interiors by Design",
-                       "body":  "Hello Marisa,\n\nAt Navlabs, we design lightweight branded client portals and project scope tools for independent interior design studios across Australia, the UK, and the US.\n\nAfter reviewing savvybd.com.au, we see a practical way to give your Melbourne renovation clients a clean private page for spatial layouts, milestones, and approvals while helping new prospects estimate project scope upfront. We would be glad to prepare a complimentary, tailored preview for Savvy Interiors by Design with no obligation.\n\nWould you like us to share a private preview link?\n\nWarm regards,\n\nMonika\nClient Partnerships, Navlabs"
+                       "body":  "Hello Marisa,\n\nAt Navlabs, we design lightweight branded client portals and project scope tools for independent interior design studios across Australia, the UK, and the US.\n\nAfter reviewing savvybd.com.au, we see a practical way to give your Melbourne renovation clients a clean private page for spatial layouts, milestones, and approvals while helping new prospects estimate project scope upfront. We would be glad to prepare a complimentary, tailored preview for Savvy Interiors by Design with no obligation.\n\nWould you like us to share a private preview link?\n\nWarm regards,\n\nMonika\nClient Partnerships, Navlabs",
+                       "gmail_thread_id":  "1a259123aacbf772"
                    }
                ]
 };
