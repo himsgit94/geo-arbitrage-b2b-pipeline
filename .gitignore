@@ -1,4 +1,5 @@
 standalone/.env
+standalone/latest_telegram.txt
 data/
 __pycache__/
 *.pyc

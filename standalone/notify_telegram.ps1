@@ -1,6 +1,5 @@
 param(
-    [Parameter(Mandatory = $true)]
-    [string]$MessageFile
+    [string]$MessageFile = 'd:\AI STUFF\testproject\standalone\latest_telegram.txt'
 )
 
 $ErrorActionPreference = 'Stop'
