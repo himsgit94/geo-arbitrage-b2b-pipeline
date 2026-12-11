@@ -1,7 +1,7 @@
 window.NAVLABS_TRACKER = {
     "wave_id":  "navlabs-wave1-top10",
     "sender":  "Monika | Client Partnerships, Navlabs \u003cnavlabs.global@gmail.com\u003e",
-    "updated_at":  "2026-12-10T10:39:00+05:30",
+    "updated_at":  "2026-12-11T09:05:00+05:30",
     "emails":  [
                    {
                        "id":  1,
@@ -14,10 +14,11 @@ window.NAVLABS_TRACKER = {
                        "preview_ready":  true,
                        "status":  "Sent",
                        "sent_at":  "2026-12-08 18:13 IST",
-                       "notes":  "Flagship preview ready (ui-ux-pro-max + frontend-design)",
+                       "notes":  "Flagship preview ready (ui-ux-pro-max + frontend-design) | Day-3 follow-up drafted 2026-12-11",
                        "subject":  "Complimentary website preview for Castro Family Landscaping",
                        "body":  "Hello Castro Family Landscaping Team,\n\nAt Navlabs, we design modern, mobile-first websites and customer inquiry tools for established local businesses across the US and UK.\n\nAfter reviewing ctxlandscaping.com, we see a clear opportunity to elevate your mobile presence and make it easier for Austin homeowners to request project estimates directly. We would be glad to share a complimentary, tailored homepage preview for Castro Family Landscaping so you can see the difference firsthand, with no obligation.\n\nWould you like us to send over the private preview link?\n\nWarm regards,\n\nMonika\nClient Partnerships, Navlabs",
-                       "gmail_thread_id":  "1a255ad7b21dabb5"
+                       "gmail_thread_id":  "1a255ad7b21dabb5",
+                       "followup_1_drafted":  true
                    },
                    {
                        "id":  2,
@@ -30,10 +31,11 @@ window.NAVLABS_TRACKER = {
                        "preview_ready":  true,
                        "status":  "Sent",
                        "sent_at":  "2026-12-08 18:13 IST",
-                       "notes":  "Preview ready with GBP monthly fee estimator",
+                       "notes":  "Preview ready with GBP monthly fee estimator | Day-3 follow-up drafted 2026-12-11",
                        "subject":  "Complimentary website preview for Reed Accountants",
                        "body":  "Hello Reed Accountants Team,\n\nAt Navlabs, we design modern, mobile-first websites and client enquiry tools for established advisory firms and local businesses across the UK and US.\n\nAfter reviewing reedaccountants.co.uk, we see a clear opportunity to elevate your digital presence and make it easier for prospective small business clients to enquire directly. We would be glad to share a complimentary, tailored homepage preview for Reed Accountants so you can see the difference firsthand, with no obligation.\n\nWould you like us to send over the private preview link?\n\nWarm regards,\n\nMonika\nClient Partnerships, Navlabs",
-                       "gmail_thread_id":  "1a255ad9018b15d9"
+                       "gmail_thread_id":  "1a255ad9018b15d9",
+                       "followup_1_drafted":  true
                    },
                    {
                        "id":  3,
@@ -46,10 +48,11 @@ window.NAVLABS_TRACKER = {
                        "preview_ready":  true,
                        "status":  "Sent",
                        "sent_at":  "2026-12-08 18:13 IST",
-                       "notes":  "Preview ready with printed-style mobile digital menu",
+                       "notes":  "Preview ready with printed-style mobile digital menu | Day-3 follow-up drafted 2026-12-11",
                        "subject":  "Complimentary website preview for Il Porcino",
                        "body":  "Hello Il Porcino Team,\n\nAt Navlabs, we design modern, mobile-first websites and digital menus for established independent restaurants and local businesses across the UK and US.\n\nAfter reviewing ilporcino.co.uk, we see a clear opportunity to elevate your mobile dining experience and make it effortless for Muswell Hill guests to browse menus and reserve directly. We would be glad to share a complimentary, tailored homepage preview for Il Porcino so you can see the difference firsthand, with no obligation.\n\nWould you like us to send over the private preview link?\n\nWarm regards,\n\nMonika\nClient Partnerships, Navlabs",
-                       "gmail_thread_id":  "1a255ada56e2008c"
+                       "gmail_thread_id":  "1a255ada56e2008c",
+                       "followup_1_drafted":  true
                    },
                    {
                        "id":  4,
@@ -62,10 +65,11 @@ window.NAVLABS_TRACKER = {
                        "preview_ready":  false,
                        "status":  "Sent",
                        "sent_at":  "2026-12-08 18:13 IST",
-                       "notes":  "Build flagship preview on positive reply",
+                       "notes":  "Build flagship preview on positive reply | Day-3 follow-up drafted 2026-12-11",
                        "subject":  "Complimentary website preview for 303 Roofer",
                        "body":  "Hello 303 Roofer Team,\n\nAt Navlabs, we design modern, mobile-first websites and customer estimate tools for established home service businesses across the US and UK.\n\nAfter reviewing 303roofer.com, we see a clear opportunity to elevate your mobile experience and make it easier for Denver homeowners to request roofing estimates directly. We would be glad to prepare a complimentary, tailored homepage preview for 303 Roofer so you can see the difference firsthand, with no obligation.\n\nWould you like us to share a private preview link?\n\nWarm regards,\n\nMonika\nClient Partnerships, Navlabs",
-                       "gmail_thread_id":  "1a255adb8c0c901b"
+                       "gmail_thread_id":  "1a255adb8c0c901b",
+                       "followup_1_drafted":  true
                    },
                    {
                        "id":  5,
@@ -78,10 +82,11 @@ window.NAVLABS_TRACKER = {
                        "preview_ready":  false,
                        "status":  "Sent",
                        "sent_at":  "2026-12-08 18:13 IST",
-                       "notes":  "Build flagship preview on positive reply",
+                       "notes":  "Build flagship preview on positive reply | Day-3 follow-up drafted 2026-12-11",
                        "subject":  "Complimentary website preview for Family Roofing",
                        "body":  "Hello Family Roofing Team,\n\nAt Navlabs, we design modern, mobile-first websites and customer estimate tools for established home service businesses across the US and UK.\n\nAfter reviewing familyroofing.com, we see a clear opportunity to elevate your mobile experience and make it easier for Denver homeowners to request quotes directly. We would be glad to prepare a complimentary, tailored homepage preview for Family Roofing so you can see the difference firsthand, with no obligation.\n\nWould you like us to share a private preview link?\n\nWarm regards,\n\nMonika\nClient Partnerships, Navlabs",
-                       "gmail_thread_id":  "1a255adce87b5d27"
+                       "gmail_thread_id":  "1a255adce87b5d27",
+                       "followup_1_drafted":  true
                    },
                    {
                        "id":  6,
@@ -322,6 +327,81 @@ window.NAVLABS_TRACKER = {
                        "subject":  "Interactive AEO scorecard idea for groie.io",
                        "body":  "Hello Aabha,\n\nI was reading through groie.io and really liked your hands-on positioning and AEO focus for Seed and Series A B2B SaaS teams.\n\nHave you considered embedding a 60-second SaaS Positioning and AEO Readiness Scorecard right on your homepage so visiting founders get an instant diagnostic before booking an intake call? I would be glad to put together a complimentary working preview built specifically for Groie, no strings attached.\n\nWould you like me to share a quick preview link?\n\nWarm regards,\n\nMonika\nClient Partnerships, Navlabs",
                        "gmail_thread_id":  "1a25e5a4b8a8fe52"
+                   },
+                   {
+                       "id":  21,
+                       "company":  "Thinkfore Tax Advisory LLC",
+                       "website":  "thinkfore.ae",
+                       "location":  "Dubai, UAE",
+                       "to":  "husain@thinkfore.ae",
+                       "market_rate":  "AED 7,500 + AED 850/mo",
+                       "preview_url":  "",
+                       "preview_ready":  false,
+                       "status":  "Drafted",
+                       "sent_at":  "",
+                       "notes":  "Day 4 Dubai Founder-Direct | Gulam Husain Shaikh (Co-Founder) -\u003e UAE Corporate Tax \u0026 Setup Estimator",
+                       "subject":  "UAE corporate tax estimator idea for thinkfore.ae",
+                       "body":  "Hello Gulam,\n\nI was looking at thinkfore.ae and noticed how many Dubai founders and SMEs are still trying to figure out whether they fall under 0% Free Zone relief or the 9% UAE Corporate Tax regime before booking an advisory call.\n\nA clean 60-second UAE Corporate Tax and Setup Readiness Estimator embedded on your site can pre-qualify those enquiries and route serious business owners straight to your team. I would be glad to prepare a complimentary working preview tailored to Thinkfore with no obligation.\n\nWould you like me to share a private preview link?\n\nWarm regards,\n\nMonika\nClient Partnerships, Navlabs"
+                   },
+                   {
+                       "id":  22,
+                       "company":  "Kothari Auditors \u0026 Accountants",
+                       "website":  "kothariauditors.com",
+                       "location":  "Dubai, UAE",
+                       "to":  "vipul@vipulkothari.com",
+                       "market_rate":  "AED 9,500 + AED 1,000/mo",
+                       "preview_url":  "",
+                       "preview_ready":  false,
+                       "status":  "Drafted",
+                       "sent_at":  "",
+                       "notes":  "Day 4 Dubai Founder-Direct | Vipul Kothari (Managing Partner) -\u003e Branded Client Audit \u0026 VAT Document Portal",
+                       "subject":  "Client document portal idea for Kothari Auditors",
+                       "body":  "Hello Vipul,\n\nI came across kothariauditors.com while looking at established audit and tax advisory practices in Dubai.\n\nMost accounting partners tell us their team loses hours every week chasing trade licenses, VAT records, and bank statements over WhatsApp and email. We build simple, branded client document portals that put every checklist and upload in one clean link, and I would be happy to prepare a complimentary preview for Kothari Auditors with zero obligation.\n\nMind if I send over a quick preview link?\n\nWarm regards,\n\nMonika\nClient Partnerships, Navlabs"
+                   },
+                   {
+                       "id":  23,
+                       "company":  "Design4space Pte Ltd",
+                       "website":  "design4space.com.sg",
+                       "location":  "Singapore",
+                       "to":  "jianwen@design4space.com.sg",
+                       "market_rate":  "S$3,200 + S$280/mo",
+                       "preview_url":  "",
+                       "preview_ready":  false,
+                       "status":  "Drafted",
+                       "sent_at":  "",
+                       "notes":  "Day 4 Singapore Director-Direct | Jian Wen (Creative Director) -\u003e HDB/Condo Renovation Estimator",
+                       "subject":  "Renovation budget estimator idea for Design4space",
+                       "body":  "Hello Jian Wen,\n\nI was browsing design4space.com.sg and liked the range of residential HDB and condo transformations your team handles across Singapore.\n\nOne simple way to save your designers hours on unqualified enquiries is a 30-second HDB and Condo Renovation Budget Estimator right on your site that captures flat type, scope, and timeline before a consultation is booked. I would be glad to put together a complimentary working preview tailored to Design4space with no strings attached.\n\nWould you like me to share a private preview link?\n\nWarm regards,\n\nMonika\nClient Partnerships, Navlabs"
+                   },
+                   {
+                       "id":  24,
+                       "company":  "Sintop International Pte Ltd",
+                       "website":  "sintop.com.sg",
+                       "location":  "Singapore",
+                       "to":  "jung@sintop.com.sg",
+                       "market_rate":  "S$3,500 + S$350/mo",
+                       "preview_url":  "",
+                       "preview_ready":  false,
+                       "status":  "Drafted",
+                       "sent_at":  "",
+                       "notes":  "Day 4 Singapore MD-Direct | John Jung (MD) -\u003e Freight Packing List / RFQ PDF-to-Sheet Mini-Tool",
+                       "subject":  "Freight document automation idea for Sintop International",
+                       "body":  "Hello John,\n\nI came across sintop.com.sg while looking at independent freight and logistics firms in Singapore.\n\nLogistics operations teams often spend hours every week manually copying line items from PDF packing lists, commercial invoices, and client RFQs into Excel. We build lightweight document-to-Excel extraction tools tailored to your exact format, and I would be glad to share a quick complimentary working preview with no obligation.\n\nWould you be open to seeing how it works?\n\nWarm regards,\n\nMonika\nClient Partnerships, Navlabs"
+                   },
+                   {
+                       "id":  25,
+                       "company":  "Traffic International Consortium (TIC)",
+                       "website":  "ticsin.com",
+                       "location":  "Singapore",
+                       "to":  "jamesteo@ticsin.com",
+                       "market_rate":  "S$3,500 + S$350/mo",
+                       "preview_url":  "",
+                       "preview_ready":  false,
+                       "status":  "Drafted",
+                       "sent_at":  "",
+                       "notes":  "Day 4 Singapore Director-Direct | James Teo (Director) -\u003e Client Shipment Status \u0026 Customs Docs Portal",
+                       "subject":  "Client shipment portal idea for TIC Singapore",
+                       "body":  "Hello James,\n\nI was looking at ticsin.com and saw TIC\u0027s freight forwarding operations out of Singapore.\n\nIf your operations desk fields repetitive emails asking for shipment status updates or chasing missing commercial invoices, a clean branded client status and document portal can cut that back-and-forth dramatically without replacing your core systems. Happy to prepare a complimentary tailored preview for TIC with zero obligation.\n\nWould you like me to send a private preview link?\n\nWarm regards,\n\nMonika\nClient Partnerships, Navlabs"
                    }
                ]
 };
