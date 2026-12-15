@@ -1,0 +1,1706 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reed Accountants (Reed &amp; Co.) | Bristol, Bath &amp; Gloucester</title>
+  <meta name="description" content="Reed Accountants (Reed &amp; Co.). Fixed-fee chartered accountancy, limited company accounts, self-assessment, VAT, payroll, and Xero, QuickBooks, and Sage cloud accounting across Bristol, Bath, and Gloucester.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --paper: #FFFFFF;
+      --stone: #F3F5F6;
+      --ink: #0B1F33;
+      --ink-secondary: #3D5062;
+      --ink-muted: #5C6E7F;
+      --green: #1A4D3E;
+      --green-hover: #133A2F;
+      --green-tint: #EEF4F1;
+      --rule: #DCE2E6;
+      --rule-dark: rgba(255, 255, 255, 0.14);
+      --font-display: 'Newsreader', Georgia, 'Times New Roman', serif;
+      --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      --max-width: 1120px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font-sans);
+      color: var(--ink);
+      background-color: var(--paper);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    a:focus-visible,
+    button:focus-visible,
+    input:focus-visible,
+    select:focus-visible {
+      outline: 2px solid var(--green);
+      outline-offset: 2px;
+    }
+
+    button, input, select {
+      font-family: inherit;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background-color: rgba(255, 255, 255, 0.97);
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 78px;
+      gap: 24px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: baseline;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+
+    .brand-name {
+      font-family: var(--font-display);
+      font-size: 22px;
+      font-weight: 500;
+      letter-spacing: -0.015em;
+      color: var(--ink);
+    }
+
+    .brand-legal {
+      font-size: 13px;
+      color: var(--ink-muted);
+      font-weight: 400;
+    }
+
+    .nav-links {
+      display: none;
+      align-items: center;
+      gap: 32px;
+    }
+
+    .nav-links a {
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--ink-secondary);
+      transition: color 0.15s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--ink);
+    }
+
+    .header-actions {
+      display: none;
+      align-items: center;
+      gap: 22px;
+    }
+
+    .header-phone {
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--ink);
+      font-variant-numeric: tabular-nums;
+      transition: color 0.15s ease;
+    }
+
+    .header-phone:hover {
+      color: var(--green);
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px 22px;
+      font-size: 14px;
+      font-weight: 500;
+      line-height: 1.2;
+      border-radius: 2px;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+      text-align: center;
+    }
+
+    .btn-primary {
+      background-color: var(--green);
+      color: var(--paper);
+      border-color: var(--green);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--green-hover);
+      border-color: var(--green-hover);
+    }
+
+    .btn-secondary {
+      background-color: transparent;
+      color: var(--ink);
+      border-color: var(--ink);
+    }
+
+    .btn-secondary:hover {
+      background-color: var(--ink);
+      color: var(--paper);
+    }
+
+    .btn-quiet {
+      background-color: var(--paper);
+      color: var(--ink);
+      border-color: var(--rule);
+    }
+
+    .btn-quiet:hover {
+      border-color: var(--ink);
+    }
+
+    .btn-header {
+      padding: 10px 18px;
+      font-size: 13.5px;
+    }
+
+    /* Mobile Menu */
+    .mobile-toggle {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 8px 14px;
+      border: 1px solid var(--rule);
+      border-radius: 2px;
+      background: var(--paper);
+      color: var(--ink);
+      font-size: 13.5px;
+      font-weight: 500;
+      cursor: pointer;
+    }
+
+    .mobile-drawer {
+      display: none;
+      background: var(--paper);
+      border-top: 1px solid var(--rule);
+      padding: 20px 24px 28px;
+    }
+
+    .mobile-drawer.open {
+      display: block;
+    }
+
+    .mobile-nav {
+      display: flex;
+      flex-direction: column;
+      border-bottom: 1px solid var(--rule);
+      padding-bottom: 16px;
+      margin-bottom: 18px;
+    }
+
+    .mobile-nav a {
+      padding: 10px 0;
+      font-size: 15px;
+      font-weight: 500;
+      color: var(--ink);
+    }
+
+    .mobile-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    /* Hero */
+    .hero {
+      background-color: var(--paper);
+      padding: 64px 0 72px;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 48px;
+      align-items: start;
+    }
+
+    .hero-location {
+      font-size: 14px;
+      color: var(--green);
+      font-weight: 500;
+      margin: 0 0 18px;
+    }
+
+    .hero h1 {
+      font-family: var(--font-display);
+      font-size: clamp(34px, 4.6vw, 54px);
+      font-weight: 400;
+      line-height: 1.12;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+      margin: 0 0 24px;
+      max-width: 18ch;
+    }
+
+    .hero-lead {
+      font-size: 16.5px;
+      line-height: 1.65;
+      color: var(--ink-secondary);
+      margin: 0 0 34px;
+      max-width: 54ch;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    /* Hero Practice Ledger */
+    .practice-ledger {
+      border-top: 1px solid var(--ink);
+      padding-top: 22px;
+    }
+
+    .practice-ledger-heading {
+      font-family: var(--font-display);
+      font-size: 20px;
+      font-weight: 400;
+      color: var(--ink);
+      margin: 0 0 20px;
+      line-height: 1.3;
+    }
+
+    .ledger-row {
+      padding: 16px 0;
+      border-top: 1px solid var(--rule);
+    }
+
+    .ledger-row dt {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--ink);
+      margin: 0 0 4px;
+    }
+
+    .ledger-row dd {
+      font-size: 14px;
+      line-height: 1.55;
+      color: var(--ink-secondary);
+      margin: 0;
+    }
+
+    .practice-direct {
+      margin-top: 18px;
+      padding-top: 18px;
+      border-top: 1px solid var(--rule);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 8px 16px;
+      font-size: 14px;
+      color: var(--ink-secondary);
+    }
+
+    .practice-direct a {
+      color: var(--ink);
+      font-weight: 500;
+      font-variant-numeric: tabular-nums;
+      border-bottom: 1px solid var(--rule);
+      padding-bottom: 1px;
+    }
+
+    .practice-direct a:hover {
+      border-color: var(--green);
+      color: var(--green);
+    }
+
+    /* Cloud Accounting Band */
+    .cloud-band {
+      background-color: var(--stone);
+      border-bottom: 1px solid var(--rule);
+      padding: 36px 0;
+    }
+
+    .cloud-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+      align-items: center;
+    }
+
+    .cloud-intro {
+      font-size: 14.5px;
+      color: var(--ink-secondary);
+      margin: 0;
+      max-width: 38ch;
+    }
+
+    .cloud-platforms {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .platform-item {
+      border-left: 1px solid var(--rule);
+      padding-left: 18px;
+    }
+
+    .platform-name {
+      font-family: var(--font-display);
+      font-size: 21px;
+      font-weight: 500;
+      color: var(--ink);
+      display: block;
+      line-height: 1.2;
+      margin-bottom: 4px;
+    }
+
+    .platform-role {
+      font-size: 13px;
+      color: var(--ink-muted);
+      display: block;
+    }
+
+    /* Services Editorial Ledger */
+    .services-section {
+      background-color: var(--paper);
+      padding: 88px 0;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .services-layout {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 44px;
+    }
+
+    .section-heading {
+      font-family: var(--font-display);
+      font-size: clamp(28px, 3.2vw, 38px);
+      font-weight: 400;
+      line-height: 1.18;
+      letter-spacing: -0.015em;
+      color: var(--ink);
+      margin: 0 0 16px;
+    }
+
+    .section-summary {
+      font-size: 15.5px;
+      line-height: 1.65;
+      color: var(--ink-secondary);
+      margin: 0;
+      max-width: 48ch;
+    }
+
+    .services-ledger {
+      display: grid;
+      grid-template-columns: 1fr;
+      column-gap: 44px;
+      row-gap: 0;
+      border-top: 1px solid var(--ink);
+    }
+
+    .service-entry {
+      padding: 28px 0;
+      border-bottom: 1px solid var(--rule);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .service-entry h3 {
+      font-family: var(--font-display);
+      font-size: 22px;
+      font-weight: 400;
+      line-height: 1.25;
+      color: var(--ink);
+      margin: 0 0 10px;
+    }
+
+    .service-entry p {
+      font-size: 14.5px;
+      line-height: 1.62;
+      color: var(--ink-secondary);
+      margin: 0 0 18px;
+      flex: 1;
+    }
+
+    .text-action {
+      align-self: flex-start;
+      background: none;
+      border: 0;
+      border-bottom: 1px solid var(--green);
+      padding: 0 0 2px;
+      font-size: 13.5px;
+      font-weight: 500;
+      color: var(--green);
+      cursor: pointer;
+      transition: color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .text-action:hover {
+      color: var(--ink);
+      border-color: var(--ink);
+    }
+
+    /* Monthly Fee Estimator */
+    .estimator-section {
+      background-color: var(--stone);
+      padding: 88px 0;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .estimator-header {
+      margin-bottom: 40px;
+      max-width: 60ch;
+    }
+
+    .estimator-sheet {
+      display: grid;
+      grid-template-columns: 1fr;
+      background-color: var(--paper);
+      border: 1px solid var(--rule);
+    }
+
+    .estimator-controls {
+      padding: 32px 24px;
+    }
+
+    .control-block {
+      padding-bottom: 28px;
+      margin-bottom: 28px;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .control-block:last-child {
+      padding-bottom: 0;
+      margin-bottom: 0;
+      border-bottom: 0;
+    }
+
+    .control-top {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 14px;
+    }
+
+    .control-title {
+      font-size: 14.5px;
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    .control-readout {
+      font-size: 14.5px;
+      font-weight: 600;
+      color: var(--green);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .structure-group {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      border: 1px solid var(--rule);
+    }
+
+    .structure-btn {
+      padding: 13px 10px;
+      background-color: var(--paper);
+      color: var(--ink-secondary);
+      border: 0;
+      border-right: 1px solid var(--rule);
+      font-size: 13.5px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: background-color 0.15s ease, color 0.15s ease;
+    }
+
+    .structure-btn:last-child {
+      border-right: 0;
+    }
+
+    .structure-btn:hover {
+      background-color: var(--stone);
+      color: var(--ink);
+    }
+
+    .structure-btn.active {
+      background-color: var(--ink);
+      color: var(--paper);
+    }
+
+    /* Range Slider */
+    .slider-wrap {
+      padding-top: 6px;
+    }
+
+    input[type="range"] {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 100%;
+      height: 4px;
+      background-color: var(--rule);
+      outline: none;
+      cursor: pointer;
+    }
+
+    input[type="range"]::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      background-color: var(--green);
+      border: 3px solid var(--paper);
+      box-shadow: 0 0 0 1px var(--green);
+      cursor: pointer;
+    }
+
+    input[type="range"]::-moz-range-thumb {
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      background-color: var(--green);
+      border: 3px solid var(--paper);
+      box-shadow: 0 0 0 1px var(--green);
+      cursor: pointer;
+    }
+
+    .slider-ticks {
+      display: flex;
+      justify-content: space-between;
+      margin-top: 10px;
+      font-size: 12px;
+      color: var(--ink-muted);
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Add-on Rows */
+    .addon-stack {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+
+    .addon-option {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      padding: 16px;
+      border: 1px solid var(--rule);
+      background-color: var(--paper);
+      cursor: pointer;
+      transition: border-color 0.15s ease, background-color 0.15s ease;
+    }
+
+    .addon-option.checked {
+      border-color: var(--green);
+      background-color: var(--green-tint);
+    }
+
+    .addon-option input[type="checkbox"] {
+      width: 17px;
+      height: 17px;
+      margin: 2px 0 0;
+      accent-color: var(--green);
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+
+    .addon-name {
+      display: block;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    .addon-detail {
+      display: block;
+      font-size: 13px;
+      color: var(--ink-secondary);
+      margin-top: 2px;
+    }
+
+    /* Estimator Output Panel (Deep British Ink) */
+    .estimator-summary {
+      background-color: var(--ink);
+      color: var(--paper);
+      padding: 32px 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 28px;
+    }
+
+    .fee-caption {
+      font-size: 13.5px;
+      color: #B4C3D0;
+      margin: 0 0 8px;
+    }
+
+    .fee-figure {
+      font-family: var(--font-display);
+      font-size: clamp(32px, 3.8vw, 44px);
+      font-weight: 400;
+      line-height: 1.1;
+      color: var(--paper);
+      margin: 0 0 8px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .fee-unit {
+      font-family: var(--font-sans);
+      font-size: 15px;
+      font-weight: 400;
+      color: #B4C3D0;
+    }
+
+    .fee-note {
+      font-size: 13.5px;
+      color: #B4C3D0;
+      margin: 0 0 22px;
+    }
+
+    .scope-list {
+      list-style: none;
+      margin: 0;
+      padding: 18px 0;
+      border-top: 1px solid var(--rule-dark);
+      border-bottom: 1px solid var(--rule-dark);
+      display: grid;
+      gap: 10px;
+      font-size: 13.5px;
+      color: #E2EAEF;
+    }
+
+    .scope-list li {
+      padding-left: 16px;
+      position: relative;
+    }
+
+    .scope-list li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0.62em;
+      width: 6px;
+      height: 1px;
+      background-color: #87B5A5;
+    }
+
+    .quote-heading {
+      font-family: var(--font-display);
+      font-size: 20px;
+      font-weight: 400;
+      color: var(--paper);
+      margin: 0 0 14px;
+    }
+
+    .quote-form {
+      display: grid;
+      gap: 10px;
+    }
+
+    .quote-row {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+
+    .quote-input {
+      width: 100%;
+      padding: 11px 13px;
+      background-color: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      border-radius: 2px;
+      color: var(--paper);
+      font-size: 14px;
+    }
+
+    .quote-input::placeholder {
+      color: #9FB1C2;
+    }
+
+    .quote-input:focus {
+      outline: none;
+      border-color: #87B5A5;
+      background-color: rgba(255, 255, 255, 0.1);
+    }
+
+    .quote-submit {
+      width: 100%;
+      margin-top: 4px;
+    }
+
+    .quote-success {
+      display: none;
+      padding: 18px;
+      border: 1px solid #87B5A5;
+      background-color: rgba(26, 77, 62, 0.35);
+      color: var(--paper);
+      font-size: 14px;
+      line-height: 1.55;
+    }
+
+    .quote-success.visible {
+      display: block;
+    }
+
+    .quote-success a {
+      color: #C7E3D9;
+      border-bottom: 1px solid #87B5A5;
+    }
+
+    .fee-disclaimer {
+      font-size: 12px;
+      line-height: 1.5;
+      color: #93A7B8;
+      margin: 12px 0 0;
+    }
+
+    /* Offices Directory */
+    .offices-section {
+      background-color: var(--paper);
+      padding: 88px 0;
+    }
+
+    .offices-header {
+      margin-bottom: 44px;
+      max-width: 58ch;
+    }
+
+    .offices-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 32px;
+    }
+
+    .office-item {
+      border-top: 1px solid var(--ink);
+      padding-top: 20px;
+    }
+
+    .office-item h3 {
+      font-family: var(--font-display);
+      font-size: 22px;
+      font-weight: 400;
+      color: var(--ink);
+      margin: 0 0 10px;
+    }
+
+    .office-item p {
+      font-size: 14.5px;
+      line-height: 1.6;
+      color: var(--ink-secondary);
+      margin: 0;
+    }
+
+    /* Footer */
+    .site-footer {
+      background-color: var(--ink);
+      color: #C8D4DE;
+      padding: 64px 0 36px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 36px;
+      padding-bottom: 44px;
+      border-bottom: 1px solid var(--rule-dark);
+    }
+
+    .footer-brand {
+      font-family: var(--font-display);
+      font-size: 22px;
+      font-weight: 400;
+      color: var(--paper);
+      margin: 0 0 12px;
+    }
+
+    .footer-about {
+      font-size: 14px;
+      line-height: 1.6;
+      color: #A7B8C7;
+      margin: 0;
+      max-width: 40ch;
+    }
+
+    .footer-col h4 {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--paper);
+      margin: 0 0 14px;
+    }
+
+    .footer-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      gap: 10px;
+      font-size: 14px;
+    }
+
+    .footer-list a {
+      color: #C8D4DE;
+      transition: color 0.15s ease;
+    }
+
+    .footer-list a:hover {
+      color: var(--paper);
+    }
+
+    .footer-call-btn {
+      background: none;
+      border: 0;
+      border-bottom: 1px solid #87B5A5;
+      padding: 0 0 2px;
+      color: #C7E3D9;
+      font-size: 14px;
+      font-weight: 500;
+      cursor: pointer;
+    }
+
+    .footer-call-btn:hover {
+      color: var(--paper);
+      border-color: var(--paper);
+    }
+
+    .footer-bottom {
+      padding-top: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      font-size: 12.5px;
+      color: #90A4B5;
+    }
+
+    .preview-note {
+      color: #B4C7D6;
+    }
+
+    /* Booking Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background-color: rgba(11, 31, 51, 0.58);
+      z-index: 100;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-dialog {
+      background-color: var(--paper);
+      border: 1px solid var(--rule);
+      width: 100%;
+      max-width: 460px;
+      padding: 32px 28px;
+      position: relative;
+    }
+
+    .modal-close {
+      position: absolute;
+      top: 18px;
+      right: 18px;
+      background: none;
+      border: 1px solid var(--rule);
+      width: 34px;
+      height: 34px;
+      color: var(--ink);
+      font-size: 18px;
+      line-height: 1;
+      cursor: pointer;
+    }
+
+    .modal-close:hover {
+      border-color: var(--ink);
+    }
+
+    .modal-dialog h3 {
+      font-family: var(--font-display);
+      font-size: 26px;
+      font-weight: 400;
+      color: var(--ink);
+      margin: 0 0 8px;
+      padding-right: 36px;
+    }
+
+    .modal-intro {
+      font-size: 14px;
+      color: var(--ink-secondary);
+      margin: 0 0 22px;
+    }
+
+    .modal-field {
+      margin-bottom: 14px;
+    }
+
+    .modal-field label {
+      display: block;
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--ink);
+      margin-bottom: 6px;
+    }
+
+    .modal-field input,
+    .modal-field select {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1px solid var(--rule);
+      border-radius: 2px;
+      background-color: var(--paper);
+      color: var(--ink);
+      font-size: 14px;
+    }
+
+    .modal-field input:focus,
+    .modal-field select:focus {
+      outline: none;
+      border-color: var(--green);
+    }
+
+    .modal-confirm {
+      display: none;
+      padding: 18px;
+      border: 1px solid var(--green);
+      background-color: var(--green-tint);
+      color: var(--ink);
+      font-size: 14px;
+      line-height: 1.55;
+    }
+
+    .modal-confirm.visible {
+      display: block;
+    }
+
+    /* Responsive */
+    @media (min-width: 640px) {
+      .services-ledger {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .quote-row {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .offices-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (min-width: 960px) {
+      .nav-links,
+      .header-actions {
+        display: flex;
+      }
+
+      .mobile-toggle,
+      .mobile-drawer {
+        display: none !important;
+      }
+
+      .hero {
+        padding: 96px 0 92px;
+      }
+
+      .hero-grid {
+        grid-template-columns: 1.25fr 0.75fr;
+        gap: 64px;
+      }
+
+      .practice-ledger {
+        border-top: 0;
+        border-left: 1px solid var(--rule);
+        padding-top: 4px;
+        padding-left: 40px;
+      }
+
+      .cloud-grid {
+        grid-template-columns: 0.9fr 1.1fr;
+        gap: 48px;
+      }
+
+      .services-section,
+      .estimator-section,
+      .offices-section {
+        padding: 104px 0;
+      }
+
+      .services-layout {
+        grid-template-columns: 300px 1fr;
+        gap: 64px;
+        align-items: start;
+      }
+
+      .services-intro {
+        position: sticky;
+        top: 112px;
+      }
+
+      .estimator-sheet {
+        grid-template-columns: 1.08fr 0.92fr;
+      }
+
+      .estimator-controls,
+      .estimator-summary {
+        padding: 44px 40px;
+      }
+
+      .offices-grid {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 32px;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1.4fr 0.8fr 1fr;
+        gap: 48px;
+      }
+
+      .footer-bottom {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+      * {
+        transition: none !important;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="brand" aria-label="Reed Accountants home">
+        <span class="brand-name">Reed Accountants</span>
+        <span class="brand-legal">Reed &amp; Co.</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#services">Services</a>
+        <a href="#fee-estimator">Fee estimator</a>
+        <a href="#cloud-accounting">Cloud accounting</a>
+        <a href="#offices">Offices</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="tel:01172511000" class="header-phone">0117 251 1000</a>
+        <button type="button" class="btn btn-primary btn-header open-booking-btn">Book a 15-minute call</button>
+      </div>
+
+      <button type="button" class="mobile-toggle" id="mobileMenuBtn" aria-label="Toggle menu" aria-expanded="false">Menu</button>
+    </div>
+
+    <div class="mobile-drawer" id="mobileDrawer">
+      <nav class="mobile-nav" aria-label="Mobile navigation">
+        <a href="#services">Services</a>
+        <a href="#fee-estimator">Monthly fee estimator</a>
+        <a href="#cloud-accounting">Cloud accounting</a>
+        <a href="#offices">Bristol, Bath &amp; Gloucester offices</a>
+      </nav>
+      <div class="mobile-actions">
+        <a href="tel:01172511000" class="btn btn-quiet">Call 0117 251 1000</a>
+        <button type="button" class="btn btn-primary open-booking-btn">Book a 15-minute call</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="hero-location">Bristol, Bath and Gloucester</p>
+          <h1>Fixed-fee accounting for small businesses and private clients.</h1>
+          <p class="hero-lead">
+            Reed Accountants (Reed &amp; Co.) advises limited companies, sole traders, and landlords across the South West and by remote video call. Clear annual compliance, practical tax planning, and tidy cloud books agreed on a fixed monthly fee.
+          </p>
+          <div class="hero-actions">
+            <a href="#fee-estimator" class="btn btn-primary">Estimate your monthly fee</a>
+            <button type="button" class="btn btn-secondary open-booking-btn">Book a 15-minute call</button>
+          </div>
+        </div>
+
+        <aside class="practice-ledger" aria-label="How we work">
+          <h2 class="practice-ledger-heading">How the practice works</h2>
+          <dl>
+            <div class="ledger-row">
+              <dt>Fixed monthly fees agreed upfront</dt>
+              <dd>Statutory accounts, tax filings, and day-to-day telephone or email queries covered in one predictable monthly plan.</dd>
+            </div>
+            <div class="ledger-row">
+              <dt>Every HMRC and Companies House deadline tracked</dt>
+              <dd>Pre-year-end reviews so you understand your Corporation Tax and Self-Assessment position well before payment dates.</dd>
+            </div>
+            <div class="ledger-row">
+              <dt>Local meetings or remote video reviews</dt>
+              <dd>Meet with your accountant in Bristol, Bath, or Gloucester, or schedule a video call from anywhere in the UK.</dd>
+            </div>
+          </dl>
+          <div class="practice-direct">
+            <span>Direct telephone: <a href="tel:01172511000">0117 251 1000</a></span>
+            <a href="mailto:info@reedaccountants.co.uk">info@reedaccountants.co.uk</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="cloud-band" id="cloud-accounting" aria-label="Cloud accounting software">
+      <div class="container cloud-grid">
+        <p class="cloud-intro">
+          We set up, migrate, and maintain live cloud books across the three major UK accounting platforms, keeping bank feeds and MTD filings clean throughout the year.
+        </p>
+        <div class="cloud-platforms">
+          <div class="platform-item">
+            <span class="platform-name">Xero</span>
+            <span class="platform-role">Setup, migration &amp; support</span>
+          </div>
+          <div class="platform-item">
+            <span class="platform-name">QuickBooks</span>
+            <span class="platform-role">Online bookkeeping &amp; MTD</span>
+          </div>
+          <div class="platform-item">
+            <span class="platform-name">Sage</span>
+            <span class="platform-role">Cloud accounting &amp; payroll</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="services-section" id="services">
+      <div class="container services-layout">
+        <div class="services-intro">
+          <h2 class="section-heading">Accountancy and advisory</h2>
+          <p class="section-summary">
+            Every engagement is scoped clearly before work begins. Whether you are incorporating your first company or moving an established business onto cloud software, you deal directly with an accountant who knows your accounts.
+          </p>
+        </div>
+
+        <div class="services-ledger">
+          <article class="service-entry">
+            <h3>Limited Company Accounts</h3>
+            <p>Statutory year-end accounts, Corporation Tax (CT600) filings, Companies House confirmation statements, and practical salary and dividend planning for company directors.</p>
+            <a href="#fee-estimator" class="text-action" data-preset="limited">Estimate limited company fee</a>
+          </article>
+
+          <article class="service-entry">
+            <h3>Tax &amp; Self-Assessment</h3>
+            <p>Personal tax returns for sole traders, contractors, company directors, and buy-to-let landlords, prepared early so you can budget for payments on account without January surprises.</p>
+            <a href="#fee-estimator" class="text-action" data-preset="sole">Estimate sole trader fee</a>
+          </article>
+
+          <article class="service-entry">
+            <h3>VAT &amp; Bookkeeping</h3>
+            <p>Making Tax Digital compliant quarterly VAT returns, monthly bank reconciliations, and dependable management figures without spending your evenings sorting receipts.</p>
+            <a href="#fee-estimator" class="text-action" data-addon="vat">Add VAT to estimate</a>
+          </article>
+
+          <article class="service-entry">
+            <h3>Payroll &amp; Pensions</h3>
+            <p>Accurate monthly or weekly RTI payroll runs, digital payslips, P45 and P60 processing, CIS returns, and auto-enrolment workplace pension submissions.</p>
+            <a href="#fee-estimator" class="text-action" data-addon="payroll">Add payroll to estimate</a>
+          </article>
+
+          <article class="service-entry">
+            <h3>Xero, QuickBooks &amp; Sage Migration</h3>
+            <p>Structured setup or migration onto Xero, QuickBooks, or Sage with bank feeds, automated invoice reminders, receipt capture, and one-to-one training for your team.</p>
+            <a href="#fee-estimator" class="text-action">Request migration quote</a>
+          </article>
+
+          <article class="service-entry">
+            <h3>Startup Advisory</h3>
+            <p>Sole trader versus limited company structure advice, Companies House incorporation, HMRC registrations, and clean financial foundations from day one.</p>
+            <button type="button" class="text-action open-booking-btn">Arrange a startup call</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="estimator-section" id="fee-estimator">
+      <div class="container">
+        <div class="estimator-header">
+          <h2 class="section-heading">Monthly fee estimator</h2>
+          <p class="section-summary">
+            Select your business structure, approximate annual turnover, and any ongoing add-ons to see an indicative monthly fee range in pounds sterling.
+          </p>
+        </div>
+
+        <div class="estimator-sheet">
+          <div class="estimator-controls">
+            <div class="control-block">
+              <div class="control-top">
+                <span class="control-title">Business structure</span>
+                <span class="control-readout" id="selectedTypeLabel">Limited Company</span>
+              </div>
+              <div class="structure-group" role="radiogroup" aria-label="Business structure">
+                <button type="button" class="structure-btn" data-type="sole" role="radio" aria-checked="false">Sole Trader</button>
+                <button type="button" class="structure-btn active" data-type="limited" role="radio" aria-checked="true">Limited Company</button>
+                <button type="button" class="structure-btn" data-type="landlord" role="radio" aria-checked="false">Landlord</button>
+              </div>
+            </div>
+
+            <div class="control-block">
+              <div class="control-top">
+                <label class="control-title" for="turnoverSlider">Estimated annual turnover</label>
+                <span class="control-readout" id="turnoverReadout">&pound;150,000</span>
+              </div>
+              <div class="slider-wrap">
+                <input type="range" id="turnoverSlider" min="0" max="6" step="1" value="2" aria-label="Estimated annual turnover">
+                <div class="slider-ticks" aria-hidden="true">
+                  <span>&pound;25k</span>
+                  <span>&pound;75k</span>
+                  <span>&pound;150k</span>
+                  <span>&pound;250k</span>
+                  <span>&pound;500k</span>
+                  <span>&pound;750k</span>
+                  <span>&pound;1m+</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="control-block">
+              <div class="control-top">
+                <span class="control-title">Optional monthly services</span>
+              </div>
+              <div class="addon-stack">
+                <label class="addon-option" id="vatCard">
+                  <input type="checkbox" id="addonVat">
+                  <span>
+                    <span class="addon-name">Quarterly VAT returns</span>
+                    <span class="addon-detail">MTD quarterly submissions and reconciliation check (+&pound;40/mo)</span>
+                  </span>
+                </label>
+
+                <label class="addon-option" id="payrollCard">
+                  <input type="checkbox" id="addonPayroll">
+                  <span>
+                    <span class="addon-name">Monthly payroll and pensions</span>
+                    <span class="addon-detail">RTI payroll runs and pension submissions for up to 5 staff (+&pound;30/mo)</span>
+                  </span>
+                </label>
+              </div>
+            </div>
+          </div>
+
+          <div class="estimator-summary">
+            <div>
+              <p class="fee-caption">Indicative monthly fee</p>
+              <p class="fee-figure" id="feeRangeDisplay">&pound;145 to &pound;175 <span class="fee-unit">/ month</span></p>
+              <p class="fee-note" id="feeSubtext">Plus VAT. Fixed monthly plan for Limited Company (&pound;150,000 turnover).</p>
+
+              <ul class="scope-list" id="includedItems"></ul>
+            </div>
+
+            <div>
+              <form class="quote-form" id="exactQuoteForm">
+                <h3 class="quote-heading">Request an exact quote</h3>
+                <div class="quote-row">
+                  <input type="text" class="quote-input" id="quoteName" placeholder="Your name" aria-label="Your name" required>
+                  <input type="email" class="quote-input" id="quoteEmail" placeholder="Work email" aria-label="Work email" required>
+                </div>
+                <div class="quote-row">
+                  <input type="tel" class="quote-input" id="quotePhone" placeholder="Telephone (optional)" aria-label="Telephone">
+                  <input type="text" class="quote-input" id="quoteCompany" placeholder="Business name (optional)" aria-label="Business name">
+                </div>
+                <button type="submit" class="btn btn-primary quote-submit">Request exact quote</button>
+              </form>
+
+              <div class="quote-success" id="quoteSuccess" role="status" aria-live="polite">
+                <strong>Quote request received.</strong><br>
+                Thank you, <span id="confirmName"></span>. We have noted your <span id="confirmSummary"></span> estimate and will reply within one working day. For an immediate conversation, call <a href="tel:01172511000">0117 251 1000</a>.
+              </div>
+
+              <p class="fee-disclaimer">Indicative guide only. Your fixed fee is confirmed after a brief review of transaction volume and software setup.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="offices-section" id="offices">
+      <div class="container">
+        <div class="offices-header">
+          <h2 class="section-heading">South West offices and remote consultations</h2>
+          <p class="section-summary">
+            Meet face-to-face when a conversation is easier across a desk, or handle quarterly reviews quickly over video call.
+          </p>
+        </div>
+
+        <div class="offices-grid">
+          <div class="office-item">
+            <h3>Bristol</h3>
+            <p>Supporting limited companies, agencies, trades, and growing small businesses across Bristol and North Somerset.</p>
+          </div>
+
+          <div class="office-item">
+            <h3>Bath</h3>
+            <p>Fixed-fee company accounts, self-assessment, and personal tax advice for Bath businesses, consultants, and landlords.</p>
+          </div>
+
+          <div class="office-item">
+            <h3>Gloucester</h3>
+            <p>Year-end statutory accounts, quarterly VAT, and payroll support for Gloucestershire small businesses.</p>
+          </div>
+
+          <div class="office-item">
+            <h3>Remote video calls</h3>
+            <p>Introductory 15-minute calls and pre-year-end tax reviews via Zoom or Microsoft Teams for clients across the UK.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-brand">Reed Accountants (Reed &amp; Co.)</p>
+          <p class="footer-about">
+            Fixed-fee accounting, tax planning, and Xero, QuickBooks, and Sage cloud bookkeeping for small businesses and landlords across Bristol, Bath, and Gloucester.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Practice</h4>
+          <ul class="footer-list">
+            <li><a href="#services">Services</a></li>
+            <li><a href="#fee-estimator">Monthly fee estimator</a></li>
+            <li><a href="#cloud-accounting">Xero, QuickBooks &amp; Sage</a></li>
+            <li><a href="#offices">Bristol, Bath &amp; Gloucester</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul class="footer-list">
+            <li><a href="tel:01172511000">0117 251 1000</a></li>
+            <li><a href="mailto:info@reedaccountants.co.uk">info@reedaccountants.co.uk</a></li>
+            <li><a href="https://reedaccountants.co.uk" target="_blank" rel="noopener noreferrer">reedaccountants.co.uk</a></li>
+            <li><button type="button" class="footer-call-btn open-booking-btn">Book a 15-minute call</button></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 Reed Accountants (Reed &amp; Co.). All rights reserved.</span>
+        <span class="preview-note">Built with Navlabs SMB Website Kit - Replace with your client copyright.</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="modal-backdrop" id="bookingModal" role="dialog" aria-modal="true" aria-labelledby="bookingModalTitle">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" id="closeModalBtn" aria-label="Close">&times;</button>
+      <h3 id="bookingModalTitle">Book a 15-minute call</h3>
+      <p class="modal-intro">Speak directly with a Reed Accountants adviser about your accounts, tax planning, or switching from your current accountant.</p>
+
+      <form id="bookingForm">
+        <div class="modal-field">
+          <label for="bookName">Your name</label>
+          <input type="text" id="bookName" placeholder="Sarah Jenkins" required>
+        </div>
+        <div class="modal-field">
+          <label for="bookEmail">Email address</label>
+          <input type="email" id="bookEmail" placeholder="sarah@company.co.uk" required>
+        </div>
+        <div class="modal-field">
+          <label for="bookPhone">Telephone number</label>
+          <input type="tel" id="bookPhone" placeholder="07xxx xxxxxx" required>
+        </div>
+        <div class="modal-field">
+          <label for="bookOffice">Preferred format</label>
+          <select id="bookOffice">
+            <option value="Phone or video call">Phone or video call</option>
+            <option value="Bristol">Bristol office</option>
+            <option value="Bath">Bath office</option>
+            <option value="Gloucester">Gloucester office</option>
+          </select>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width:100%;margin-top:6px;">Request call</button>
+      </form>
+
+      <div class="modal-confirm" id="bookingConfirm" role="status" aria-live="polite">
+        <strong>Call request received.</strong><br>
+        A member of the Reed Accountants team will contact you shortly to confirm a time, or you can call us directly on <strong>0117 251 1000</strong>.
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      var mobileBtn = document.getElementById('mobileMenuBtn');
+      var mobileDrawer = document.getElementById('mobileDrawer');
+      if (mobileBtn && mobileDrawer) {
+        mobileBtn.addEventListener('click', function () {
+          var isOpen = mobileDrawer.classList.toggle('open');
+          mobileBtn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+          mobileBtn.textContent = isOpen ? 'Close' : 'Menu';
+        });
+        mobileDrawer.querySelectorAll('a, button').forEach(function (el) {
+          el.addEventListener('click', function () {
+            mobileDrawer.classList.remove('open');
+            mobileBtn.setAttribute('aria-expanded', 'false');
+            mobileBtn.textContent = 'Menu';
+          });
+        });
+      }
+
+      var turnoverSteps = [
+        { label: 'Up to \u00a325,000', short: '\u00a325k' },
+        { label: '\u00a375,000', short: '\u00a375k' },
+        { label: '\u00a3150,000', short: '\u00a3150k' },
+        { label: '\u00a3250,000', short: '\u00a3250k' },
+        { label: '\u00a3500,000', short: '\u00a3500k' },
+        { label: '\u00a3750,000', short: '\u00a3750k' },
+        { label: '\u00a31,000,000+', short: '\u00a31m+' }
+      ];
+
+      var typeConfigs = {
+        sole: {
+          name: 'Sole Trader',
+          baseMin: [55, 70, 90, 115, 145, 180, 220],
+          baseMax: [75, 95, 115, 145, 180, 220, 270],
+          coreItems: [
+            'Annual sole trader accounts and Self-Assessment return',
+            'HMRC submission and payment reminders',
+            'Xero, QuickBooks, or Sage setup guidance',
+            'Year-round telephone and email support'
+          ]
+        },
+        limited: {
+          name: 'Limited Company',
+          baseMin: [105, 125, 145, 185, 235, 295, 360],
+          baseMax: [130, 155, 175, 225, 285, 355, 430],
+          coreItems: [
+            'Statutory year-end accounts and Corporation Tax (CT600)',
+            'Companies House confirmation statement and filings',
+            'Director salary and dividend tax efficiency review',
+            'Dedicated accountant support and cloud software help'
+          ]
+        },
+        landlord: {
+          name: 'Landlord',
+          baseMin: [45, 65, 85, 110, 140, 175, 215],
+          baseMax: [65, 85, 110, 140, 175, 215, 265],
+          coreItems: [
+            'Property rental accounts and Self-Assessment return',
+            'Allowable expenses and mortgage interest relief review',
+            'Making Tax Digital for Income Tax preparation',
+            'Year-round UK property tax support'
+          ]
+        }
+      };
+
+      var state = {
+        type: 'limited',
+        turnoverIndex: 2,
+        vat: false,
+        payroll: false
+      };
+
+      var typeButtons = document.querySelectorAll('.structure-btn');
+      var selectedTypeLabel = document.getElementById('selectedTypeLabel');
+      var turnoverSlider = document.getElementById('turnoverSlider');
+      var turnoverReadout = document.getElementById('turnoverReadout');
+      var addonVat = document.getElementById('addonVat');
+      var addonPayroll = document.getElementById('addonPayroll');
+      var vatCard = document.getElementById('vatCard');
+      var payrollCard = document.getElementById('payrollCard');
+      var feeRangeDisplay = document.getElementById('feeRangeDisplay');
+      var feeSubtext = document.getElementById('feeSubtext');
+      var includedItems = document.getElementById('includedItems');
+
+      function renderEstimator() {
+        var cfg = typeConfigs[state.type];
+        var step = turnoverSteps[state.turnoverIndex];
+        var minFee = cfg.baseMin[state.turnoverIndex];
+        var maxFee = cfg.baseMax[state.turnoverIndex];
+
+        if (state.vat) {
+          minFee += 40;
+          maxFee += 50;
+        }
+        if (state.payroll) {
+          minFee += 30;
+          maxFee += 40;
+        }
+
+        selectedTypeLabel.textContent = cfg.name;
+        turnoverReadout.textContent = step.label;
+        feeRangeDisplay.innerHTML = '&pound;' + minFee + ' to &pound;' + maxFee + ' <span class="fee-unit">/ month</span>';
+        feeSubtext.textContent = 'Plus VAT. Fixed monthly plan for ' + cfg.name + ' (' + step.label + ' turnover).';
+
+        vatCard.classList.toggle('checked', state.vat);
+        payrollCard.classList.toggle('checked', state.payroll);
+
+        var items = cfg.coreItems.slice();
+        if (state.vat) {
+          items.push('Quarterly MTD VAT returns and reconciliation check');
+        }
+        if (state.payroll) {
+          items.push('Monthly RTI payroll and workplace pension filings');
+        }
+
+        includedItems.innerHTML = items.map(function (item) {
+          return '<li>' + item + '</li>';
+        }).join('');
+      }
+
+      typeButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          state.type = btn.getAttribute('data-type');
+          typeButtons.forEach(function (b) {
+            var active = b === btn;
+            b.classList.toggle('active', active);
+            b.setAttribute('aria-checked', active ? 'true' : 'false');
+          });
+          renderEstimator();
+        });
+      });
+
+      turnoverSlider.addEventListener('input', function () {
+        state.turnoverIndex = parseInt(turnoverSlider.value, 10);
+        renderEstimator();
+      });
+
+      addonVat.addEventListener('change', function () {
+        state.vat = addonVat.checked;
+        renderEstimator();
+      });
+
+      addonPayroll.addEventListener('change', function () {
+        state.payroll = addonPayroll.checked;
+        renderEstimator();
+      });
+
+      document.querySelectorAll('.text-action[data-preset]').forEach(function (link) {
+        link.addEventListener('click', function () {
+          var preset = link.getAttribute('data-preset');
+          var targetBtn = document.querySelector('.structure-btn[data-type="' + preset + '"]');
+          if (targetBtn) targetBtn.click();
+        });
+      });
+
+      document.querySelectorAll('.text-action[data-addon]').forEach(function (link) {
+        link.addEventListener('click', function () {
+          var addon = link.getAttribute('data-addon');
+          if (addon === 'vat') {
+            addonVat.checked = true;
+            state.vat = true;
+          } else if (addon === 'payroll') {
+            addonPayroll.checked = true;
+            state.payroll = true;
+          }
+          renderEstimator();
+        });
+      });
+
+      var exactQuoteForm = document.getElementById('exactQuoteForm');
+      var quoteSuccess = document.getElementById('quoteSuccess');
+      var confirmName = document.getElementById('confirmName');
+      var confirmSummary = document.getElementById('confirmSummary');
+
+      exactQuoteForm.addEventListener('submit', function (e) {
+        e.preventDefault();
+        var nameVal = document.getElementById('quoteName').value.trim() || 'there';
+        var cfg = typeConfigs[state.type];
+        var step = turnoverSteps[state.turnoverIndex];
+        var extras = [];
+        if (state.vat) extras.push('VAT');
+        if (state.payroll) extras.push('Payroll');
+        var summaryText = cfg.name + ' (' + step.short + (extras.length ? ', plus ' + extras.join(' and ') : '') + ')';
+
+        confirmName.textContent = nameVal;
+        confirmSummary.textContent = summaryText;
+        exactQuoteForm.style.display = 'none';
+        quoteSuccess.classList.add('visible');
+      });
+
+      var bookingModal = document.getElementById('bookingModal');
+      var closeModalBtn = document.getElementById('closeModalBtn');
+      var bookingForm = document.getElementById('bookingForm');
+      var bookingConfirm = document.getElementById('bookingConfirm');
+
+      function openModal() {
+        bookingModal.classList.add('open');
+        bookingForm.style.display = 'block';
+        bookingConfirm.classList.remove('visible');
+      }
+
+      function closeModal() {
+        bookingModal.classList.remove('open');
+      }
+
+      document.querySelectorAll('.open-booking-btn').forEach(function (btn) {
+        btn.addEventListener('click', openModal);
+      });
+
+      closeModalBtn.addEventListener('click', closeModal);
+      bookingModal.addEventListener('click', function (e) {
+        if (e.target === bookingModal) closeModal();
+      });
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && bookingModal.classList.contains('open')) {
+          closeModal();
+        }
+      });
+
+      bookingForm.addEventListener('submit', function (e) {
+        e.preventDefault();
+        bookingForm.style.display = 'none';
+        bookingConfirm.classList.add('visible');
+      });
+
+      renderEstimator();
+    })();
+  </script>
+</body>
+</html>
